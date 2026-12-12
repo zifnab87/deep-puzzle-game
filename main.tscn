@@ -1,0 +1,38 @@
+[gd_scene format=3]
+
+[ext_resource path="res://game.gd" type="Script" id="1_game"]
+[ext_resource path="res://world/body.gd" type="Script" id="body"]
+[ext_resource path="res://rooms/ear.tscn" type="PackedScene" id="ear"]
+[ext_resource path="res://rooms/bells.tscn" type="PackedScene" id="bells"]
+[ext_resource path="res://rooms/throat.tscn" type="PackedScene" id="throat"]
+[ext_resource path="res://rooms/sleeper.tscn" type="PackedScene" id="sleeper"]
+[ext_resource path="res://player/hare.tscn" type="PackedScene" id="hare"]
+[ext_resource path="res://creatures/moth.tscn" type="PackedScene" id="moth"]
+[ext_resource path="res://creatures/beetle.tscn" type="PackedScene" id="beetle"]
+[ext_resource path="res://audio/music.gd" type="Script" id="sound"]
+[ext_resource path="res://puzzles/organs.gd" type="Script" id="organs"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_game")
+
+[node name="Body" type="Node2D" parent="."]
+script = ExtResource("body")
+[node name="Ear" parent="Body" instance=ExtResource("ear")]
+[node name="Bells" parent="Body" instance=ExtResource("bells")]
+position = Vector2(384,0)
+[node name="Throat" parent="Body" instance=ExtResource("throat")]
+position = Vector2(0,216)
+[node name="Sleeper" parent="Body" instance=ExtResource("sleeper")]
+position = Vector2(384,216)
+
+[node name="Hare" parent="." instance=ExtResource("hare")]
+[node name="Moth" parent="." instance=ExtResource("moth")]
+[node name="Beetle" parent="." instance=ExtResource("beetle")]
+[node name="Sound" type="Node" parent="."]
+script = ExtResource("sound")
+[node name="Organs" type="Node" parent="."]
+script = ExtResource("organs")
+
+[connection signal="motion" from="Hare" to="." method="_motion"]
+[connection signal="awakened" from="Organs" to="." method="_awaken"]
+[connection signal="answered" from="Organs" to="." method="_answer"]
