@@ -1,9 +1,10 @@
 # Deep Puzzle Game
 
-This repository contains two independent Godot 4.7.2 projects. Import either project file in Godot and press **F5**.
+This repository contains three independent Godot 4.7.2 projects. Import a project file in Godot and press **F5**.
 
 | Project | Game |
 | --- | --- |
+| [Hemlight](hemlight/project.godot) | A pixel-art puzzle about sewing a night sky. [Controls](hemlight/README.md) and [research](hemlight/RESEARCH.md). |
 | [Hushshell](hushshell/project.godot) | A two-depth exploration puzzle. See [controls and notes](hushshell/README.md). |
 | [Tidebound](tidebound/project.godot) | A 3D tabletop deckbuilding prototype. Face three crews in a single voyage. |
 
