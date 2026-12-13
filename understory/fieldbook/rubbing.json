@@ -1,0 +1,325 @@
+{
+  "slug": "rubbing",
+  "name": "The Other Side of Ink",
+  "icon": "book",
+  "topic": 4,
+  "short": "Rub a blank page against a wall to copy its relief.",
+  "idea": "Rub a blank page against a wall to copy its relief. Turn the page over and press to exchange bumps with hollows.",
+  "law": "Rub a blank page against a wall to copy its relief. Turn the page over and press to exchange bumps with hollows.",
+  "why": "Five old reliefs fit one another. The first impression gives the origin of a route and a way to recognise it without a compass.",
+  "rooms": [
+    {
+      "name": "An empty stamp",
+      "biome": "cave",
+      "goal": "Make a foothold from a keyhole.",
+      "tell": "The keyhole stands proud on the back of a rubbing.",
+      "place": "The Other Side of Ink",
+      "at": 3,
+      "wrong": "Press front",
+      "reason": "The hollow only gets deeper.",
+      "moves": [
+        {
+          "keys": "Rub",
+          "action": "Cover the recess."
+        },
+        {
+          "keys": "Flip",
+          "action": "Expose the raised back."
+        },
+        {
+          "keys": "Press",
+          "action": "A hollow prints as a bump on the reverse."
+        }
+      ],
+      "insight": "A hollow prints as a bump on the reverse.",
+      "icon": "key",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [189, 74]],
+          "miss": [[33, 108], [72, 108], [111, 108], [111, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 39]],
+          "miss": [[72, 108], [111, 74], [150, 74], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "key",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39]]
+          },
+          {
+            "icon": "stone",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The torn corner",
+      "biome": "night",
+      "goal": "Match the uneven edge of a sliding door.",
+      "tell": "A tear moves with one corner of the page.",
+      "place": "An empty stamp",
+      "at": 2,
+      "wrong": "Centre page",
+      "reason": "The left tooth misses by one width.",
+      "moves": [
+        {
+          "keys": "Rub hinge",
+          "action": "Include the chipped corner."
+        },
+        {
+          "keys": "Turn",
+          "action": "Keep the tear on the hinge."
+        },
+        {
+          "keys": "Press",
+          "action": "One asymmetry fixes the orientation."
+        }
+      ],
+      "insight": "One asymmetry fixes the orientation.",
+      "icon": "pin",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 74], [189, 74]],
+          "miss": [[72, 74], [111, 74], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "pin",
+            "route": [[111, 74], [111, 74], [111, 74], [111, 74]],
+            "miss": [[111, 74], [111, 74], [111, 74], [111, 74]]
+          },
+          {
+            "icon": "door",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "What stays white",
+      "biome": "kiln",
+      "goal": "Find a passage behind a perfectly flat patch.",
+      "tell": "Real stone leaves a fine grain even on a flat face.",
+      "place": "The torn corner",
+      "at": 2,
+      "wrong": "Print dark",
+      "reason": "The rock thickens across the entrance.",
+      "moves": [
+        {
+          "keys": "Rub lightly",
+          "action": "Take the grain alone."
+        },
+        {
+          "keys": "Hold up",
+          "action": "Find the paper that stayed white."
+        },
+        {
+          "keys": "Push",
+          "action": "No contact means there was never a wall."
+        }
+      ],
+      "insight": "No contact means there was never a wall.",
+      "icon": "stone",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 135]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [150, 135]],
+          "miss": [[72, 108], [111, 74], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "stone",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "portal",
+            "route": [[150, 135], [150, 135], [150, 135], [150, 135]],
+            "miss": [[150, 135], [150, 135], [150, 135], [150, 135]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Sift the letters",
+      "biome": "frost",
+      "goal": "Isolate a fine raised line under a heavy crest.",
+      "tell": "The line sheds long flakes when pressed.",
+      "place": "Edgewise",
+      "link": ["sieve", 1],
+      "at": 2,
+      "wrong": "Dust evenly",
+      "reason": "The crest fills every hollow.",
+      "moves": [
+        {
+          "keys": "Rub",
+          "action": "Capture both layers."
+        },
+        {
+          "keys": "Sift",
+          "action": "Pass only edgewise flakes through narrow slots."
+        },
+        {
+          "keys": "Turn",
+          "action": "Read the shallow line below the crest."
+        }
+      ],
+      "insight": "Read the shallow line below the crest.",
+      "icon": "sand",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 39]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [150, 39]],
+          "miss": [[72, 108], [111, 74], [228, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "sand",
+            "route": [[111, 74], [111, 74], [111, 74], [111, 74]],
+            "miss": [[111, 74], [111, 74], [111, 74], [111, 74]]
+          },
+          {
+            "icon": "book",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "A margin missing",
+      "biome": "coast",
+      "goal": "Find the end of a path that leaves the page.",
+      "tell": "An open knot appears at the tear on both sides.",
+      "place": "Loose tail",
+      "link": ["knot", 0],
+      "at": 2,
+      "wrong": "Join ends",
+      "reason": "The white gap disappears under a closed loop.",
+      "moves": [
+        {
+          "keys": "Rub",
+          "action": "Take both faces separately."
+        },
+        {
+          "keys": "Compare",
+          "action": "Find the one loop that never tightens."
+        },
+        {
+          "keys": "Trace",
+          "action": "Its loose tail points at a missing third surface."
+        }
+      ],
+      "insight": "Its loose tail points at a missing third surface.",
+      "icon": "flag",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [72, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [33, 74]],
+          "miss": [[72, 108], [111, 74], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "flag",
+            "route": [[33, 39], [33, 39], [33, 39], [33, 39]],
+            "miss": [[33, 39], [33, 39], [33, 39], [33, 39]]
+          },
+          {
+            "icon": "book",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The starting lip",
+      "biome": "cave",
+      "goal": "Find the starting point of the invisible road.",
+      "tell": "A chipped tooth appears upside down under the first keyhole.",
+      "place": "An empty stamp",
+      "at": 5,
+      "wrong": "Use keyhole",
+      "reason": "The deep impression makes an ordinary step.",
+      "moves": [
+        {
+          "keys": "Align",
+          "action": "Fix the torn corner to the hinge.",
+          "from": 1
+        },
+        {
+          "keys": "Sift",
+          "action": "Keep only the fine outline.",
+          "from": 3
+        },
+        {
+          "keys": "Hold up",
+          "action": "Find the untouched patch inside.",
+          "from": 2
+        },
+        {
+          "keys": "Reverse",
+          "action": "Make a lip below the absent stone.",
+          "from": 0
+        },
+        {
+          "keys": "Pull tail",
+          "action": "The loose line starts under the lip. Begin below the first arch.",
+          "from": 4
+        }
+      ],
+      "icon": "pin",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 108], [150, 74], [150, 135]],
+          "miss": [[33, 108], [72, 108], [111, 108], [150, 108], [150, 74], [150, 74]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 74], [150, 74], [150, 135]],
+          "miss": [[72, 108], [111, 74], [150, 74], [189, 74], [150, 74], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "pin",
+            "route": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]],
+            "miss": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]]
+          },
+          {
+            "icon": "key",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39], [189, 39], [189, 39]]
+          },
+          {
+            "icon": "stone",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "book",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["pin", 150, 135]
+}

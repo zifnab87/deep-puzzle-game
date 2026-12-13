@@ -1,8 +1,14 @@
 # Understory
 
-A Godot 4.7 field guide to **20 independent 2D platformer mechanics**. Each gets five escalating rooms and a return to the opening location. The return asks for five decisions drawn from the earlier experiments.
+A Godot 4.7 field guide to **51 connected 2D mechanics**. The Red Thread opens the collection, followed by 50 new studies with six rooms each. There are 306 demonstrations, 100 links to other studies and one drawing puzzle you can solve in the viewer.
 
 Open [project.godot](project.godot) in Godot 4.7 and press **F5**. The main scene is [atlas.tscn](atlas.tscn). The viewer uses local pixel artwork, generated sound and system fonts. No network access or add-ons are needed.
+
+## Where to start
+
+Press **Tab**, type a number and press **Enter**. Try **02 The Hanging Sun** for a tool that works on living things and paper, **27 The Unfinished Save** for a route that separates a flag from its checkpoint, or **28 The Stray Tack** for a pointer that can grab the next room. In rooms four and five, select **Pair with** to see where a borrowed rule was taught. Follow **Back** to resume the same moment. Press **N** for the reverse links under *Where this rule returns*.
+
+**An experiment with the viewer itself** starts at study **47**. Look for an extra gold glint in the first or last room. Hold the right mouse button over it. Four studies share a frame of reference. In **51**, try the same gesture in the last room and draw what you have learned. You can try it immediately on a clean save.
 
 ## Watch a mechanic
 
@@ -13,7 +19,7 @@ Open [project.godot](project.godot) in Godot 4.7 and press **F5**. The main scen
 - In **The Return**, each correct action names the earlier room that supplied the idea. Select the gold **Learned in** link to watch it. **Return to room** restores the original position, including whether playback was paused.
 - **Full walkthrough + notes** shows the rule, the design intent and the whole route. Room headings in the reader start their reels. Notes and bookmarks are local to the current user. **Copy page + notes** puts the study and your notes on the clipboard.
 
-The character is an animated demonstration. Inputs such as **Hold Stitch + Jump Right** describe the proposed game's controls. You control the viewer. The poses, timings and alternate failures are scripted. This is a way to compare concepts before building playable physics, a solver or a real connected map.
+Outside the hidden drawing puzzle you are watching an animated demonstration. Inputs such as **Hold Stitch + Jump Right** describe the proposed game's controls. You control the viewer. The poses, timings and alternate failures are scripted. This is a way to compare concepts before building playable physics, a solver or a real connected map.
 
 ## Shortcuts
 
@@ -33,20 +39,21 @@ The character is an animated demonstration. Inputs such as **Hold Stitch + Jump 
 
 ## Reading and extending it
 
-- [Design guide](DESIGN.md) compares the twenty ideas, their limits, the late discoveries and a test for each one.
+- [Design guide](DESIGN.md) indexes all 51 studies and connects the experiments into longer routes. It contains spoilers.
 - [Research notes](RESEARCH.md) give the sources, what I took from each and how those observations changed the room designs.
 - [The theatre](art/theatre.tscn) has a static landscape and an animated actor layer inside a 300 × 160 viewport. [The main script](atlas.gd) owns playback, seeking, bookmarks and the links between discoveries. [The library](ui/library.tscn) owns the reader, notes and search.
-- [The catalogue](fieldbook/catalogue.gd) pairs the animation files with JSON by name. Each family has one data file and one drawing script with the same base name. For example, edit [thread.json](fieldbook/thread.json) for the action text and [thread.gd](art/plays/thread.gd) for the animation. [The stage](art/stage.gd) sets the display order and loads one performer at a time. If exporting, include `fieldbook/*.json` in the export preset's non-resource files.
-- Each room defines a one-based `at` decision where the mistake occurs. The `from` links on the return use zero-based room indices. The optional time windows in [the performer](art/performer.gd) are functions of one normalised playhead. Reversing or dragging the playhead recomputes the world pose directly.
-- Local settings use `user://understory_mechanics.cfg`. Tests and preview capture leave the user's saved state alone.
+- [The catalogue](fieldbook/catalogue.gd) follows [the reading order](fieldbook/order.json). Red Thread retains its original [fieldbook](fieldbook/thread.json) and [distance-based performance](art/plays/thread.gd). [The stage](art/stage.gd) uses [the shared performer](art/plays/study.gd) for the other entries. It draws each object from its authored motion and a distinct effect for each tool. Include `fieldbook/*.json` as non-resource files when exporting.
+- In [dew.json](fieldbook/dew.json), each `stage` has a traveller, a tool and a list of props. The first prop is the receiver. Each `route` and `miss` lists the opening position followed by one destination per input, in 300 × 160 viewport coordinates. The two paths agree up to the one-based `at` decision. The performer interpolates directly from the playhead so seeking or rewinding needs no simulation history.
+- A `link` holds a partner slug and a **zero-based** room number. The five `from` values on a return refer to rooms in the same study. [The optional drawing puzzle](art/road.gd) evaluates a stroke as it is drawn. No save flags or ordered visits are required.
+- Local notes, stars and settings stay in `user://understory_mechanics.cfg`. New bookmarks and notes are keyed by slug. On the first load Red Thread carries over from the old catalogue. The old section stays in the file so removed entries never lend their notes to new ones.
 
 ## Verification
 
 Run the following inside this folder with the Godot console executable on your path.
 
 ```sh
-godot --headless --script res://tests/probe.gd -- 0 20 full
-godot --audio-driver Dummy --resolution 1440x860 --script res://tests/probe.gd -- 0 20 full samples
+godot --headless --script res://tests/probe.gd -- 0 51 full
+godot --audio-driver Dummy --resolution 1440x860 --script res://tests/probe.gd -- 0 51 full samples
 ```
 
-The first pass checks the catalogue, all input jumps, source links, failure and solution states, filters, navigation and playback endpoints. The second runs the same test using the renderer and writes review sheets under `.godot/`. Optional [capture.gd](tests/capture.gd) writes a silent 24 fps Motion JPEG stream of The Red Thread into the editor cache. Visual checks complement the scripted assertions. They cannot establish puzzle difficulty or prove a unique solution.
+The first pass checks the catalogue, all input jumps, source links, failure and solution states, filters, navigation, playback endpoints, the 100 bidirectional lesson links, matching setup poses, the four fragments and a correct and incorrect drawing. The second runs the same test using the renderer and writes review sheets under `.godot/`. Optional [capture.gd](tests/capture.gd) writes a silent 24 fps Motion JPEG stream of The Red Thread into the editor cache. Visual checks complement the scripted assertions. They cannot establish puzzle difficulty or prove a unique solution.

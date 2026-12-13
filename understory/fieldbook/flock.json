@@ -1,0 +1,325 @@
+{
+  "slug": "flock",
+  "name": "The Homeward Plume",
+  "icon": "feather",
+  "topic": 4,
+  "short": "A feather records the direction of the last flight through its square.",
+  "idea": "A feather records the direction of the last flight through its square. Fan it to repeat that motion on loose objects.",
+  "law": "A feather records the direction of the last flight through its square. Fan it to repeat that motion on loose objects.",
+  "why": "A path can be read from either end. Knowing which end left the nest converts scattered plumage into a direction and a distance.",
+  "rooms": [
+    {
+      "name": "A little north",
+      "biome": "rain",
+      "goal": "Lift a leaf with a single feather.",
+      "tell": "The shaft turns as the bird passes.",
+      "place": "The Homeward Plume",
+      "at": 1,
+      "wrong": "Fan first",
+      "reason": "The old gust pushes sideways.",
+      "moves": [
+        {
+          "keys": "Watch",
+          "action": "Let the bird rise through the square."
+        },
+        {
+          "keys": "Catch",
+          "action": "Take the feather without turning it."
+        },
+        {
+          "keys": "Fan",
+          "action": "The last flight supplies the gust."
+        }
+      ],
+      "insight": "The last flight supplies the gust.",
+      "icon": "leaf",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [150, 39]],
+          "miss": [[72, 108], [72, 108], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "leaf",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 39]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "crow",
+            "route": [[72, 108], [111, 74], [150, 39], [189, 39]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The bare quill",
+      "biome": "grove",
+      "goal": "Find which end of the shaft was first.",
+      "tell": "The feather is bare where it left the nest.",
+      "place": "A little north",
+      "at": 1,
+      "wrong": "Follow colour",
+      "reason": "The painted tip points away from home.",
+      "moves": [
+        {
+          "keys": "Place",
+          "action": "Fit a feather across the nest."
+        },
+        {
+          "keys": "Compare",
+          "action": "Watch a second departure."
+        },
+        {
+          "keys": "Trace",
+          "action": "The bare quill marks the origin."
+        }
+      ],
+      "insight": "The bare quill marks the origin.",
+      "icon": "nest",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [72, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 74], [33, 74]],
+          "miss": [[72, 74], [72, 74], [228, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "nest",
+            "route": [[33, 74], [33, 74], [33, 74], [33, 74]],
+            "miss": [[33, 74], [33, 74], [33, 74], [33, 74]]
+          },
+          {
+            "icon": "crow",
+            "route": [[33, 74], [111, 74], [150, 74], [189, 74]],
+            "miss": [[33, 74], [33, 74], [33, 74], [33, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Old wind",
+      "biome": "night",
+      "goal": "Keep an upward flight under a busy crossing.",
+      "tell": "The writing changes only where paths overlap.",
+      "place": "The bare quill",
+      "at": 1,
+      "wrong": "Wait centre",
+      "reason": "The bat overwrites the upward gust.",
+      "moves": [
+        {
+          "keys": "Watch",
+          "action": "Find the rising branch."
+        },
+        {
+          "keys": "Take edge",
+          "action": "Choose a square beyond the crossing."
+        },
+        {
+          "keys": "Fan",
+          "action": "An untouched square keeps the earlier heading."
+        }
+      ],
+      "insight": "An untouched square keeps the earlier heading.",
+      "icon": "bat",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [189, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 39]],
+          "miss": [[72, 108], [72, 108], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "bat",
+            "route": [[228, 39], [189, 74], [111, 74], [72, 108]],
+            "miss": [[228, 39], [228, 39], [228, 39], [228, 39]]
+          },
+          {
+            "icon": "leaf",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Unsounded post",
+      "biome": "dusk",
+      "goal": "Write a turn without leaving two perches.",
+      "tell": "The crow changes course before dropping a feather.",
+      "place": "Missed connection",
+      "link": ["post", 2],
+      "at": 2,
+      "wrong": "Wait landing",
+      "reason": "A second perch steals the route.",
+      "moves": [
+        {
+          "keys": "Call",
+          "action": "Launch it horizontally."
+        },
+        {
+          "keys": "Redirect",
+          "action": "Turn it upward over the writing square."
+        },
+        {
+          "keys": "Fan",
+          "action": "A midair turn can write two headings with one departure."
+        }
+      ],
+      "insight": "A midair turn can write two headings with one departure.",
+      "icon": "crow",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [228, 39]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [189, 39], [228, 39]],
+          "miss": [[72, 108], [111, 74], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "crow",
+            "route": [[72, 39], [111, 74], [150, 74], [228, 39]],
+            "miss": [[72, 39], [111, 74], [111, 74], [111, 74]]
+          },
+          {
+            "icon": "feather",
+            "route": [[111, 74], [111, 74], [111, 74], [111, 74]],
+            "miss": [[111, 74], [111, 74], [111, 74], [111, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The bent vane",
+      "biome": "mill",
+      "goal": "Recover the length of a lost gust.",
+      "tell": "A lantern shell turns one notch per passing feather.",
+      "place": "Two moths",
+      "link": ["lantern", 0],
+      "at": 2,
+      "wrong": "Count birds",
+      "reason": "One bird has crossed twice.",
+      "moves": [
+        {
+          "keys": "Hang shell",
+          "action": "Put it over the old square."
+        },
+        {
+          "keys": "Replay",
+          "action": "Fan along each surviving heading."
+        },
+        {
+          "keys": "Count",
+          "action": "The shell records crossings even when their headings coincide."
+        }
+      ],
+      "insight": "The shell records crossings even when their headings coincide.",
+      "icon": "nest",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 74]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 74], [150, 39]],
+          "miss": [[72, 74], [111, 74], [228, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "nest",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "star",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The second bend",
+      "biome": "rain",
+      "goal": "Learn how far the invisible road runs above the peg.",
+      "tell": "Two barbs lie on one side of the first quill.",
+      "place": "A little north",
+      "at": 5,
+      "wrong": "Read one mark",
+      "reason": "The overlapping flight looks like one long gust.",
+      "moves": [
+        {
+          "keys": "Orient",
+          "action": "Start at the bare quill.",
+          "from": 1
+        },
+        {
+          "keys": "Choose edge",
+          "action": "Keep the unspoiled flight.",
+          "from": 2
+        },
+        {
+          "keys": "Redirect",
+          "action": "Recreate the rising turn.",
+          "from": 3
+        },
+        {
+          "keys": "Fan",
+          "action": "Send a loose feather along it.",
+          "from": 0
+        },
+        {
+          "keys": "Count",
+          "action": "The shell clicks twice. Travel two spans right and rise at the second.",
+          "from": 4
+        }
+      ],
+      "icon": "feather",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 108], [150, 74], [228, 39]],
+          "miss": [[33, 108], [72, 108], [111, 108], [150, 108], [150, 74], [150, 74]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 74], [189, 39], [228, 39]],
+          "miss": [[72, 108], [111, 74], [150, 74], [189, 74], [189, 39], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "feather",
+            "route": [[228, 39], [228, 39], [228, 39], [228, 39], [228, 39], [228, 39]],
+            "miss": [[228, 39], [228, 39], [228, 39], [228, 39], [228, 39], [228, 39]]
+          },
+          {
+            "icon": "crow",
+            "route": [[72, 108], [111, 74], [150, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[72, 108], [111, 74], [150, 39], [189, 39], [189, 39], [189, 39]]
+          },
+          {
+            "icon": "nest",
+            "route": [[72, 74], [72, 74], [72, 74], [72, 74], [72, 74], [72, 74]],
+            "miss": [[72, 74], [72, 74], [72, 74], [72, 74], [72, 74], [72, 74]]
+          },
+          {
+            "icon": "star",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["feather", 228, 39]
+}

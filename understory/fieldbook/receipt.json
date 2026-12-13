@@ -1,0 +1,325 @@
+{
+  "slug": "receipt",
+  "name": "The Return Slip",
+  "icon": "rune",
+  "topic": 4,
+  "short": "Stamp a moving parcel.",
+  "idea": "Stamp a moving parcel. Tear the slip to recall it along its actual route, carrying its present contents.",
+  "law": "Stamp a moving parcel. Tear the slip to recall it along its actual route, carrying its present contents.",
+  "why": "A shortcut is a physical journey backwards. Its most useful cargo may be a creature that entered long after dispatch.",
+  "rooms": [
+    {
+      "name": "Wrong address",
+      "biome": "mill",
+      "goal": "Fetch fruit across the sorting floor.",
+      "tell": "A torn ticket crawls back under a belt.",
+      "place": "The Return Slip",
+      "at": 1,
+      "wrong": "Stamp at fruit",
+      "reason": "The recall ends on the wrong side.",
+      "moves": [
+        {
+          "keys": "Stamp here",
+          "action": "Mark the empty parcel."
+        },
+        {
+          "keys": "Send away",
+          "action": "Let it catch the fruit."
+        },
+        {
+          "keys": "Tear",
+          "action": "The return keeps new cargo."
+        }
+      ],
+      "insight": "The return keeps new cargo.",
+      "icon": "box",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [72, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [72, 108]],
+          "miss": [[72, 108], [72, 108], [228, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "box",
+            "route": [[72, 108], [111, 74], [150, 74], [72, 108]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          },
+          {
+            "icon": "fruit",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Up the chute",
+      "biome": "ink",
+      "goal": "Lift a seed up a one-way chute.",
+      "tell": "The slip curls round every bend of the pipe.",
+      "place": "Wrong address",
+      "at": 1,
+      "wrong": "Throw directly",
+      "reason": "The box misses the lower bend.",
+      "moves": [
+        {
+          "keys": "Stamp high",
+          "action": "Start above the chute."
+        },
+        {
+          "keys": "Drop",
+          "action": "Send the parcel around both bends."
+        },
+        {
+          "keys": "Tear",
+          "action": "Recall retraces every turn uphill."
+        }
+      ],
+      "insight": "Recall retraces every turn uphill.",
+      "icon": "seed",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[150, 39], [150, 108], [150, 135], [150, 39]],
+          "miss": [[150, 39], [150, 39], [150, 135], [150, 135]]
+        },
+        "props": [
+          {
+            "icon": "seed",
+            "route": [[150, 135], [150, 135], [150, 135], [150, 135]],
+            "miss": [[150, 135], [150, 135], [150, 135], [150, 135]]
+          },
+          {
+            "icon": "box",
+            "route": [[150, 39], [150, 108], [150, 135], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Late passenger",
+      "biome": "dusk",
+      "goal": "Bring the shy porter back awake.",
+      "tell": "It nests only in abandoned crates.",
+      "place": "Up the chute",
+      "at": 3,
+      "wrong": "Recall now",
+      "reason": "An empty crate returns.",
+      "moves": [
+        {
+          "keys": "Stamp",
+          "action": "Mark a box of straw."
+        },
+        {
+          "keys": "Hide",
+          "action": "Wait until the ears settle."
+        },
+        {
+          "keys": "Tear late",
+          "action": "A passenger that boarded after dispatch comes back with the box."
+        }
+      ],
+      "insight": "A passenger that boarded after dispatch comes back with the box.",
+      "icon": "mouse",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [72, 108]],
+          "miss": [[33, 108], [72, 108], [150, 108], [150, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [150, 74], [189, 74], [72, 108]],
+          "miss": [[72, 108], [150, 74], [189, 74], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "mouse",
+            "route": [[228, 108], [189, 74], [189, 74], [72, 108]],
+            "miss": [[228, 108], [189, 74], [189, 74], [189, 74]]
+          },
+          {
+            "icon": "box",
+            "route": [[72, 108], [150, 74], [189, 74], [72, 108]],
+            "miss": [[72, 108], [150, 74], [189, 74], [189, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Paper trail",
+      "biome": "night",
+      "goal": "Close two latches in reverse order.",
+      "tell": "A stamp adheres to the brass clasp.",
+      "place": "A crossing in ink",
+      "link": ["thread", 3],
+      "at": 1,
+      "wrong": "Stamp thread",
+      "reason": "The static fibre never visited either latch.",
+      "moves": [
+        {
+          "keys": "Stamp brass",
+          "action": "Use the moving part."
+        },
+        {
+          "keys": "Cross seam",
+          "action": "Visit low then high."
+        },
+        {
+          "keys": "Tear",
+          "action": "Recall follows the sewn order backwards."
+        }
+      ],
+      "insight": "Recall follows the sewn order backwards.",
+      "icon": "rope",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [72, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [189, 39], [72, 108]],
+          "miss": [[72, 108], [72, 108], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "rope",
+            "route": [[72, 108], [72, 108], [72, 108], [72, 108]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          },
+          {
+            "icon": "coin",
+            "route": [[72, 108], [111, 74], [189, 39], [72, 108]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "A ticket home",
+      "biome": "rain",
+      "goal": "Move the checkpoint without waking the guard.",
+      "tell": "The lift carries a postal mark under its flag.",
+      "place": "The post walks",
+      "link": ["anchor", 2],
+      "at": 3,
+      "wrong": "Recall player",
+      "reason": "The guard hears your landing.",
+      "moves": [
+        {
+          "keys": "Stamp deck",
+          "action": "Leave the flag in its post."
+        },
+        {
+          "keys": "Ride down",
+          "action": "Wait for the guard to leave upstairs."
+        },
+        {
+          "keys": "Recall",
+          "action": "Even a checkpoint can travel as freight."
+        }
+      ],
+      "insight": "Even a checkpoint can travel as freight.",
+      "icon": "flag",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [228, 39]],
+          "miss": [[33, 108], [72, 108], [150, 108], [150, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [228, 39]],
+          "miss": [[72, 108], [111, 74], [150, 74], [72, 108]]
+        },
+        "props": [
+          {
+            "icon": "flag",
+            "route": [[72, 108], [111, 108], [150, 108], [228, 39]],
+            "miss": [[72, 108], [111, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "book",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Unsent letter",
+      "biome": "mill",
+      "goal": "Deliver the first parcel to the attic it came from.",
+      "tell": "A faint older postmark lies beneath your own.",
+      "place": "Wrong address",
+      "at": 5,
+      "wrong": "Tear both",
+      "reason": "The porter arrives before the attic opens.",
+      "moves": [
+        {
+          "keys": "Follow bends",
+          "action": "Trace the old chute to its origin.",
+          "from": 1
+        },
+        {
+          "keys": "Stamp",
+          "action": "Keep your new slip separate.",
+          "from": 0
+        },
+        {
+          "keys": "Move post",
+          "action": "Send the sleeping flag upstairs.",
+          "from": 4
+        },
+        {
+          "keys": "Hide",
+          "action": "Let the porter climb aboard.",
+          "from": 2
+        },
+        {
+          "keys": "Tear newest first",
+          "action": "Replay both journeys in reverse to reach the sender.",
+          "from": 3
+        }
+      ],
+      "icon": "nest",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 74], [72, 108], [33, 39]],
+          "miss": [[33, 108], [72, 108], [111, 108], [150, 74], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 39], [72, 108], [33, 39]],
+          "miss": [[72, 108], [111, 74], [150, 74], [189, 39], [72, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "nest",
+            "route": [[33, 39], [33, 39], [33, 39], [33, 39], [33, 39], [33, 39]],
+            "miss": [[33, 39], [33, 39], [33, 39], [33, 39], [33, 39], [33, 39]]
+          },
+          {
+            "icon": "mouse",
+            "route": [[228, 108], [189, 74], [189, 74], [72, 108], [72, 108], [33, 39]],
+            "miss": [[228, 108], [189, 74], [189, 74], [72, 108], [72, 108], [72, 108]]
+          },
+          {
+            "icon": "box",
+            "route": [[72, 108], [111, 74], [150, 74], [189, 74], [72, 108], [33, 39]],
+            "miss": [[72, 108], [111, 74], [150, 74], [189, 74], [72, 108], [72, 108]]
+          },
+          {
+            "icon": "coin",
+            "route": [[72, 108], [111, 74], [189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[72, 108], [111, 74], [189, 39], [189, 39], [189, 39], [189, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["nest", 33, 39]
+}

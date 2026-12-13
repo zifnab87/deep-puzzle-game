@@ -1,0 +1,330 @@
+{
+  "slug": "kite",
+  "name": "The Sky Anchor",
+  "icon": "kite",
+  "topic": 0,
+  "short": "Pay out a kite line through moving air.",
+  "idea": "Pay out a kite line through moving air. Tie it off and its pull follows the last guide the line touched.",
+  "law": "Pay out a kite line through moving air. Tie it off and its pull follows the last guide the line touched.",
+  "why": "A remote handle becomes a way to stand on wind. The hand can let go, and the guide itself can become the load.",
+  "rooms": [
+    {
+      "name": "A drawn bridge",
+      "biome": "dusk",
+      "goal": "Haul the bridge sideways with rising wind.",
+      "tell": "The rope rubs the corner bright.",
+      "place": "The Sky Anchor",
+      "at": 1,
+      "wrong": "Tie directly",
+      "reason": "The bridge lifts vertically.",
+      "moves": [
+        {
+          "keys": "Launch",
+          "action": "Catch the high draft."
+        },
+        {
+          "keys": "Hook corner",
+          "action": "Run line over the post."
+        },
+        {
+          "keys": "Tie",
+          "action": "The last bend sets the direction of pull."
+        }
+      ],
+      "insight": "The last bend sets the direction of pull.",
+      "icon": "box",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [228, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [189, 39], [228, 39]],
+          "miss": [[72, 108], [72, 108], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "box",
+            "route": [[150, 108], [150, 108], [189, 108], [228, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "wind",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Overhead brake",
+      "biome": "mill",
+      "goal": "Stop on the narrow sill.",
+      "tell": "A long tail sags before it pulls.",
+      "place": "A drawn bridge",
+      "at": 2,
+      "wrong": "Feed freely",
+      "reason": "The line catches after you pass the sill.",
+      "moves": [
+        {
+          "keys": "Launch",
+          "action": "Open above the gap."
+        },
+        {
+          "keys": "Reel in",
+          "action": "Remove slack to the chalk mark."
+        },
+        {
+          "keys": "Jump",
+          "action": "A measured tether catches a fall."
+        }
+      ],
+      "insight": "A measured tether catches a fall.",
+      "icon": "boot",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 74], [228, 39]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 39], [189, 39]],
+          "miss": [[72, 108], [111, 74], [150, 135], [150, 135]]
+        },
+        "props": [
+          {
+            "icon": "boot",
+            "route": [[72, 108], [72, 108], [72, 108], [72, 108]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          },
+          {
+            "icon": "wind",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Reverse cargo",
+      "biome": "coast",
+      "goal": "Lift the guide with the load still grounded.",
+      "tell": "The loose post twitches under the bend.",
+      "place": "Overhead brake",
+      "at": 1,
+      "wrong": "Free box",
+      "reason": "The lighter box floats away.",
+      "moves": [
+        {
+          "keys": "Brace box",
+          "action": "Stand on the cargo."
+        },
+        {
+          "keys": "Free guide",
+          "action": "Pull the post loose."
+        },
+        {
+          "keys": "Wait",
+          "action": "A bend pulls on its support too."
+        }
+      ],
+      "insight": "A bend pulls on its support too.",
+      "icon": "pin",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 39], [150, 74]],
+          "miss": [[72, 108], [72, 108], [228, 39], [228, 39]]
+        },
+        "props": [
+          {
+            "icon": "pin",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "box",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "A captive sky",
+      "biome": "cave",
+      "goal": "Fly below an unbroken ceiling.",
+      "tell": "The tiny flag moves over an open jar.",
+      "place": "Pocket gust",
+      "link": ["flask", 0],
+      "at": 1,
+      "wrong": "Aim across",
+      "reason": "The kite hits the wall.",
+      "moves": [
+        {
+          "keys": "Bottle",
+          "action": "Catch rising wind."
+        },
+        {
+          "keys": "Tie jar",
+          "action": "Fix its mouth under the kite."
+        },
+        {
+          "keys": "Launch",
+          "action": "A portable current moves with its anchor."
+        }
+      ],
+      "insight": "A portable current moves with its anchor.",
+      "icon": "jar",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [228, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [189, 39], [228, 39]],
+          "miss": [[72, 108], [72, 108], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "jar",
+            "route": [[72, 74], [111, 74], [189, 39], [228, 39]],
+            "miss": [[72, 74], [72, 74], [72, 74], [72, 74]]
+          },
+          {
+            "icon": "wind",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Tow the border",
+      "biome": "night",
+      "goal": "Pull the map toward an uncharted ledge.",
+      "tell": "The edge stitch runs beyond the compass.",
+      "place": "False distance",
+      "link": ["spool", 4],
+      "at": 2,
+      "wrong": "Pin paper",
+      "reason": "The kite drags only the page.",
+      "moves": [
+        {
+          "keys": "Measure",
+          "action": "Find the true length past the seam."
+        },
+        {
+          "keys": "Hook",
+          "action": "Catch the far belt under the margin."
+        },
+        {
+          "keys": "Let go",
+          "action": "The offscreen end can tow the visible frame."
+        }
+      ],
+      "insight": "The offscreen end can tow the visible frame.",
+      "icon": "book",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 74]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [150, 39]],
+          "miss": [[72, 108], [111, 74], [228, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "book",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          },
+          {
+            "icon": "pin",
+            "route": [[111, 74], [111, 74], [111, 74], [111, 74]],
+            "miss": [[111, 74], [111, 74], [111, 74], [111, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Under the wind",
+      "biome": "dusk",
+      "goal": "Fly the bridge anchor through the cellar floor.",
+      "tell": "The lower post has the same wear as the upper guide.",
+      "place": "A drawn bridge",
+      "at": 5,
+      "wrong": "Release box",
+      "reason": "The normal bridge rises and seals the cellar.",
+      "moves": [
+        {
+          "keys": "Invert jar",
+          "action": "Supply wind from below the floor.",
+          "from": 3
+        },
+        {
+          "keys": "Turn",
+          "action": "Use the underside of the old bend.",
+          "from": 0
+        },
+        {
+          "keys": "Tow",
+          "action": "Bring the hidden belt within reach.",
+          "from": 4
+        },
+        {
+          "keys": "Reel",
+          "action": "Stop at the chalk mark.",
+          "from": 1
+        },
+        {
+          "keys": "Free guide",
+          "action": "Leave the box fixed and ride the post down.",
+          "from": 2
+        }
+      ],
+      "icon": "portal",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 108], [150, 135], [150, 74]],
+          "miss": [[33, 108], [72, 108], [111, 108], [150, 108], [150, 135], [150, 135]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [189, 39], [228, 39], [150, 135], [150, 74]],
+          "miss": [[72, 108], [111, 74], [189, 39], [228, 39], [150, 135], [228, 39]]
+        },
+        "props": [
+          {
+            "icon": "portal",
+            "route": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]],
+            "miss": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]]
+          },
+          {
+            "icon": "box",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "jar",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39], [189, 39], [189, 39]]
+          },
+          {
+            "icon": "pin",
+            "route": [[111, 74], [111, 74], [111, 74], [111, 74], [111, 74], [111, 74]],
+            "miss": [[111, 74], [111, 74], [111, 74], [111, 74], [111, 74], [111, 74]]
+          },
+          {
+            "icon": "book",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["portal", 150, 135]
+}

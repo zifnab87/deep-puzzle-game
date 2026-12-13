@@ -1,0 +1,325 @@
+{
+  "slug": "post",
+  "name": "The Address of a Sound",
+  "icon": "crow",
+  "topic": 3,
+  "short": "A crow flies to the last place it heard its own call.",
+  "idea": "A crow flies to the last place it heard its own call. It drops a feather at the place it left.",
+  "law": "A crow flies to the last place it heard its own call. It drops a feather at the place it left.",
+  "why": "A feather is evidence of a departure. You can reconstruct a trip by repeatedly giving the bird a more recent memory.",
+  "rooms": [
+    {
+      "name": "False nest",
+      "biome": "ink",
+      "goal": "Move the crow to the far post.",
+      "tell": "The bird turns when a stone imitates its call.",
+      "place": "The Address of a Sound",
+      "at": 2,
+      "wrong": "Call nearby",
+      "reason": "The bird returns to your hood.",
+      "moves": [
+        {
+          "keys": "Whistle",
+          "action": "Match the two short cries while the bird is listening."
+        },
+        {
+          "keys": "Move",
+          "action": "Give the last cry at the post."
+        },
+        {
+          "keys": "Hide",
+          "action": "The last source becomes the destination."
+        }
+      ],
+      "insight": "The last source becomes the destination.",
+      "icon": "feather",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 39], [111, 74], [150, 74], [189, 74]],
+          "miss": [[72, 39], [111, 74], [72, 39], [72, 39]]
+        },
+        "props": [
+          {
+            "icon": "feather",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          },
+          {
+            "icon": "nest",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Feather trail",
+      "biome": "kiln",
+      "goal": "Find the branch hidden behind the eaves.",
+      "tell": "A feather falls from the empty roof.",
+      "place": "False nest",
+      "at": 2,
+      "wrong": "Watch landing",
+      "reason": "The old perch vanishes behind the wall.",
+      "moves": [
+        {
+          "keys": "Call",
+          "action": "Draw the bird out."
+        },
+        {
+          "keys": "Look back",
+          "action": "Follow the falling feather up."
+        },
+        {
+          "keys": "Climb",
+          "action": "Each departure marks the previous perch."
+        }
+      ],
+      "insight": "Each departure marks the previous perch.",
+      "icon": "feather",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 74]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 74]],
+          "miss": [[72, 108], [111, 74], [228, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "feather",
+            "route": [[111, 74], [111, 74], [111, 74], [111, 74]],
+            "miss": [[111, 74], [111, 74], [111, 74], [111, 74]]
+          },
+          {
+            "icon": "tree",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Missed connection",
+      "biome": "mill",
+      "goal": "Turn a bird in mid-flight.",
+      "tell": "Its head turns before its wings.",
+      "place": "Feather trail",
+      "at": 2,
+      "wrong": "Wait landing",
+      "reason": "It drops a feather on the alarm.",
+      "moves": [
+        {
+          "keys": "Call low",
+          "action": "Draw the first turn."
+        },
+        {
+          "keys": "Call high",
+          "action": "Redirect it before its feet touch."
+        },
+        {
+          "keys": "Watch",
+          "action": "Changing course leaves no landing mark."
+        }
+      ],
+      "insight": "Changing course leaves no landing mark.",
+      "icon": "nest",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [189, 39]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 39], [111, 74], [150, 39], [189, 39]],
+          "miss": [[72, 39], [111, 74], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "nest",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39]]
+          },
+          {
+            "icon": "lamp",
+            "route": [[189, 108], [189, 108], [189, 108], [189, 108]],
+            "miss": [[189, 108], [189, 108], [189, 108], [189, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Flying mail",
+      "biome": "rain",
+      "goal": "Bring back a feather without calling from home.",
+      "tell": "The porter parcel passes beneath the old perch.",
+      "place": "Late passenger",
+      "link": ["receipt", 2],
+      "at": 2,
+      "wrong": "Tear early",
+      "reason": "The empty box returns before takeoff.",
+      "moves": [
+        {
+          "keys": "Stamp",
+          "action": "Send the crate to the perch."
+        },
+        {
+          "keys": "Call",
+          "action": "Time the departure above the open lid."
+        },
+        {
+          "keys": "Recall",
+          "action": "The falling record travels home as cargo."
+        }
+      ],
+      "insight": "The falling record travels home as cargo.",
+      "icon": "rune",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [72, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [189, 39], [72, 108]],
+          "miss": [[72, 108], [111, 74], [228, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "rune",
+            "route": [[72, 108], [111, 74], [189, 39], [72, 108]],
+            "miss": [[72, 108], [111, 74], [111, 74], [111, 74]]
+          },
+          {
+            "icon": "box",
+            "route": [[72, 108], [111, 74], [189, 39], [72, 108]],
+            "miss": [[72, 108], [111, 74], [111, 74], [111, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The counting bird",
+      "biome": "grove",
+      "goal": "Learn how many times the bird landed offscreen.",
+      "tell": "The foot clock ticks under a silent ledge.",
+      "place": "Stolen time",
+      "link": ["sand", 3],
+      "at": 3,
+      "wrong": "Count cries",
+      "reason": "One midair turn sounds just like a landing.",
+      "moves": [
+        {
+          "keys": "Leave glass",
+          "action": "Set it beneath the hidden perch."
+        },
+        {
+          "keys": "Call twice",
+          "action": "Interrupt the first journey."
+        },
+        {
+          "keys": "Read",
+          "action": "One fresh grain proves only one landing."
+        }
+      ],
+      "insight": "One fresh grain proves only one landing.",
+      "icon": "sand",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [111, 39]],
+          "miss": [[33, 108], [72, 108], [111, 108], [111, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [111, 39]],
+          "miss": [[72, 108], [111, 74], [150, 74], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "sand",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          },
+          {
+            "icon": "boot",
+            "route": [[111, 108], [111, 108], [111, 108], [111, 108]],
+            "miss": [[111, 108], [111, 108], [111, 108], [111, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Home before dawn",
+      "biome": "ink",
+      "goal": "Call the first crow to the perch it left before you arrived.",
+      "tell": "The first feather lies under a sealed hatch.",
+      "place": "False nest",
+      "at": 5,
+      "wrong": "Call at nest",
+      "reason": "The bird lands twice and seals the hatch.",
+      "moves": [
+        {
+          "keys": "Trace",
+          "action": "Find the earlier perch.",
+          "from": 1
+        },
+        {
+          "keys": "Count",
+          "action": "Leave the glass at the arrival hatch.",
+          "from": 4
+        },
+        {
+          "keys": "Recall",
+          "action": "Bring a calling parcel back through the hollow.",
+          "from": 3
+        },
+        {
+          "keys": "Interrupt",
+          "action": "Turn the crow before it lands.",
+          "from": 2
+        },
+        {
+          "keys": "Be silent",
+          "action": "Let its own last echo draw it through the old hatch.",
+          "from": 0
+        }
+      ],
+      "icon": "door",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 108], [111, 74], [72, 39]],
+          "miss": [[33, 108], [72, 108], [111, 108], [150, 108], [111, 74], [111, 74]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 74], [111, 39], [72, 39]],
+          "miss": [[72, 108], [111, 74], [150, 74], [189, 74], [111, 39], [228, 39]]
+        },
+        "props": [
+          {
+            "icon": "door",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39], [72, 39], [72, 39]]
+          },
+          {
+            "icon": "feather",
+            "route": [[111, 74], [111, 74], [111, 74], [111, 74], [111, 74], [111, 74]],
+            "miss": [[111, 74], [111, 74], [111, 74], [111, 74], [111, 74], [111, 74]]
+          },
+          {
+            "icon": "rune",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "sand",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["door", 72, 39]
+}

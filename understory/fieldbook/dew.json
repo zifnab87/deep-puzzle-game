@@ -1,0 +1,345 @@
+{
+  "slug": "dew",
+  "name": "The Hanging Sun",
+  "icon": "drop",
+  "topic": 1,
+  "short": "Slide dew to focus a moving sun.",
+  "idea": "Slide dew to focus a moving sun. The image beyond the drop is upside down.",
+  "law": "Slide dew to focus a moving sun. The image beyond the drop is upside down.",
+  "why": "A lens can travel without you. Its missing light is as useful as its heat. A reflection lets you illuminate the stalk that held the first drop.",
+  "rooms": [
+    {
+      "name": "Sunstep",
+      "biome": "grove",
+      "goal": "Curl the leaf into a step.",
+      "tell": "One leaf curls wherever an upside-down beetle crosses it.",
+      "place": "The Hanging Sun",
+      "at": 2,
+      "wrong": "Aim at leaf",
+      "reason": "The spot overshoots. The leaf cools flat.",
+      "moves": [
+        {
+          "keys": "Hold Dew",
+          "action": "Catch the bead under the branch."
+        },
+        {
+          "keys": "Slide left",
+          "action": "Put the bead halfway between sun and leaf."
+        },
+        {
+          "keys": "Jump",
+          "action": "The projected spot travels farther than the bead."
+        }
+      ],
+      "insight": "The projected spot travels farther than the bead.",
+      "icon": "leaf",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [189, 74]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 74], [150, 74]],
+          "miss": [[72, 74], [111, 74], [72, 74], [72, 74]]
+        },
+        "props": [
+          {
+            "icon": "leaf",
+            "route": [[189, 108], [189, 108], [189, 74], [189, 74]],
+            "miss": [[189, 108], [189, 108], [189, 108], [189, 108]]
+          },
+          {
+            "icon": "sun",
+            "route": [[33, 39], [33, 39], [33, 39], [33, 39]],
+            "miss": [[33, 39], [33, 39], [33, 39], [33, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Cool crossing",
+      "biome": "frost",
+      "goal": "Unroll the step over the gap.",
+      "tell": "A bird crosses the beam and the step sags.",
+      "place": "Sunstep",
+      "at": 2,
+      "wrong": "Chase the tip",
+      "reason": "The spot follows the tip and keeps the bridge rolled.",
+      "moves": [
+        {
+          "keys": "Slide",
+          "action": "Warm the hinge until the tip clears the rock."
+        },
+        {
+          "keys": "Walk right",
+          "action": "Put your hood in the beam."
+        },
+        {
+          "keys": "Duck across",
+          "action": "Shade unfolds the leaf even while the drop stays in place."
+        }
+      ],
+      "insight": "Shade unfolds the leaf even while the drop stays in place.",
+      "icon": "leaf",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [267, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 74], [150, 39]],
+          "miss": [[72, 74], [111, 74], [189, 74], [189, 74]]
+        },
+        "props": [
+          {
+            "icon": "leaf",
+            "route": [[189, 108], [189, 108], [189, 74], [189, 108]],
+            "miss": [[189, 108], [189, 108], [189, 108], [189, 108]]
+          },
+          {
+            "icon": "sun",
+            "route": [[33, 39], [33, 39], [33, 39], [33, 39]],
+            "miss": [[33, 39], [33, 39], [33, 39], [33, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Snail lamp",
+      "biome": "rain",
+      "goal": "Send the spot through the high slit.",
+      "tell": "The bead clings to anything brushed from below.",
+      "place": "Cool crossing",
+      "at": 2,
+      "wrong": "Pull away",
+      "reason": "The bead stays on the low branch. The slit remains dark.",
+      "moves": [
+        {
+          "keys": "Lower Dew",
+          "action": "Wait above the yellow shell."
+        },
+        {
+          "keys": "Release",
+          "action": "Brush its ridge as it climbs."
+        },
+        {
+          "keys": "Follow",
+          "action": "The moving shell carries the focus without a held input."
+        }
+      ],
+      "insight": "The moving shell carries the focus without a held input.",
+      "icon": "snail",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [33, 108], [72, 108], [228, 74]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[111, 74], [111, 74], [150, 74], [189, 74]],
+          "miss": [[111, 74], [111, 74], [111, 74], [111, 74]]
+        },
+        "props": [
+          {
+            "icon": "snail",
+            "route": [[72, 108], [111, 108], [150, 108], [189, 108]],
+            "miss": [[72, 108], [111, 108], [111, 108], [111, 108]]
+          },
+          {
+            "icon": "sun",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          },
+          {
+            "icon": "flower",
+            "route": [[228, 39], [228, 39], [228, 39], [228, 39]],
+            "miss": [[228, 39], [228, 39], [228, 39], [228, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "A brass eclipse",
+      "biome": "mill",
+      "goal": "Blink the eye without shading the flowers.",
+      "tell": "A pinhole in the brass makes a bright dot inside its shadow.",
+      "place": "Two dark beats",
+      "link": ["thread", 1],
+      "at": 1,
+      "wrong": "Sew flat",
+      "reason": "The shuttle passes below the beam. The eye stays open.",
+      "moves": [
+        {
+          "keys": "Stitch + jump",
+          "action": "Arch above the flowers."
+        },
+        {
+          "keys": "Release Stitch",
+          "action": "Slide the bead onto the falling brass."
+        },
+        {
+          "keys": "Hold still",
+          "action": "A moving pinhole narrows the light without dimming the whole bed."
+        }
+      ],
+      "insight": "A moving pinhole narrows the light without dimming the whole bed.",
+      "icon": "coin",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [228, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[111, 74], [150, 74], [189, 74], [228, 39]],
+          "miss": [[111, 74], [111, 74], [111, 74], [111, 74]]
+        },
+        "props": [
+          {
+            "icon": "coin",
+            "route": [[72, 108], [72, 74], [150, 108], [189, 74]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          },
+          {
+            "icon": "rope",
+            "route": [[111, 108], [111, 108], [111, 108], [111, 108]],
+            "miss": [[111, 108], [111, 108], [111, 108], [111, 108]]
+          },
+          {
+            "icon": "eye",
+            "route": [[228, 39], [228, 39], [228, 39], [228, 39]],
+            "miss": [[228, 39], [228, 39], [228, 39], [228, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The book of rain",
+      "biome": "ink",
+      "goal": "Read the underside of the pressed leaf.",
+      "tell": "Even the picture in the book has a moving glint.",
+      "place": "Loose reflection",
+      "at": 1,
+      "wrong": "Light the page",
+      "reason": "The veins are hidden behind the paper.",
+      "moves": [
+        {
+          "keys": "Pin reflection",
+          "action": "Leave the reflection on the silver puddle. Open the fieldbook above it."
+        },
+        {
+          "keys": "Lower Dew",
+          "action": "Catch the reflected sun below the page."
+        },
+        {
+          "keys": "Turn page",
+          "action": "Reflected light reaches the underside. A hollow stalk stands out."
+        }
+      ],
+      "insight": "Reflected light reaches the underside. A hollow stalk stands out.",
+      "icon": "book",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [72, 108], [111, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 74], [189, 39]],
+          "miss": [[72, 74], [72, 74], [228, 74], [228, 74]]
+        },
+        "props": [
+          {
+            "icon": "book",
+            "route": [[189, 108], [189, 108], [189, 108], [189, 108]],
+            "miss": [[189, 108], [189, 108], [189, 108], [189, 108]]
+          },
+          {
+            "icon": "mirror",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74]]
+          },
+          {
+            "icon": "sun",
+            "route": [[33, 39], [33, 39], [33, 39], [33, 39]],
+            "miss": [[33, 39], [33, 39], [33, 39], [33, 39]]
+          }
+        ]
+      },
+      "link": ["mirror", 0]
+    },
+    {
+      "name": "Root of daylight",
+      "biome": "grove",
+      "goal": "Make the first stalk bloom down into the cellar.",
+      "tell": "The empty stalk has the hollow outline from the pressed leaf.",
+      "place": "Sunstep",
+      "at": 5,
+      "wrong": "Light the leaf",
+      "reason": "The familiar stair curls and covers the silver pool.",
+      "moves": [
+        {
+          "keys": "Slide Dew",
+          "action": "Measure the offset from the old spot.",
+          "from": 0
+        },
+        {
+          "keys": "Release",
+          "action": "Give the bead to the passing shell.",
+          "from": 2
+        },
+        {
+          "keys": "Stand left",
+          "action": "Keep the stair cool with your hood.",
+          "from": 1
+        },
+        {
+          "keys": "Stitch high",
+          "action": "Pass the pinhole over the pool.",
+          "from": 3
+        },
+        {
+          "keys": "Aim down",
+          "action": "Return the reflected sun through the pinhole into its own stalk.",
+          "from": 4
+        }
+      ],
+      "icon": "flower",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [72, 108], [111, 108], [150, 108], [150, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [111, 108], [150, 108], [150, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [111, 74], [150, 74], [189, 74], [150, 39]],
+          "miss": [[72, 74], [111, 74], [111, 74], [150, 74], [189, 74], [228, 74]]
+        },
+        "props": [
+          {
+            "icon": "flower",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]]
+          },
+          {
+            "icon": "sun",
+            "route": [[33, 39], [33, 39], [33, 39], [33, 39], [33, 39], [33, 39]],
+            "miss": [[33, 39], [33, 39], [33, 39], [33, 39], [33, 39], [33, 39]]
+          },
+          {
+            "icon": "snail",
+            "route": [[72, 108], [111, 108], [150, 108], [189, 108], [189, 108], [189, 108]],
+            "miss": [[72, 108], [111, 108], [150, 108], [189, 108], [189, 108], [189, 108]]
+          },
+          {
+            "icon": "mirror",
+            "route": [[189, 108], [189, 108], [189, 108], [189, 108], [189, 108], [189, 108]],
+            "miss": [[189, 108], [189, 108], [189, 108], [189, 108], [189, 108], [189, 108]]
+          },
+          {
+            "icon": "coin",
+            "route": [[72, 108], [111, 74], [150, 108], [189, 74], [189, 74], [189, 74]],
+            "miss": [[72, 108], [111, 74], [150, 108], [189, 74], [189, 74], [189, 74]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["flower", 150, 39]
+}

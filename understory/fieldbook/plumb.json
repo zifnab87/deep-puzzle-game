@@ -1,0 +1,325 @@
+{
+  "slug": "plumb",
+  "name": "The Patient Weight",
+  "icon": "stone",
+  "topic": 0,
+  "short": "Pin a line and walk to pay it out.",
+  "idea": "Pin a line and walk to pay it out. Release to swing its weight through the same radius.",
+  "law": "Pin a line and walk to pay it out. Release to swing its weight through the same radius.",
+  "why": "A pendulum can probe beyond the screen. Its return arc measures a room that looks much shorter on the map.",
+  "rooms": [
+    {
+      "name": "Low fruit",
+      "biome": "mill",
+      "goal": "Brush the apple without touching the nest.",
+      "tell": "The weight stops exactly one line length from the nail.",
+      "place": "The Patient Weight",
+      "at": 2,
+      "wrong": "Release early",
+      "reason": "The arc passes above the stem.",
+      "moves": [
+        {
+          "keys": "Pin",
+          "action": "Fix the pivot over the branch."
+        },
+        {
+          "keys": "Back away",
+          "action": "Pay out to the scratch."
+        },
+        {
+          "keys": "Release",
+          "action": "The length fixes the lowest contact."
+        }
+      ],
+      "insight": "The length fixes the lowest contact.",
+      "icon": "fruit",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [189, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [72, 74], [150, 108], [189, 74]],
+          "miss": [[72, 108], [72, 74], [72, 74], [111, 74]]
+        },
+        "props": [
+          {
+            "icon": "fruit",
+            "route": [[189, 39], [189, 74], [189, 74], [189, 108]],
+            "miss": [[189, 39], [189, 74], [189, 74], [189, 74]]
+          },
+          {
+            "icon": "pin",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Flying nail",
+      "biome": "ink",
+      "goal": "Reach the top balcony.",
+      "tell": "The line stays tight as its nail rises.",
+      "place": "Low fruit",
+      "at": 1,
+      "wrong": "Pin wall",
+      "reason": "The return ends under the balcony.",
+      "moves": [
+        {
+          "keys": "Pin kite",
+          "action": "Hook its lower spar."
+        },
+        {
+          "keys": "Wait",
+          "action": "Let the string draw tight."
+        },
+        {
+          "keys": "Swing",
+          "action": "A moving pivot lifts the whole arc."
+        }
+      ],
+      "insight": "A moving pivot lifts the whole arc.",
+      "icon": "kite",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [111, 108], [150, 108], [228, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [228, 39]],
+          "miss": [[72, 108], [72, 108], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "kite",
+            "route": [[72, 39], [111, 39], [150, 39], [150, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          },
+          {
+            "icon": "stone",
+            "route": [[189, 108], [189, 108], [189, 108], [189, 108]],
+            "miss": [[189, 108], [189, 108], [189, 108], [189, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Short way home",
+      "biome": "dusk",
+      "goal": "Clear the low window on the way back.",
+      "tell": "String wraps round protruding nails.",
+      "place": "Flying nail",
+      "at": 2,
+      "wrong": "Pass below",
+      "reason": "The long swing catches the sill.",
+      "moves": [
+        {
+          "keys": "Throw high",
+          "action": "Pass over the second nail."
+        },
+        {
+          "keys": "Pull",
+          "action": "The near nail takes up most of the cord."
+        },
+        {
+          "keys": "Release",
+          "action": "The last bend becomes the new pivot."
+        }
+      ],
+      "insight": "The last bend becomes the new pivot.",
+      "icon": "pin",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 108], [228, 108]],
+          "miss": [[72, 108], [111, 74], [111, 135], [150, 135]]
+        },
+        "props": [
+          {
+            "icon": "pin",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          },
+          {
+            "icon": "pin",
+            "route": [[111, 74], [111, 74], [111, 74], [111, 74]],
+            "miss": [[111, 74], [111, 74], [111, 74], [111, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "A distant knock",
+      "biome": "night",
+      "goal": "Ring the flooded bell from below.",
+      "tell": "The jar catches a splash after every missed swing.",
+      "place": "Weightless stone",
+      "link": ["echo", 1],
+      "at": 3,
+      "wrong": "Scoop late",
+      "reason": "The splash replaces the strike.",
+      "moves": [
+        {
+          "keys": "Clip jar",
+          "action": "Hang it below the weight."
+        },
+        {
+          "keys": "Seal at apex",
+          "action": "Catch the knock on the high ledge."
+        },
+        {
+          "keys": "Tip at bottom",
+          "action": "The return can deliver a blow from beneath."
+        }
+      ],
+      "insight": "The return can deliver a blow from beneath.",
+      "icon": "bell",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [72, 108], [111, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [228, 39], [150, 135]],
+          "miss": [[72, 108], [111, 108], [228, 39], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "bell",
+            "route": [[228, 39], [228, 39], [228, 39], [228, 39]],
+            "miss": [[228, 39], [228, 39], [228, 39], [228, 39]]
+          },
+          {
+            "icon": "jar",
+            "route": [[150, 135], [150, 135], [150, 135], [150, 135]],
+            "miss": [[150, 135], [150, 135], [150, 135], [150, 135]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Uncharted swing",
+      "biome": "rain",
+      "goal": "Locate the shaft beyond the map frame.",
+      "tell": "The border ticks twice on a single outward swing.",
+      "place": "A mute compass",
+      "link": ["toll", 4],
+      "at": 2,
+      "wrong": "Count both",
+      "reason": "One tick is the map edge answering.",
+      "moves": [
+        {
+          "keys": "Pin margin",
+          "action": "Hang the weight outside the picture."
+        },
+        {
+          "keys": "Mute edge",
+          "action": "Keep only the second impact."
+        },
+        {
+          "keys": "Mark return",
+          "action": "The unseen part of the arc measures the hidden shaft."
+        }
+      ],
+      "insight": "The unseen part of the arc measures the hidden shaft.",
+      "icon": "book",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [72, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [267, 39], [33, 39]],
+          "miss": [[72, 108], [111, 108], [228, 39], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "book",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "pin",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Bottomless tree",
+      "biome": "mill",
+      "goal": "Sound the hollow directly under the apple tree.",
+      "tell": "A tiny nail interrupts the drawn trunk.",
+      "place": "Low fruit",
+      "at": 4,
+      "wrong": "Swing full",
+      "reason": "The long arc hits the familiar fruit.",
+      "moves": [
+        {
+          "keys": "Measure",
+          "action": "Pay out one trunk length.",
+          "from": 0
+        },
+        {
+          "keys": "Wrap",
+          "action": "Catch the tiny nail.",
+          "from": 2
+        },
+        {
+          "keys": "Lift pivot",
+          "action": "Give it to the kite.",
+          "from": 1
+        },
+        {
+          "keys": "Mark",
+          "action": "Line up the missing arc with the root.",
+          "from": 4
+        },
+        {
+          "keys": "Tip jar",
+          "action": "Pour the strike below the soil and follow the opening.",
+          "from": 3
+        }
+      ],
+      "icon": "portal",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 108], [111, 74], [150, 135]],
+          "miss": [[33, 108], [72, 108], [111, 108], [150, 108], [150, 108], [150, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [72, 74], [150, 108], [189, 74], [189, 74], [150, 135]],
+          "miss": [[72, 108], [72, 74], [150, 108], [189, 74], [189, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "portal",
+            "route": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]],
+            "miss": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]]
+          },
+          {
+            "icon": "pin",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39], [111, 39], [111, 39]]
+          },
+          {
+            "icon": "jar",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74], [189, 74], [189, 74]]
+          },
+          {
+            "icon": "kite",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["portal", 150, 135]
+}

@@ -1,0 +1,325 @@
+{
+  "slug": "echo",
+  "name": "The Thief of Sounds",
+  "icon": "jar",
+  "topic": 2,
+  "short": "A jar keeps the last sound to enter its mouth.",
+  "idea": "A jar keeps the last sound to enter its mouth. Pour it out anywhere, force intact.",
+  "law": "A jar keeps the last sound to enter its mouth. Pour it out anywhere, force intact.",
+  "why": "Your own footsteps are contamination until you need someone walking behind a door. The sound of arriving has a location too.",
+  "rooms": [
+    {
+      "name": "A second bird",
+      "biome": "cave",
+      "goal": "Draw the crow to the empty nest.",
+      "tell": "A falling jar lands with a chirp.",
+      "place": "The Thief of Sounds",
+      "at": 2,
+      "wrong": "Run uncorked",
+      "reason": "Your footsteps scare the bird away.",
+      "moves": [
+        {
+          "keys": "Catch",
+          "action": "Open under the crow."
+        },
+        {
+          "keys": "Stopper",
+          "action": "Walk to the nest in silence."
+        },
+        {
+          "keys": "Tip",
+          "action": "A call can come from an empty nest."
+        }
+      ],
+      "insight": "A call can come from an empty nest.",
+      "icon": "crow",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [189, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [72, 39], [150, 74], [189, 74]],
+          "miss": [[72, 74], [72, 39], [111, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "crow",
+            "route": [[72, 39], [189, 39], [189, 39], [189, 74]],
+            "miss": [[72, 39], [189, 39], [189, 39], [189, 39]]
+          },
+          {
+            "icon": "nest",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Weightless stone",
+      "biome": "night",
+      "goal": "Move a box through bars.",
+      "tell": "Dust jumps when the stone lands.",
+      "place": "A second bird",
+      "at": 1,
+      "wrong": "Record bounce",
+      "reason": "The second impact barely shakes the dust.",
+      "moves": [
+        {
+          "keys": "Open",
+          "action": "Face the falling stone."
+        },
+        {
+          "keys": "Seal early",
+          "action": "Keep only the first thump."
+        },
+        {
+          "keys": "Pour",
+          "action": "The sound keeps its original force."
+        }
+      ],
+      "insight": "The sound keeps its original force.",
+      "icon": "stone",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [228, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 74]],
+          "miss": [[72, 108], [72, 108], [72, 74], [72, 74]]
+        },
+        "props": [
+          {
+            "icon": "stone",
+            "route": [[111, 39], [111, 108], [111, 108], [111, 108]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39]]
+          },
+          {
+            "icon": "box",
+            "route": [[189, 74], [189, 74], [189, 74], [228, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Imaginary guest",
+      "biome": "kiln",
+      "goal": "Make the porter look outside.",
+      "tell": "Heavy steps turn the peephole outward.",
+      "place": "Weightless stone",
+      "at": 2,
+      "wrong": "Walk softly",
+      "reason": "The porter hears only cloth.",
+      "moves": [
+        {
+          "keys": "Unseal",
+          "action": "Run on the wooden floor."
+        },
+        {
+          "keys": "Slide jar",
+          "action": "Send it under the door."
+        },
+        {
+          "keys": "Tip",
+          "action": "Your own footsteps can arrive ahead of you."
+        }
+      ],
+      "insight": "Your own footsteps can arrive ahead of you.",
+      "icon": "boot",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [111, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 74], [228, 74]],
+          "miss": [[72, 74], [111, 74], [111, 74], [111, 74]]
+        },
+        "props": [
+          {
+            "icon": "boot",
+            "route": [[111, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[111, 108], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "door",
+            "route": [[228, 74], [228, 74], [228, 74], [228, 74]],
+            "miss": [[228, 74], [228, 74], [228, 74], [228, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Downstream",
+      "biome": "frost",
+      "goal": "Call the fish from the dry bank.",
+      "tell": "Ripples leave the lower pipe in time with a drip.",
+      "place": "Over the rim",
+      "link": ["reed", 2],
+      "at": 2,
+      "wrong": "Pour into pool",
+      "reason": "The bank absorbs the call.",
+      "moves": [
+        {
+          "keys": "Prime reed",
+          "action": "Connect both mouths."
+        },
+        {
+          "keys": "Seat jar",
+          "action": "Press the rim against the full tube."
+        },
+        {
+          "keys": "Pour",
+          "action": "A sealed column moves the sound source."
+        }
+      ],
+      "insight": "A sealed column moves the sound source.",
+      "icon": "fish",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [72, 108], [150, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 108], [228, 135]],
+          "miss": [[72, 74], [111, 74], [228, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "fish",
+            "route": [[228, 135], [228, 135], [189, 135], [150, 108]],
+            "miss": [[228, 135], [228, 135], [228, 135], [228, 135]]
+          },
+          {
+            "icon": "wind",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The entry note",
+      "biome": "coast",
+      "goal": "Find the hidden singer of the arrival chime.",
+      "tell": "An inverted book illustration shows a jar on the threshold.",
+      "place": "The book of rain",
+      "link": ["dew", 4],
+      "at": 1,
+      "wrong": "Enter first",
+      "reason": "Your welcome plays while the jar is still packed.",
+      "moves": [
+        {
+          "keys": "Read below",
+          "action": "Find which side the jar faces."
+        },
+        {
+          "keys": "Place outside",
+          "action": "Step through with the jar open."
+        },
+        {
+          "keys": "Seal",
+          "action": "The arrival chime is an ordinary sound."
+        }
+      ],
+      "insight": "The arrival chime is an ordinary sound.",
+      "icon": "bell",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [72, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[33, 74], [111, 74], [150, 74], [33, 74]],
+          "miss": [[33, 74], [33, 74], [111, 108], [111, 108]]
+        },
+        "props": [
+          {
+            "icon": "bell",
+            "route": [[33, 39], [33, 39], [33, 39], [33, 39]],
+            "miss": [[33, 39], [33, 39], [33, 39], [33, 39]]
+          },
+          {
+            "icon": "book",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Someone home",
+      "biome": "cave",
+      "goal": "Bring the chick to the back of the first birdhouse.",
+      "tell": "The entrance chime ends with a faint chick calling back.",
+      "place": "A second bird",
+      "at": 5,
+      "wrong": "Pour outside",
+      "reason": "The adult arrives and blocks the tiny door.",
+      "moves": [
+        {
+          "keys": "Leave jar",
+          "action": "Catch the welcome before entering.",
+          "from": 4
+        },
+        {
+          "keys": "Run inside",
+          "action": "Approach the door. Keep the answering chick’s call by shielding the jar from your steps.",
+          "from": 2
+        },
+        {
+          "keys": "Tap glass",
+          "action": "Pour the call softly against the post. Record only its faint answering echo.",
+          "from": 1
+        },
+        {
+          "keys": "Prime tube",
+          "action": "Use the full reed to carry the sound inside the wall.",
+          "from": 3
+        },
+        {
+          "keys": "Pour",
+          "action": "The chick walks to the sound of a second bird and opens the rear door.",
+          "from": 0
+        }
+      ],
+      "icon": "door",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 108], [72, 108], [72, 108]],
+          "miss": [[33, 108], [72, 108], [111, 108], [150, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[33, 74], [111, 74], [150, 74], [150, 108], [72, 74], [33, 39]],
+          "miss": [[33, 74], [111, 74], [150, 74], [150, 108], [72, 74], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "door",
+            "route": [[33, 39], [33, 39], [33, 39], [33, 39], [33, 39], [33, 39]],
+            "miss": [[33, 39], [33, 39], [33, 39], [33, 39], [33, 39], [33, 39]]
+          },
+          {
+            "icon": "crow",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39], [72, 39], [72, 39]]
+          },
+          {
+            "icon": "wind",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "stone",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39], [111, 39], [111, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["door", 33, 39]
+}

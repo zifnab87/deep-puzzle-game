@@ -11,9 +11,8 @@ const REWIND_END := 0.438
 const MARKS := [0.0,0.31,0.62]
 var last_ui := -1
 var source := -1
-var return_time := -1.0
-var return_step := 5
-var resume_lesson := true
+var history := []
+var source_family := -1
 var input_index := 0
 const LONG_MARKS := [0.0,0.2,0.4,0.6,0.8]
 
@@ -36,9 +35,14 @@ var resume_drag := false
 var seconds := 9.0
 var pending_write := 0.0
 var testing := false
+var road := preload("res://art/road.gd").new()
+var resume_road := false
 
 func _ready():
 	entries = Catalogue.read()
+	theatre.catalogue = entries
+	road.z_index = 2
+	theatre.add_child(road)
 	if entries.is_empty():
 		return
 	%Logo.texture = Pixel.sprite("moth")
@@ -50,6 +54,7 @@ func _ready():
 	load_visit()
 	book.setup(entries,marks,notes)
 	book.selected.connect(open_at)
+	book.related.connect(open_related)
 	book.dismissed.connect(close_book)
 	book.notes_changed.connect(queue_save)
 	%Library.pressed.connect(browse.bind(false))
@@ -85,9 +90,14 @@ func _ready():
 
 func present(index: int):
 	step = clampi(index,0,5)
-	%Back.visible = return_time>=0 and step<5
+	%Back.visible = not history.is_empty()
+	if %Back.visible:
+		var prev: Dictionary = history.back()
+		%Back.text = "←   Back to %02d   /   room %d" % [prev.family+1,prev.step+1]
+		%Back.tooltip_text = entries[prev.family].name+" • "+entries[prev.family].rooms[prev.step].name
 	var family: Dictionary = entries[current]
 	var room: Dictionary = family.rooms[step]
+	road.prepare(family.slug,step)
 	%Folio.text = "MECHANIC  %02d / %02d       •       ROOM  %d / 6       /       %s" % [current+1,entries.size(),step+1,room.name.to_upper()]
 	%Library.text = "All mechanics   /   %d" % entries.size()
 	%Title.text = family.name
@@ -158,6 +168,7 @@ func refresh_input(room: Dictionary, fail: bool, rewinding: bool):
 		%Input.text = "‹‹   REWIND"
 		%Explanation.text = room.reason
 		tint = Color("f6ce84")
+	source_family = current
 	source = int(move.get("from",-1))
 	if source<0:
 		for i in step:
@@ -172,6 +183,12 @@ func refresh_input(room: Dictionary, fail: bool, rewinding: bool):
 		%Ability.text = room.tell
 		%AbilityLabel.text = "THE OLD CLUE   /   "+entries[current].rooms[0].name.to_upper()
 		source = 0
+	if room.has("partner") and step!=5:
+		source_family = room.partner
+		source = int(room.link[1])
+		%AbilityLabel.text = "PAIR WITH  /  %s  ↗" % entries[source_family].name.to_upper()
+	if source>=0:
+		%GoToSource.tooltip_text = entries[source_family].name+" • "+entries[source_family].rooms[source].name
 	fit_wrapped(%Ability,18,14)
 	%GoToSource.visible = source>=0
 	fit(%AbilityLabel,16,12)
@@ -192,25 +209,31 @@ func refresh_input(room: Dictionary, fail: bool, rewinding: bool):
 	if not Engine.is_editor_hint() and playing and not scrubbing:
 		if rewinding:
 			score.chime(0,-24)
-		elif entries[current].slug not in ["thread","script","resonance","interval"]:
+		elif entries[current].slug != "thread":
 			score.chime(1 if wrong else 3+input_index*2,-24)
 
 func inspect_lesson():
 	if source<0:
 		return
-	if return_time<0:
-		return_step = step
-		return_time = time
-		resume_lesson = playing
-		%Back.text = "←   Return to room %d" % (step+1)
-	present(source)
+	visit(source_family,source)
+
+func open_related(index: int, beat: int):
+	close_book()
+	visit(index,beat)
+
+func visit(index: int, beat: int):
+	history.append({"family":current,"step":step,"time":time,"playing":playing})
+	current = index
+	present(beat)
 
 func return_from_lesson():
-	var resume := return_time
-	return_time = -1
-	present(return_step)
-	scrub(maxf(0,resume))
-	playing = resume_lesson and time<1
+	if history.is_empty():
+		return
+	var prior: Dictionary = history.pop_back()
+	current = prior.family
+	present(prior.step)
+	scrub(prior.time)
+	playing = prior.playing and time<1
 	transport()
 
 func jump_to_input(k: int):
@@ -307,12 +330,12 @@ func scrub(amount: float):
 	cue()
 
 func advance(direction: int):
-	return_time = -1.0
+	history.clear()
 	current = posmod(current+direction,entries.size())
 	present(0)
 
 func shuffle():
-	return_time = -1.0
+	history.clear()
 	var candidates := []
 	for i in entries.size():
 		if i not in seen:
@@ -326,7 +349,7 @@ func shuffle():
 	present(0)
 
 func pick(slot: int):
-	return_time = -1.0
+	history.clear()
 	present(slot)
 
 func browse(saved: bool):
@@ -337,7 +360,7 @@ func read_chain():
 
 func open_at(index: int, beat: int):
 	close_book()
-	return_time = -1.0
+	history.clear()
 	current = index
 	present(beat)
 
@@ -360,14 +383,49 @@ func _process(dt: float):
 	if sound and (time<FAIL_END or time>=REWIND_END):
 		score.effect(entries[current].slug,step,theatre.play.bad,prior,theatre.play.t)
 	if time>=1:
-		if continuous and step<5 and return_time<0:
+		if continuous and step<5 and history.is_empty():
 			present(step+1)
 		else:
 			playing = false
 			transport()
 			score.chime(9)
 
+func draw_road(event: InputEvent) -> bool:
+	if not road.visible or book.visible or scrubbing:
+		return false
+	if not (event is InputEventMouseButton or event is InputEventMouseMotion):
+		return false
+	var panel: Control = %Theatre
+	var local: Vector2 = panel.get_global_transform_with_canvas().affine_inverse() * event.position
+	var p: Vector2 = local*Vector2(300,160)/panel.size
+	if event is InputEventMouseMotion:
+		if road.held:
+			road.move_pen(p)
+		return road.held
+	if event.button_index!=MOUSE_BUTTON_RIGHT:
+		return false
+	if event.pressed and Rect2(Vector2.ZERO,panel.size).has_point(local):
+		resume_road = playing
+		playing = false
+		road.begin(p)
+		transport()
+	elif not event.pressed and road.held:
+		playing = resume_road
+		if road.end(p):
+			visit(0,5)
+			solution()
+			score.chime(11)
+		transport()
+	else:
+		return false
+	return true
+
 func _input(event: InputEvent):
+	if not Engine.is_editor_hint() and draw_road(event):
+		get_viewport().set_input_as_handled()
+		return
+	if road.held:
+		return
 	if Engine.is_editor_hint() or not event is InputEventKey or not event.pressed or event.echo:
 		return
 	if book.visible:
@@ -415,10 +473,18 @@ func write_visit():
 		return
 	pending_write = 0
 	var file := ConfigFile.new()
-	var values := {"chain": current,"step":return_step if return_time>=0 else step,"saved":marks,"notes":notes,"seen":seen,
+	# Slugs keep marks and annotations attached to their own mechanism across edits.
+	file.load(PREFS)
+	var home: Dictionary = history.front() if not history.is_empty() else {"family":current,"step":step}
+	var values := {"slug": entries[home.family].slug,"step":home.step,
+		"saved":marks.map(func(i): return entries[i].slug),
+		"seen":seen.map(func(i): return entries[i].slug),
+		"notes":{} ,
 		"speed":speed,"continuous":continuous,"sound":sound}
+	for i in notes:
+		values.notes[entries[i].slug] = notes[i]
 	for field in values:
-		file.set_value("reader",field,values[field])
+		file.set_value("atlas",field,values[field])
 	var result := file.save(PREFS)
 	book.confirm_write(result==OK)
 
@@ -428,11 +494,22 @@ func load_visit():
 	var file := ConfigFile.new()
 	if file.load(PREFS) != OK:
 		return
-	current = clampi(file.get_value("reader","chain",0),0,entries.size()-1)
-	step = clampi(file.get_value("reader","step",0),0,5)
-	speed = clampi(file.get_value("reader","speed",0),0,SPEEDS.size()-1)
-	continuous = file.get_value("reader","continuous",false)
-	sound = file.get_value("reader","sound",false)
-	notes = file.get_value("reader","notes",{})
-	marks = file.get_value("reader","saved",[])
-	seen = file.get_value("reader","seen",[])
+	var legacy := not file.has_section("atlas")
+	var section := "reader" if legacy else "atlas"
+	var slugs := entries.map(func(item): return item.slug)
+	current = maxi(0,slugs.find(file.get_value(section,"slug","thread")))
+	if not legacy or file.get_value(section,"chain",0)==0:
+		step = clampi(file.get_value(section,"step",0),0,5)
+	speed = clampi(file.get_value(section,"speed",0),0,SPEEDS.size()-1)
+	continuous = file.get_value(section,"continuous",false)
+	sound = file.get_value(section,"sound",false)
+	var memos: Dictionary = file.get_value(section,"notes",{})
+	# Only Red Thread has a counterpart in the old numeric catalogue.
+	for i in range(1 if legacy else entries.size()):
+		var key = 0 if legacy else slugs[i]
+		if key in memos:
+			notes[i] = memos[key]
+		if key in file.get_value(section,"saved",[]):
+			marks.append(i)
+		if key in file.get_value(section,"seen",[]):
+			seen.append(i)

@@ -1,0 +1,330 @@
+{
+  "slug": "prism",
+  "name": "The Split Lantern",
+  "icon": "prism",
+  "topic": 1,
+  "short": "Pull two colours apart.",
+  "idea": "Pull two colours apart. Amber warms whatever it touches. Teal shows what is under it. Together they make ordinary white.",
+  "law": "Pull two colours apart. Amber warms whatever it touches. Teal shows what is under it. Together they make ordinary white.",
+  "why": "Seeing a secret and changing it require different paths for the same light. White is a deliberate way to cross safely.",
+  "rooms": [
+    {
+      "name": "Cold script",
+      "biome": "cave",
+      "goal": "Read the mark beneath the wax.",
+      "tell": "One side of the glass reveals buried veins.",
+      "place": "The Split Lantern",
+      "at": 2,
+      "wrong": "Aim white",
+      "reason": "The wax shines but nothing shows.",
+      "moves": [
+        {
+          "keys": "Hold",
+          "action": "Split the beam."
+        },
+        {
+          "keys": "Tilt",
+          "action": "Send teal alone onto wax."
+        },
+        {
+          "keys": "Read",
+          "action": "Teal reaches beneath a surface."
+        }
+      ],
+      "insight": "Teal reaches beneath a surface.",
+      "icon": "rune",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 39]],
+          "miss": [[72, 108], [111, 74], [189, 74], [189, 74]]
+        },
+        "props": [
+          {
+            "icon": "rune",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39]]
+          },
+          {
+            "icon": "lamp",
+            "route": [[72, 108], [72, 108], [72, 108], [72, 108]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Warm corner",
+      "biome": "night",
+      "goal": "Melt one corner of the ice raft.",
+      "tell": "Amber makes a single edge drip.",
+      "place": "Cold script",
+      "at": 2,
+      "wrong": "Flood blue",
+      "reason": "The frozen fish becomes visible but stays trapped.",
+      "moves": [
+        {
+          "keys": "Split",
+          "action": "Find the air seam in teal."
+        },
+        {
+          "keys": "Turn",
+          "action": "Trade colours at the seam."
+        },
+        {
+          "keys": "Pull",
+          "action": "Amber changes the surface that teal revealed."
+        }
+      ],
+      "insight": "Amber changes the surface that teal revealed.",
+      "icon": "ice",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 74], [189, 108]],
+          "miss": [[72, 74], [111, 74], [189, 39], [189, 39]]
+        },
+        "props": [
+          {
+            "icon": "ice",
+            "route": [[189, 108], [189, 108], [189, 108], [150, 135]],
+            "miss": [[189, 108], [189, 108], [189, 108], [189, 108]]
+          },
+          {
+            "icon": "lamp",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The safe colour",
+      "biome": "kiln",
+      "goal": "Carry light past a fragile flower.",
+      "tell": "Either colour makes the bud close.",
+      "place": "Warm corner",
+      "at": 2,
+      "wrong": "Separate early",
+      "reason": "The flower shrivels before you cross.",
+      "moves": [
+        {
+          "keys": "Align",
+          "action": "Make the two spots coincide."
+        },
+        {
+          "keys": "Walk",
+          "action": "Keep them together through the bed."
+        },
+        {
+          "keys": "Split beyond",
+          "action": "White carries light with neither special effect."
+        }
+      ],
+      "insight": "White carries light with neither special effect.",
+      "icon": "flower",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 74], [189, 74]],
+          "miss": [[72, 74], [111, 74], [150, 39], [150, 39]]
+        },
+        "props": [
+          {
+            "icon": "flower",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "lamp",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Distant halves",
+      "biome": "frost",
+      "goal": "Read a ceiling seed while thawing its roots.",
+      "tell": "The bead carries one colour at a time.",
+      "place": "Snail lamp",
+      "link": ["dew", 2],
+      "at": 2,
+      "wrong": "Move both",
+      "reason": "The ceiling warms and seals itself.",
+      "moves": [
+        {
+          "keys": "Set amber",
+          "action": "Park it over the roots."
+        },
+        {
+          "keys": "Brush dew",
+          "action": "Leave teal on a climbing bead."
+        },
+        {
+          "keys": "Wait",
+          "action": "Independent paths can share one source."
+        }
+      ],
+      "insight": "Independent paths can share one source.",
+      "icon": "drop",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [189, 39], [228, 39]],
+          "miss": [[72, 74], [111, 74], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "drop",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39]]
+          },
+          {
+            "icon": "mirror",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "An erased footnote",
+      "biome": "coast",
+      "goal": "Expose the map underneath the field notes.",
+      "tell": "Ink appears in teal and curls away in amber.",
+      "place": "Missing ink",
+      "link": ["plate", 4],
+      "at": 2,
+      "wrong": "Light whole page",
+      "reason": "The heat erases the clue.",
+      "moves": [
+        {
+          "keys": "Print",
+          "action": "Keep only the stationary margins."
+        },
+        {
+          "keys": "Split",
+          "action": "Send amber into the blank border."
+        },
+        {
+          "keys": "Read teal",
+          "action": "The hidden page has the same wax scar as the entrance."
+        }
+      ],
+      "insight": "The hidden page has the same wax scar as the entrance.",
+      "icon": "book",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [150, 39]],
+          "miss": [[72, 108], [111, 74], [189, 39], [189, 39]]
+        },
+        "props": [
+          {
+            "icon": "book",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          },
+          {
+            "icon": "lamp",
+            "route": [[72, 108], [72, 108], [72, 108], [72, 108]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "White lie",
+      "biome": "cave",
+      "goal": "Read the entrance without waking the thing underneath.",
+      "tell": "The original mark is the pupil of a sleeping eye.",
+      "place": "Cold script",
+      "at": 5,
+      "wrong": "Keep teal",
+      "reason": "The pupil sees you and closes the passage.",
+      "moves": [
+        {
+          "keys": "Reveal",
+          "action": "Find the scar with teal.",
+          "from": 0
+        },
+        {
+          "keys": "Compare",
+          "action": "Match the page beneath the notes.",
+          "from": 4
+        },
+        {
+          "keys": "Warm",
+          "action": "Soften only the scar.",
+          "from": 1
+        },
+        {
+          "keys": "Divert",
+          "action": "Park teal away from the eye on a travelling bead.",
+          "from": 3
+        },
+        {
+          "keys": "Rejoin",
+          "action": "Close the beams into white and enter under its gaze.",
+          "from": 2
+        }
+      ],
+      "icon": "portal",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 74], [189, 39], [150, 108]],
+          "miss": [[33, 108], [72, 108], [111, 108], [150, 74], [189, 39], [189, 39]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 74], [189, 39], [189, 74], [150, 108]],
+          "miss": [[72, 74], [111, 74], [150, 74], [189, 39], [189, 74], [228, 39]]
+        },
+        "props": [
+          {
+            "icon": "portal",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "rune",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39], [189, 39], [189, 39]]
+          },
+          {
+            "icon": "ice",
+            "route": [[189, 108], [189, 108], [189, 108], [189, 108], [189, 108], [189, 108]],
+            "miss": [[189, 108], [189, 108], [189, 108], [189, 108], [189, 108], [189, 108]]
+          },
+          {
+            "icon": "drop",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39], [111, 39], [111, 39]]
+          },
+          {
+            "icon": "book",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["portal", 150, 108]
+}

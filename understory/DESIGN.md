@@ -1,818 +1,602 @@
-# Choosing one mechanic to build around
+# Understory · Following a rule home
 
-The twenty studies are alternatives. Each has a single starting rule, a sequence of wrong predictions and a final return that draws on the earlier experiments. The sequence can be viewed in any order. The notes below contain spoilers.
+**Design notes and spoilers.** Each entry is a proposal for a tool or a property of the world. Try to predict the next consequence before reading the walkthrough. The numbered links below open the authored room data. In Godot, search the same number in the index.
 
-## Three I would test first
+## Three routes worth watching
 
-**For a game about movement, start with The Red Thread.** It uses a jump to control something beyond the jump. A high route delays a moving weight. A second reading of the same high route avoids an unwanted contact. The last room changes your reason for acting without changing what the controls do.
+### One warm leaf
 
-**For a game about knowledge, start with The Office of Names.** An apple wearing a key label works on a machine that checks labels. It still has the size and weight of an apple. Once players understand who or what can read a sign, they can make predictions about a new district without a new tutorial.
+Begin at **02.1**. A sun spot curls a leaf into a step. In **02.2** interrupt the light and walk across the flat leaf. In **02.3** leave the drop on an animal. It carries the focus without your hand. **01.2** supplies an opaque object that can cross a light beam on an independently timed path. The pinhole in the clasp in **02.4** narrows the light, so an eye can blink without darkening an entire bed. Try the reflection from **18.1** on the book in **02.5**. The image reveals a hollow stalk.
 
-**For a game with a surprising second half, start with The House in Your Bag.** One set of environmental rules governs what happens in the world and what happens inside an ordinary-looking inventory. When the player can enter that space, arranging equipment has already been a form of architecture for hours.
+At **02.6**, letting the old step curl would cover the pool. Stand in the beam to keep it flat. Let the moving shell carry the bead, pass the shuttle over the reflection and send the sun back up into its own stalk. If a player first tries to aim at the leaf again, they have made the prediction the opening should teach.
 
-These are design recommendations. The tests at the end of each study are proposed experiments for a future playable prototype.
+### A hand on the other side
 
-## Index
+**27.1** separates the checkpoint post from its cloth. **27.2** distinguishes an adjacent window from the length of the walk to it. **27.3** asks where a return goes if the post itself rides an elevator. In **28.4**, hold the tack over nothing before the return. The first surface that crosses that point in the arriving view sticks. In **31.5**, pin the crest of a paused wake and scroll the chart underneath it. In **31.6**, a jar of connected water from **29** lets a footstep launch a ship on paper.
 
-| No. | Core mechanic | What to watch for | Return |
-| --- | --- | --- | --- |
-| 01 | [The Red Thread](#thread) | Sew a route for a moving brass weight. | The night shift |
-| 02 | [A Pocket of Down](#down) | Trade gravity with marked objects. | The fourth fruit |
-| 03 | [The Stolen Hole](#aperture) | Lift a hole and put it somewhere else. | The bottomless door |
-| 04 | [The Held Note](#resonance) | Sing to stop things tuned to a note. | A silent third voice |
-| 05 | [The Last Landing](#courier) | A moth carries a trace of its last landing. | The unread letter |
-| 06 | [A Crease in the World](#fold) | Fold a distant surface onto your own. | The reverse of home |
-| 07 | [The Black Stair](#silhouette) | Stand on shadows. Light erases them. | The stair that isn’t |
-| 08 | [One Sea](#waterline) | Many pools share a single supply of water. | What the sea remembers |
-| 09 | [The Quiet Boot](#impulse) | Steal an impact and spend it in one kick. | Strike from below |
-| 10 | [The Walking Alphabet](#script) | Read one word in ink, motion and maps. | The word for silence |
-| 11 | [The Unattended Body](#sleep) | Dream while your body keeps moving. | Your own visitor |
-| 12 | [A Coat of Weather](#sail) | Catch air and teach a room to blow. | Down the updraft |
-| 13 | [An Orchard of Hours](#seasons) | Pass a year between living things. | The parent of the tree |
-| 14 | [The Office of Names](#names) | Exchange labels to change how things act. | Who owns the key? |
-| 15 | [The Brass Viewfinder](#frame) | Turn apparent size into real size. | An eye in the cup |
-| 16 | [The House in Your Bag](#satchel) | Your bag is a room you can enter. | Inside the lining |
-| 17 | [The Polite Reflection](#twin) | A twin copies only what it can see. | Bow to nobody |
-| 18 | [The Room Between Notes](#interval) | Move to change when echoes return. | Listen to the nest |
-| 19 | [A Smaller Inside](#dollhouse) | Send things through a working model. | The house nobody built |
-| 20 | [The Sky Is a Map](#atlas) | Connect two stars to make solid ground. | The first blank page |
+Try changing the order. Releasing the tack during the transition loses the droplet. An isolated raindrop cannot wake the bay. A useful failed attempt answers which of these two things went wrong.
 
-<a id="thread"></a>
+### The lost road
 
-## 01 · The Red Thread
+A thrown object, a map and the viewer can all carry partial evidence. In the first or last room of **47–50**, hold right click over the gold glint. The pin, bell and door stay put on each rubbing. Combine the pieces using those three landmarks. The clue is the line itself. The order of visits is irrelevant.
+
+<details>
+<summary>The drawing solution</summary>
+
+Open **51.6**. Hold the right mouse button on the low glint on the left. Go up until level with the path just above the pin. Travel right above the pin, then another two spans to the vertical under the bell. Go up toward the bell, right to the column above the door, then down. Release between the two sparks above the door. The red line leads to the tailor's hidden alarm. The Back button restores the original room.
+
+The stroke is sampled along the entire drag, including fast straight segments. A diagonal shortcut misses the corners. The viewer accepts a correct stroke even if none of the four rubbings have been seen.
+
+</details>
+
+## The 51 studies
+
+In the two partner columns the number after the dot is the room that supplies the rule. In the viewer, open the walkthrough for the reverse links. Each return reuses five earlier decisions within its study.
+
+| Study | First action | Combination | Deep secret | Return |
+| --- | --- | --- | --- | --- |
+| [01 · The Red Thread](fieldbook/thread.json) | Sew a route for a moving brass weight. | — | — | The night shift |
+| [02 · The Hanging Sun](fieldbook/dew.json) | Slide dew to focus a moving sun. | 01.2 The Red Thread | 19.1 A Mirror in Transit | Root of daylight |
+| [03 · The Walking Hedge](fieldbook/shade.json) | Roots chase the edge of a shadow. | 08.1 The Distance Keeper | 02.5 The Hanging Sun | Lift the orchard |
+| [04 · The Second Surface](fieldbook/film.json) | Two feet rest on water. | 03.2 The Walking Hedge | 02.3 The Hanging Sun | The ceiling pond |
+| [05 · The Thirsty Arch](fieldbook/reed.json) | Bend a full reed over a wall. | 04.3 The Second Surface | 03.1 The Walking Hedge | Inside the wall |
+| [06 · The Blinking Raft](fieldbook/raft.json) | A raft turns to face the brightest reflection. | 05.2 The Thirsty Arch | 04.3 The Second Surface | Stars below |
+| [07 · The Thief of Sounds](fieldbook/echo.json) | A jar keeps the last sound to enter its mouth. | 05.3 The Thirsty Arch | 02.5 The Hanging Sun | Someone home |
+| [08 · The Distance Keeper](fieldbook/snail.json) | Knock twice to set a snail’s stride. | 07.3 The Thief of Sounds | 03.2 The Walking Hedge | The dry mile |
+| [09 · The Listening Wood](fieldbook/grain.json) | Knock anywhere on bark. | 08.1 The Distance Keeper | 07.2 The Thief of Sounds | A hollow heel |
+| [10 · A Mouthful of Quiet](fieldbook/hush.json) | Hold your breath to swallow nearby sounds. | 07.3 The Thief of Sounds | 05.4 The Thirsty Arch | The first lullaby |
+| [11 · The Bell That Walks](fieldbook/toll.json) | Each strike moves a bell to the surface that answered first. | 01.1 The Red Thread | 10.1 A Mouthful of Quiet | Before the sound |
+| [12 · The Patient Weight](fieldbook/plumb.json) | Pin a line and walk to pay it out. | 07.2 The Thief of Sounds | 11.5 The Bell That Walks | Bottomless tree |
+| [13 · The Winding Road](fieldbook/wheel.json) | Roll a wheel over a surface to wind it. | 12.3 The Patient Weight | 08.3 The Distance Keeper | Mill at rest |
+| [14 · The Iron Orchard](fieldbook/magnet.json) | Drag a lodestone to pull iron. | 01.5 The Red Thread | 13.2 The Winding Road | Last nail |
+| [15 · The One-Way Garden](fieldbook/ratchet.json) | A pawl holds the furthest tooth reached. | 13.3 The Winding Road | 14.2 The Iron Orchard | The missing tooth |
+| [16 · The Borrowed Horizon](fieldbook/spool.json) | Hook the far end of a belt to scenery. | 15.1 The One-Way Garden | 12.5 The Patient Weight | Zero-length road |
+| [17 · The Patient Negative](fieldbook/plate.json) | Hold a glass plate still. | 03.1 The Walking Hedge | 01.5 The Red Thread | Empty orchard |
+| [18 · The Split Lantern](fieldbook/prism.json) | Pull two colours apart. | 02.3 The Hanging Sun | 17.5 The Patient Negative | White lie |
+| [19 · A Mirror in Transit](fieldbook/mirror.json) | Paint a mirror with what faces it. | 06.2 The Blinking Raft | 18.1 The Split Lantern | The face behind |
+| [20 · The Borrowed Blink](fieldbook/iris.json) | Close one eye to pin the foreground. | 19.3 A Mirror in Transit | 17.2 The Patient Negative | The bitten self |
+| [21 · The Long Wick](fieldbook/wick.json) | Draw a trail of oil. | 01.2 The Red Thread | 18.2 The Split Lantern | Return address |
+| [22 · The Bread Road](fieldbook/ant.json) | Scatter crumbs. | 08.1 The Distance Keeper | 19.5 A Mirror in Transit | Table for one |
+| [23 · The Painted Swarm](fieldbook/pollen.json) | Brush pollen onto a surface. | 01.5 The Red Thread | 20.2 The Borrowed Blink | The hive inside |
+| [24 · A Borrowed Root](fieldbook/graft.json) | Cut a sprout and press it onto another stump. | 03.1 The Walking Hedge | 23.5 The Painted Swarm | Sun beneath |
+| [25 · The Debt of Silk](fieldbook/web.json) | A spider repairs the shortest open tear. | 22.3 The Bread Road | 24.5 A Borrowed Root | One large hole |
+| [26 · The Empty Coat](fieldbook/molt.json) | Shed your coat against a surface. | 23.3 The Painted Swarm | 25.5 The Debt of Silk | The one inside |
+| [27 · The Unfinished Save](fieldbook/anchor.json) | Leave the flag behind when you rest. | 21.3 The Long Wick | 19.5 A Mirror in Transit | A third address |
+| [28 · The Stray Tack](fieldbook/cursor.json) | Push a brass tack through anything you can point at. | 27.1 The Unfinished Save | 20.2 The Borrowed Blink | Rain on the inside |
+| [29 · A Jar of Elsewhere](fieldbook/flask.json) | Seal a patch of air. | 04.3 The Second Surface | 28.3 The Stray Tack | The outer draft |
+| [30 · The Return Slip](fieldbook/receipt.json) | Stamp a moving parcel. | 01.4 The Red Thread | 27.3 The Unfinished Save | Unsent letter |
+| [31 · The Wake That Waits](fieldbook/wake.json) | Draw a wake while swimming. | 29.2 A Jar of Elsewhere | 28.2 The Stray Tack | The inland sea |
+| [32 · Winter’s Hem](fieldbook/frost.json) | Draw a cold seam through moving water. | 31.1 The Wake That Waits | 18.2 The Split Lantern | The falling stair |
+| [33 · The Firefly Relay](fieldbook/ember.json) | Touch a spark to a moving body. | 01.5 The Red Thread | 27.1 The Unfinished Save | Unlit lantern |
+| [34 · The Walking Hourglass](fieldbook/sand.json) | Only footsteps run this glass. | 08.2 The Distance Keeper | 28.4 The Stray Tack | The fourth print |
+| [35 · The Orchard Clock](fieldbook/ratios.json) | Move a weight along a clock hand. | 12.3 The Patient Weight | 03.1 The Walking Hedge | Zero hour |
+| [36 · The Memory of Ash](fieldbook/ash.json) | Sweep ash back into the outline it left. | 07.1 The Thief of Sounds | 21.3 The Long Wick | House of soot |
+| [37 · The Door on Its Side](fieldbook/hinge.json) | Hang a door by any two pins. | 35.1 The Orchard Clock | 27.2 The Unfinished Save | The standing fall |
+| [38 · Chalk for the Lost](fieldbook/chalk.json) | Mark a wall, then close your map. | 37.2 The Door on Its Side | 17.5 The Patient Negative | Behind the cliff |
+| [39 · The Ladder That Sheds](fieldbook/ladder.json) | Climb a rung and the lowest unoccupied rung slides to the free end. | 31.2 The Wake That Waits | 38.3 Chalk for the Lost | The first step |
+| [40 · The Sky Anchor](fieldbook/kite.json) | Pay out a kite line through moving air. | 29.1 A Jar of Elsewhere | 16.5 The Borrowed Horizon | Under the wind |
+| [41 · The Travelling Lock](fieldbook/lock.json) | Close two sluices around a section of river. | 04.3 The Second Surface | 05.2 The Thirsty Arch | The river returns |
+| [42 · The Winter Brood](fieldbook/brood.json) | Put a hollow egg over a moving thing. | 32.2 Winter’s Hem | 33.2 The Firefly Relay | The unlaid egg |
+| [43 · The Address of a Sound](fieldbook/post.json) | A crow flies to the last place it heard its own call. | 30.3 The Return Slip | 34.4 The Walking Hourglass | Home before dawn |
+| [44 · The Capricious Ferryman](fieldbook/ferry.json) | A frog jumps exactly the length of its shadow. | 39.1 The Ladder That Sheds | 40.3 The Sky Anchor | A skip inland |
+| [45 · The Sieve of Stars](fieldbook/sieve.json) | Hold a mesh across a falling stream. | 36.1 The Memory of Ash | 09.3 The Listening Wood | Rain upward |
+| [46 · The Walking Den](fieldbook/den.json) | Offer a hollow to a burrowing hare. | 26.1 The Empty Coat | 41.3 The Travelling Lock | The smaller inside |
+| [47 · The Other Side of Ink](fieldbook/rubbing.json) | Rub a blank page against a wall to copy its relief. | 45.2 The Sieve of Stars | 48.1 A Knot in the Margin | The starting lip |
+| [48 · A Knot in the Margin](fieldbook/knot.json) | Tie a loop around a route. | 44.2 The Capricious Ferryman | 49.2 The Homeward Plume | The first bend |
+| [49 · The Homeward Plume](fieldbook/flock.json) | A feather records the direction of the last flight through its square. | 43.3 The Address of a Sound | 50.1 The Keeper of Turns | The second bend |
+| [50 · The Keeper of Turns](fieldbook/lantern.json) | A lantern shell turns a notch with every crossing of its rim. | 42.3 The Winter Brood | 51.1 The Road Under the Road | A light behind |
+| [51 · The Road Under the Road](fieldbook/burrow.json) | Tap a hollow to send out dust. | 46.2 The Walking Den | 47.3 The Other Side of Ink | The lost road |
+
+## What changes on a return
+
+The first line of each study is the proposed rule. The last line names a failed prediction you can test at the original landmark. Use these as playtest questions when prototyping. Success in the viewer measures whether a sequence can be shown, without establishing how players will discover it.
+
+### 01 · The Red Thread
 
 Hold Stitch as you move. Release it and a brass shuttle runs your route from the start at constant speed. Only the shuttle has weight. Join the ends to repeat.
 
-Make path length tangible. A stair that jumps in place and a flat sprint can have the same endpoints but different durations. For a world map, keep a closed stitch running in the last room and let the next room hear it through a shared pipe.
+The path becomes a second pair of hands. Length buys time, height chooses contacts, and a closed path builds a clock. When you return, pressing the switch that first taught you about weight wipes out your progress.
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. The late train | On the first crossing the shuttle arrived later if you jumped. A longer arc gives you time to stand in the return passage. |
-| 2. Two dark beats | The eye only blinked where the path physically crossed its beam. You can avoid the plate by raising the return path just a little. |
-| 3. The hungry clasp | Taking the pebble meant losing the seed. Start before the unwanted object to give yourself room to avoid its touch. |
-| 4. A crossing in ink | One trip rang two bells in sequence. Count the touches that the shuttle makes, including the trip back. |
-| 5. The perpetual loom | When the last stitch touched the first one, the same shuttle kept coming back. Neither your presence nor a second launch was needed. |
+**The night shift** — Ring the tailor’s hidden alarm twice while keeping the main gate shut. The little bell above the first plate is wired to a second passage. The mark under the bell is a loop, and the floor switch cancels its count.
 
-### The return · The night shift
+Try *Run back over the plate*. The first chime registers, then the weight hits the plate. The small counter empties. Opening the obvious door is what erases your progress.
 
-Ring the tailor’s hidden alarm twice while keeping the main gate shut. The little bell above the first plate is wired to a second passage. The mark under the bell is a loop, and the floor switch cancels its count.
+### 02 · The Hanging Sun
 
-**Failed input**  
-*Run back over the plate*. The first chime registers, then the weight hits the plate. The small counter empties. Opening the obvious door is what erases your progress.
+Slide dew to focus a moving sun. The image beyond the drop is upside down.
 
-1. **Hold Stitch at white pin**  
-   Mark the first pin, treating the plate like the pebble you had to avoid. Put the start well to its left. *From The hungry clasp*.
-2. **High jump Right through bell**  
-   Touch the high bell at your apex. Land beyond the plate without stitching the floor across it. *From A crossing in ink*.
-3. **Low jump Left over plate**  
-   Clear the plate by a boot, passing below the bell. You want exactly one ring on each circuit. *From Two dark beats*.
-4. **Land on start, release Stitch**  
-   Fuse the two ends. A single thread now plays the note at fixed intervals all by itself. *From The perpetual loom*.
-5. **Walk under it, Down at second ring**  
-   Stand in the hollow under the route. Two uninterrupted rings send the entire floor down into the station. *From The late train*.
+A lens can travel without you. Its missing light is as useful as its heat. A reflection lets you illuminate the stalk that held the first drop.
 
-**Prototype test**  
-Put two equal seams beside a corridor and let the player watch both shuttles. Can they make one arrive late without waiting on the spot?
+**Root of daylight** — Make the first stalk bloom down into the cellar. The empty stalk has the hollow outline from the pressed leaf.
 
-[Room data](fieldbook/thread.json) · [Animation](art/plays/thread.gd)
+Try *Light the leaf*. The familiar stair curls and covers the silver pool.
 
-<a id="down"></a>
+### 03 · The Walking Hedge
 
-## 02 · A Pocket of Down
+Roots chase the edge of a shadow. They let go in full darkness.
 
-Point and tap Trade. You and the marked body swap directions of gravity, even through glass. Velocity survives. A traded direction stays with that body until you exchange it again.
+Growing a ladder teaches you to keep a shadow intact. A garden that must fall asks where the last edge of the entire room is hiding.
 
-Treat direction as a conserved resource. A height obstacle becomes an accounting problem once a player realises a pear can keep a direction while they carry another one elsewhere.
+**Lift the orchard** — Drop the first orchard onto the rising nest. The fringe around the opening is gripping the whole scene.
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. Inverted orchard | The fruit took your old direction and kept it after the exchange. There is no reason it has to fall vertically. |
-| 2. A heavy favour | The scale cared about weight. It kept the other half of the mechanism working while you crossed the room. |
-| 3. Sideways rain | That cart introduced a direction the trees never supply. You can leave the aqueduct while you are still falling right. |
-| 4. The empty corner | The wall would have stopped you if your sideways speed vanished on the second trade. The same small delay keeps you aloft here. |
-| 5. The missing north | A direction can spend time inside an object before you recover it. The white arrow shows who owns each direction now. |
+Try *Keep a rim lit*. One tooth holds the orchard up.
 
-### The return · The fourth fruit
+### 04 · The Second Surface
 
-Make a sideways harvest in a room that contains no right-pointing arrow. A pear near the top-left gutter has no stem. It waits in a shaft that opens to the previous room. Gravity remains with its owner across a threshold.
+Two feet rest on water. One point passes through. Air pockets have the same skin.
 
-**Failed input**  
-*Leave right in the other room*. Nothing in the orchard supplies a horizontal direction. The detached pear merely falls back to the ceiling when you trade down.
+The shell changes between boat, diving weight and an upside-down lift. The return asks which side of a pool a footprint belongs to.
 
-1. **Trade with cart in aqueduct**  
-   Borrow right before travelling back. A white arrow inside the doorway shows what you are bringing with you. *From Sideways rain*.
-2. **Hold Right across threshold**  
-   Carry that direction through the shaft. Do not recover down from the waiting block yet. *From The missing north*.
-3. **Trade with the loose pear**  
-   The fruit gets right, you get up. It shoots along the underside of the roof into the dark chute. *From Inverted orchard*.
-4. **Trade block before roof**  
-   Use your upward momentum to reach the upper nook, but take down from the waiting block before contact. *From The empty corner*.
-5. **Land on scale as pear hits stop**  
-   The pear keeps the side switch pressed. Your body supplies the other weight. The orchard turns on its hinge. *From A heavy favour*.
+**The ceiling pond** — Walk the underside of the starting pond. The circles beneath the bank are pairs of footprints.
 
-**Prototype test**  
-Remove all arrow labels for half a second after each trade. Can the player point to the owner of the horizontal pull before they reappear?
+Try *Right too soon*. The tips break the film from below. You surface outside.
 
-[Room data](fieldbook/down.json) · [Animation](art/plays/down.gd)
+### 05 · The Thirsty Arch
 
-<a id="aperture"></a>
+Bend a full reed over a wall. It drains toward the lower mouth until air breaks the column.
 
-## 03 · The Stolen Hole
+The jet is a height gauge, a brake and a way of feeling for distant hollows. The return hides a reservoir in what looks like scenery.
 
-Peel a gold-rimmed opening. Its old surface becomes whole. Press it onto any face to cut an opening of the same size, turned to that surface. You can carry just one absence.
+**Inside the wall** — Drain the wall instead of either pond. Dye placed in the left pipe comes back from behind you.
 
-Track what has *stopped* being a passage. The strongest late possibility is closing a leak on one side of the map and opening a sight line on another with the same move. Leave both places accessible on a bad placement.
+Try *Empty both ends*. The reed sucks air before the hidden lake starts to move.
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. A door in the floor | The opening changed faces at the first wall. Turn it back onto the floor to create a route for both the traveller and the loose key. |
-| 2. Stop the leak | The boat only rose while the old drain was gone. Whole surfaces are as useful as holes. |
-| 3. The borrowed sun | Taking the light’s own entrance made the second opening useless. Keep a complete route from the source to the target. |
-| 4. The returning key | The key was safe to move only after its whole outline had cleared the ledge. Watch for that little bounce. |
-| 5. No return address | You stole the doorway from its reverse face. A concealed rim under the starting floor is just as real as the one on top. |
+### 06 · The Blinking Raft
 
-### The return · The bottomless door
+A raft turns to face the brightest reflection. Its blind back hooks rough stone.
 
-Get under the very first grate without falling through it forever. A glint below the grate is a second rim viewed edge-on. The first pit and the underside of the locked wall occupy the same shaft.
+You steer with glare, dock with darkness and finally recognise a ceiling as a whole colony. The first ferry ride happens inside a much larger one.
 
-**Failed input**  
-*Peel the hole on the way down*. The grate heals above you, sealing your return. The falling key lands on the wrong side of the solid ceiling.
+**Stars below** — Turn the night sky into a ferry. The constellations blink in time with the deck.
 
-1. **Down + Peel the first grate**  
-   Close the obvious drop. Keep its opening ready while the key rests on the narrow shelf. *From Stop the leak*.
-2. **Up + Press beneath key**  
-   Send the key down onto the newly solid floor. Let it bounce before you move the hole again. *From The returning key*.
-3. **Peel shelf, Press into light**  
-   Route the bright beam through the partition. It reveals a spare opening on the wall behind the shaft. *From The borrowed sun*.
-4. **Peel spare rim while standing**  
-   Take that second opening from the far face while the grate is still solid. Leave the light passage in place. *From No return address*.
-5. **Press floor, drop with key**  
-   Open the grate under both of you. The lit passage guides the key into the visible latch below the original room. *From A door in the floor*.
+Try *Light sky*. The giant pupils look away from the small raft.
 
-**Prototype test**  
-Give a player the grate and a spilling tank. Do they try taking the drain on their own after using a hole only as a door?
+### 07 · The Thief of Sounds
 
-[Room data](fieldbook/aperture.json) · [Animation](art/plays/aperture.gd)
+A jar keeps the last sound to enter its mouth. Pour it out anywhere, force intact.
 
-<a id="resonance"></a>
+Your own footsteps are contamination until you need someone walking behind a door. The sound of arriving has a location too.
 
-## 04 · The Held Note
+**Someone home** — Bring the chick to the back of the first birdhouse. The entrance chime ends with a faint chick calling back.
 
-Touch a sounding body, then hold Hum to prolong its note. Anything with a matching ripple stops where it is. Release and it continues with its old speed. You can sing one pitch at a time.
+Try *Pour outside*. The adult arrives and blocks the tiny door.
 
-Keep the number of simultaneous pitches small. A foundation of two tones and clear visual ripple sizes can support timed bridges, selective sieves and an echo choir. A room with no sound should be solvable by watching the same cues.
+### 08 · The Distance Keeper
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. Rainhold | The rain held still only as long as a note sounded. A hum buys time to change your position before the next note. |
-| 2. The wheel’s tooth | The wheel became a level bridge only when you stopped it at the notches. These two lower ledges need the same alignment. |
-| 3. A sieve of sound | Two rings picked out ice while the falling water continued. Each material can keep its own voice. |
-| 4. A stolen impact | The stone kept its speed after a rest. Let the droplet fall early enough for its echo to catch it on the lower line. |
-| 5. The choir of one | The returning note did the work of a second singer. A shell keeps singing for as long as the note you put into it. |
+Knock twice to set a snail’s stride. It repeats that distance between turns.
 
-### The return · A silent third voice
+The wet track measures time on terrain. A short trail may mean a missing second or a bend out of sight.
 
-Cross the rain twice and deliver a frozen echo to the chapel alcove. The chapel shell is carved inside the waterfall. Its echo will be carried by a droplet as long as that particular drop stays suspended.
+**The dry mile** — Find the tunnel inside the first track. The middle stripe dries a beat before the others.
 
-**Failed input**  
-*Release the held note immediately*. The echo falls with the first drop, sounding below the alcove. There is no answering voice to hold the return path.
+Try *Add distance*. The keeper completes the hidden detour before you can board.
 
-1. **Jump at the bell, hold low Hum**  
-   Suspend the same first staircase. Stop on its middle drop, beside the shallow shell. *From Rainhold*.
-2. **Turn into shell, sustain low**  
-   Store a full note in the alcove. A bright ring appears inside the middle drop before the echo starts. *From The choir of one*.
-3. **Release at the silver line**  
-   Let the singing drop fall exactly one notch. Its stored echo takes over at the height of the hidden lower stair. *From A stolen impact*.
-4. **Tap high fork + hold Hum**  
-   Use the echo’s low voice to keep the water still. Sing the high pitch yourself to stop the falling crystal. *From A sieve of sound*.
-5. **Jump Left twice under ledge**  
-   Travel below the original start on the two different notes. Land inside the underside of the bell tower. *From The wheel’s tooth*.
+### 09 · The Listening Wood
 
-**Prototype test**  
-Play the ice puzzle muted. Can players distinguish wrong pitch from bad timing before trying again?
+Knock anywhere on bark. A pulse follows the grain and splits at forks.
 
-[Room data](fieldbook/resonance.json) · [Animation](art/plays/resonance.gd)
+Pressing on wood steals a vibration. Learning when to get out of the way turns your usual starting position into the last obstruction.
 
-<a id="courier"></a>
+**A hollow heel** — Open the knot directly under your starting boot. Dust always disappears beneath your heel.
 
-## 05 · The Last Landing
+Try *Stand still*. The pulse returns to the one piece you are damping.
 
-Offer a dark, still hand to earn a moth’s trust. Hold Call to lead it. Release to let it land. Its feet carry a single trace from that landing until another surface, water or a strong light changes it.
+### 10 · A Mouthful of Quiet
 
-The valuable state is a moth’s most recent landing. One scent, one hot coal or a spot of ink makes perching a consequential action. A garden can become a memory of the route you took through it.
+Hold your breath to swallow nearby sounds. Exhale to release them in reverse order.
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. Night watch | The third pulse meant the moth accepted a still hand. This is how you get the original resident instead of a passing visitor. |
-| 2. Beacon blink | Two flashes made it come to the light, then stop in the dark. That short pause gives you time to choose a loading point. |
-| 3. Pollen ferry | One landing spent the whole load of pollen. Treat the second delivery as a fresh trip. |
-| 4. Lantern keeper | The ember stayed lit only above the spray. Take the high path for anything you need to keep dry. |
-| 5. The other hand | Glass blocked your hand but the moth still landed opposite it. Use the same trick as a precise stamp. |
+A moving pocket of silence is a shield, a sorting device and an instrument you can play from the other end.
 
-### The return · The unread letter
+**The first lullaby** — Return the nursery song with its missing first note. The smallest bat opens its mouth before any sound is heard.
 
-Deliver the outline of a wing to the sealed letter in the roost. The envelope above the old nest has a wax face. It lies beyond the glass. The small red coal near the landing can soften wax from either side.
+Try *Release all*. The shoe crunch wakes the parent.
 
-**Failed input**  
-*Call the moth directly to wax*. The wax softens, but the first landing uses up the ember. The cold moth cannot carry the ink the same way twice.
+### 11 · The Bell That Walks
 
-1. **Crouch at the dark ring**  
-   Let the three antenna lights finish. The roost must give you its original moth for the wing shape to match. *From Night watch*.
-2. **Shade twice, then Call at coal**  
-   Bring it to the safe ember. A warm mark forms on its feet. *From Beacon blink*.
-3. **Call Up to wax, release**  
-   Use the first delivery to warm the letter from the far side. The wax stays soft for one trip back. *From Lantern keeper*.
-4. **Call to ink, return above spray**  
-   Reload at the black flower. Preserve this second cargo by taking the high way back. *From Pollen ferry*.
-5. **Palm to glass, release Call**  
-   Let the courier press the inked wing into soft wax. It leaves an address drawn in the pattern of its veins. *From The other hand*.
+Each strike moves a bell to the surface that answered first. A soft surface gives no reply.
 
-**Prototype test**  
-Offer a resting spot halfway across. A player should notice the missing dust and decide to pass over it next time.
+A musical instrument becomes a way of measuring the nearest solid face, including surfaces outside the picture.
 
-[Room data](fieldbook/courier.json) · [Animation](art/plays/courier.gd)
+**Before the sound** — Reach the room behind the first echo. A faint flash lights the left sky before the bell has moved.
 
-<a id="fold"></a>
+Try *Pad sky*. Only the old bank answers.
 
-## 06 · A Crease in the World
+### 12 · The Patient Weight
 
-Stand on a stitch and hold Fold. Everything beyond that vertical line swings toward you like a page. Touch a folded surface to change sides. Unfold to ride it back. Wet ink and moving objects transfer at contact.
+Pin a line and walk to pay it out. Release to swing its weight through the same radius.
 
-Use offset as a ruler. A vertical fold through coordinate c sends x to 2c − x. A one-tile change in the seam moves the print two tiles. Leave some targets deliberately unreachable until an object itself can be moved.
+A pendulum can probe beyond the screen. Its return arc measures a room that looks much shorter on the map.
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. The turned page | The worm had to get onto the folded page before it could travel. The ink ledge is another surface you can ride. |
-| 2. Wet autograph | One stitch of error doubled the printing error. The second stitch is the exact midpoint between source and destination. |
-| 3. Rain on the back | A full cup took three drops in contact. The silver edge tells you when all of the receiving surface is wet. |
-| 4. Against the grain | Moving left on the folded page moved the returning wheel right. Walk into the fold to move its print outward. |
-| 5. A signature inside | Your weight was what printed the boot onto the reverse face. The wet page needs the same pressure here. |
+**Bottomless tree** — Sound the hollow directly under the apple tree. A tiny nail interrupts the drawn trunk.
 
-### The return · The reverse of home
+Try *Swing full*. The long arc hits the familiar fruit.
 
-Print a working ledge on the back of the first page and stand on it. The faint rectangle below the starting bank is an unprinted platform. A wet bootprint on a returning page appears on its opposite face.
+### 13 · The Winding Road
 
-**Failed input**  
-*Print from the fixed bank*. Only a dark smudge remains on the near face. The other page receives no weight and the underside stays blank.
+Roll a wheel over a surface to wind it. Lift it and the axle pays back the travelled distance.
 
-1. **Stand on the second seam**  
-   Choose the line halfway between the wet block and the blank rectangle below the starting bank. *From Wet autograph*.
-2. **Hold Fold for three drops**  
-   Wait until the underside of the far platform is completely inked. The third drop makes the edge shine. *From Rain on the back*.
-3. **Jump Left onto turning lip**  
-   Press both boots onto the moving page while it is still folded over the first. Your weight transfers the whole outline. *From A signature inside*.
-4. **Walk outward, release Fold**  
-   Walk left into the crease as it opens. The mirrored movement pushes the inked ledge out underneath you. *From Against the grain*.
-5. **Drop Left to the reverse**  
-   Let the original ledge pass overhead. Land on the new print in the gap under the place you started. *From The turned page*.
+A detour stores distance. The cleverest route ends exactly where it began.
 
-**Prototype test**  
-Let a player choose between two seam positions. Can they explain why the incorrect print is twice as far off as the seam?
+**Mill at rest** — Turn the original mill without moving its cart. The painted axle and the snail path share a circumference.
 
-[Room data](fieldbook/fold.json) · [Animation](art/plays/fold.gd)
+Try *Send cart uphill*. Its weight clamps the old mill.
 
-<a id="silhouette"></a>
+### 14 · The Iron Orchard
 
-## 07 · The Black Stair
+Drag a lodestone to pull iron. Whichever end has less support moves.
 
-Hood your lantern to stand on a shadow. Open the hood to destroy it. Pin fabric between a lamp and a wall to cast your own stairs. Where two independent shadows overlap, the wall shows through again.
+Start by stealing metal through walls. End by giving away the last metal object you thought you could keep.
 
-Silhouettes solve three problems at different times. They support, obscure and cancel. A tall shadow that was a staircase on the first visit could hide a moving animal on the return.
+**Last nail** — Pull the nail out of your own boot above the orchard. The boot turns with the old compass.
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. Shadow tread | A dark edge really carried your boots when the hood was shut. The lowest stair gives you a place to work from. |
-| 2. Shadow tailor | A small cape cast a huge shadow near the lamp. The lower lamp can cover all three stairs with one piece of fabric. |
-| 3. A hole in black | Light took the dark floor out from under the stone. The real stone under this stair stays solid in the light. |
-| 4. Two negatives | Where two shadows overlapped, the wall was bright enough to fall through. Look for that line at the middle step. |
-| 5. Your missing shadow | Your own outline counted as the second shadow. It can remove a ceiling at the instant your head would hit it. |
+Try *Stay grounded*. Your weight pins the nail into the sole.
 
-### The return · The stair that isn’t
+### 15 · The One-Way Garden
 
-Reach the top step from below with both feet in the light. Every dark step in the first court has two faint edges. A second lantern below the water casts the same staircase upside down.
+A pawl holds the furthest tooth reached. Turn its mount over to remember the lowest instead.
 
-**Failed input**  
-*Uncover lantern on the way up*. The double shadows lose their lower partner. The supporting dark edges vanish with them. Relight only from the last real stone.
+A peak can be stored in a leaf, a lift or a pair of jaws. Two opposing memories make a physical record of a missing shape.
 
-1. **Hood lamp + step on first shade**  
-   Stop halfway up the first staircase. Inspect its silver underside instead of climbing straight to the top. *From Shadow tread*.
-2. **Pin cape next to lower lamp**  
-   Project three broad reflected shadows upward. Adjust their scale by sliding the cloth toward the water. *From Shadow tailor*.
-3. **Down through overlapping middle**  
-   Drop through the bright strip where the two middle shadows cancel. Catch the neighbouring reflected edge. *From Two negatives*.
-4. **Jump Right with Shade held**  
-   Your silhouette cuts a temporary opening in the upper step as you pass through from below. Keep the lamp hooded. *From Your missing shadow*.
-5. **Release Shade on inset stone**  
-   The vanished step reveals a stone footrest hidden inside it. Your lantern lights both sides of the arch. *From A hole in black*.
+**The missing tooth** — Open the first lift sideways. The tide rack fits a gap in the door when turned.
 
-**Prototype test**  
-Draw separate edges for overlap and illumination. Can a player say which event will make the floor disappear and which one will make it reappear?
+Try *Keep top tooth*. The remembered wave is too tall for the gap.
 
-[Room data](fieldbook/silhouette.json) · [Animation](art/plays/silhouette.gd)
+### 16 · The Borrowed Horizon
 
-<a id="waterline"></a>
+Hook the far end of a belt to scenery. Walking feeds the same length out of its other end.
 
-## 08 · One Sea
+An empty crossing is a reservoir of slack. The camera can hide either end without breaking their connection.
 
-Water cannot be created. Sinking volume raises the common surface. Prime a hose to drain from a higher pool into a lower one. Even after leaving a room, the same surface still carries objects and redirects light.
+**Zero-length road** — Make the first room pull itself through its own arch. The far hook is visible in the wall behind your starting point.
 
-Use the waterline as a remote display. Across several rooms, the same small rise can float a ferry, shift a reflection and erase a tunnel. Work out where the player can always climb out before building more connected pools.
+Try *Hook box*. The cargo arrives alone as before.
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. Overflow | The old overflow only worked with the entire stone submerged. A body of equal volume can take its place. |
-| 2. Prime the siphon | A primed pipe kept flowing below the intake. Lifting its end above the water broke the chain. |
-| 3. The distant keel | A weight on one side raised the boat on the other. The same invisible pipe ties this room to the cistern. |
-| 4. Stillwater lens | The angle of the reflection gave away the surface height. A single bright mark is enough to read a distant pool. |
-| 5. The diver’s share | When you climbed out, the suit kept the water level steady. Try that exchange in the opposite direction. |
+### 17 · The Patient Negative
 
-### The return · What the sea remembers
+Hold a glass plate still. Only things that stay put print on it. Turn it over to shade the matching shapes.
 
-Withdraw the original stone without lowering the beam in the distant cistern. The small mark on the overflow tank is a miniature sight glass. A bright line in it still moves with the water in the other rooms.
+Standing still puts you in the picture. The secret is to print an empty space by moving everything else.
 
-**Failed input**  
-*Lift the stone first*. The remote surface falls and the siphon draws air. Filling the local pool afterward cannot restart it from here.
+**Empty orchard** — Grow a door around the vanished first tree. A bird lands on a branch absent from the print.
 
-1. **Return with keel submerged**  
-   Leave the ferry block on the bottom before you come back. Its displacement buys one notch above the intake. *From The distant keel*.
-2. **Stand at the sight glass**  
-   Look through the little slot above the original overflow. The distant mirror beam is visible here as a single short line. *From Stillwater lens*.
-3. **Step in as you lift the stone**  
-   Replace its submerged volume with your body. Hold still when the remote glint returns to the scratch. *From The diver’s share*.
-4. **Lower full hose one notch**  
-   Transfer the extra water stored upstream until it replaces your own volume. Never expose the upper inlet. *From Prime the siphon*.
-5. **Step out, roll stone Left**  
-   Place the freed stone on the old loading shelf. The water still flows and the second weight opens the lower store. *From Overflow*.
+Try *Print tree*. The dark trunk fills the passage.
 
-**Prototype test**  
-Hide the boat and show only a reflecting slit in the first pool. Can the player predict whether the far side is high enough?
+### 18 · The Split Lantern
 
-[Room data](fieldbook/waterline.json) · [Animation](art/plays/waterline.gd)
+Pull two colours apart. Amber warms whatever it touches. Teal shows what is under it. Together they make ordinary white.
 
-<a id="impulse"></a>
+Seeing a secret and changing it require different paths for the same light. White is a deliberate way to cross safely.
 
-## 09 · The Quiet Boot
+**White lie** — Read the entrance without waking the thing underneath. The original mark is the pupil of a sleeping eye.
 
-Tuck both heels to focus a landing. Hold Catch at impact to store the impulse and stop the moving body. The next Kick releases it along your facing. One charge fits. Greater mass turns it into less speed.
+Try *Keep teal*. The pupil sees you and closes the passage.
 
-There is only one storage slot. A charged boot is a liability when the next hazard must be stopped on contact. One kick can send either the object or the player moving, depending on which side is fixed.
+### 19 · A Mirror in Transit
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. Heel chime | The striker rang when the compressed skin kicked back. A hit from below can start the very same motion. |
-| 2. The silent landing | The empty boot kept a landing quiet by taking the impact. A silent landing here also charges your first kick. |
-| 3. The wrong mass | A single charge moved the light cart farther. The little brass toe can reach the skin when the casing cannot. |
-| 4. Stop the mill | The turning rim filled a boot even while you stood still. Keep it empty until the marked spoke reaches you. |
-| 5. A fall with no end | The fixed anchor had nowhere to go. Kicking it sent you flying in the opposite direction. |
+Paint a mirror with what faces it. Its reflection stays put in the world when you move the frame.
 
-### The return · Strike from below
+A mirror becomes a window you can misplace. The last reflection occupies the same ground as the player.
 
-Make the first drum sound from underneath without landing on it. Below the drumskin a smaller brass heel points upward. Its mass matches the empty cart. A sideways kick into the fixed rim can reach the lower tunnel.
+**The face behind** — Show the first flower the back of your own face. Its petals track the reflection leaving the frame.
 
-**Failed input**  
-*Kick the bell directly*. The hammer is out of reach from below. You spend the charge on its heavy casing and slip past the tiny striker.
+Try *Turn around*. The live reflection always faces you.
 
-1. **Catch a high landing**  
-   Keep the familiar drum silent. Store the whole fall in one boot and step onto the narrow rim. *From The silent landing*.
-2. **Kick Left into fixed post**  
-   Recoil down through the side opening, curving into the narrow underside of the drum. *From A fall with no end*.
-3. **Catch at moving spoke**  
-   Empty boots can take the turning impact. Hold the marked spoke until the small wheel goes still. *From Stop the mill*.
-4. **Point Up at light striker**  
-   Pick the thin brass toe under the skin. Avoid the massive drum case that surrounds it. *From The wrong mass*.
-5. **Kick Up, release Down**  
-   Send the light striker up into the skin. The reverse note wakes a hollow chamber below the mill. *From Heel chime*.
+### 20 · The Borrowed Blink
 
-**Prototype test**  
-Place a harmless falling object before a wheel. Does the player deliberately avoid storing the smaller impact on a second visit?
+Close one eye to pin the foreground. Walk with the other open to slide distant shapes behind it.
 
-[Room data](fieldbook/impulse.json) · [Animation](art/plays/impulse.gd)
+Parallax becomes a measuring tool. The distant hill can close a cut in a near silhouette, and eventually the silhouette belongs to you.
 
-<a id="script"></a>
+**The bitten self** — Walk through the bite in your own silhouette. The arch drifts with your scarf on every visit.
 
-## 10 · The Walking Alphabet
+Try *Pin stone*. The arch stays one step ahead.
 
-A three-stroke word describes directions from a shared centre. Read the marks in time order. Reflections exchange left and right. Every matching object in the world accepts the same word through its own form of motion.
+### 21 · The Long Wick
 
-Preserve the relative centre in each medium. A footprint, a sequence of buds and a route can all be the same word. A late discovery can add a rest without changing the meanings of the earlier symbols.
+Draw a trail of oil. A flame runs along it until a gap, leaving a dark line that still conducts oil.
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. Afterwriting | The strokes disappeared one at a time. Their order was set by fading, even when you stood on the other side of the wall. |
-| 2. Walking score | A landing meant a direction from the middle tile. Going through centre lets you start every mark from the same origin. |
-| 3. Roller print | Turning the sheet swapped the two horizontal arrows. The notch showed which way to read time. |
-| 4. The growing word | The three sprouts held one another when released together. This inscription can also hold several marks at once. |
-| 5. A word of rooms | A whole room was one step of a larger word. The empty room might have a meaning even with no arrow in it. |
+An extinguished trail is a reusable pipe. Firelight also reveals which marks in the book are physical stains.
 
-### The return · The word for silence
+**Return address** — Send light from the first lamp back to its maker. The map stain joins the lamp’s maker mark.
 
-Erase the original wall inscription by spelling it from its other side. The lower corner bears a reversed wheel notch. The word you learned was Right, Left, Up. Behind the wall its first two arrows trade places.
+Try *Light both*. The maker’s seal melts before the return burns.
 
-**Failed input**  
-*Reverse the time order*. Up, Left, Right reverses the order of the strokes. Looking through the sheet changes direction while keeping the three beats in place.
+### 22 · The Bread Road
 
-1. **Shade and watch all three**  
-   Recover the word from the fading wall. Record which stroke vanished first without tracing anything yet. *From Afterwriting*.
-2. **Grip lower edge, turn sheet**  
-   The notch is on the other side. Read the arrows through the back as you did with the roller print. *From Roller print*.
-3. **Left, centre, Right, centre, Up**  
-   Use the reflected word while preserving its rhythm. The central slate sinks like a musical tile. *From Walking score*.
-4. **Hold all three, release together**  
-   Wait for all three root tips to meet. Their tension lifts the wall like the back cover of a book. *From The growing word*.
-5. **Step through, Down + Chart**  
-   Stand in the newly empty room and read its outline. The blank tile is a rest that can be inserted between any two words. *From A word of rooms*.
+Scatter crumbs. Scouts follow the strongest fresh trail home, carrying whatever stuck to the first crumb.
 
-**Prototype test**  
-Show the three arrows on the first wall, then hide the sheet at the pads. Do players return to the middle between notes?
+A footpath is also a conveyor. A player can feed the nest, dismantle its road or be taken home as cargo.
 
-[Room data](fieldbook/script.json) · [Animation](art/plays/script.gd)
+**Table for one** — Get carried into the first nursery. Small boot prints lead into the flour sack.
 
-<a id="sleep"></a>
+Try *Keep feeding*. The workers continue past the nursery with you.
 
-## 11 · The Unattended Body
+### 23 · The Painted Swarm
 
-Hold Sleep on dry ground. Your dream can cross walls and touch blue objects. Your body keeps its weight, warmth and scent. Loud sounds wake you wherever the body has travelled. A dream cannot carry solid things back.
+Brush pollen onto a surface. Bees match the outline of its stain when they settle.
 
-Keep the two locations legible. The body remains a physical participant while the dream can act through barriers. The deepest discoveries come when nobody is steering the body and its ordinary behaviour is exactly what a device needs.
+One stroke can draw a platform or a hole. Later the swarm is your only way to see the thing carrying the stain.
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. Sleeping partner | The body on the plate and the dream by the bell were both you. Waking reunited them at the body. |
-| 2. Night crossing | A dream could pull the rope while your weight stayed on the moving floor. Steering the cart uses the same division of labour. |
-| 3. A stolen blanket | The mouse dragged a warm moss blanket through the one-way flap. It can take the cart along if the tow ring is tucked inside. |
-| 4. The soundproof bell | The bell did nothing when the felt stood between it and your ears. Keep the sleeper shielded while the cart is moving. |
-| 5. Wake the other side | Breathing was an action your body could perform without your help. A dream can operate a second control in the same interval. |
+**The hive inside** — Enter the hollow behind your original shelf. A second outline breathes behind the first hive.
 
-### The return · Your own visitor
+Try *Fill outline*. The bees seal its mouth.
 
-Bring the dream across the starting wall while your sleeping body arrives first. The plate at the entrance is also a cart. A little tuft of nest moss is trapped under its wheel. The first bell can reach both banks.
+### 24 · A Borrowed Root
 
-**Failed input**  
-*Ring while cart is moving*. The bell wakes you during transit. Your feet touch the ground and the cart slides back. The hidden return latch needs a dream on both sides.
+Cut a sprout and press it onto another stump. The tip remembers where it was growing. The root supplies what flows through it.
 
-1. **Pull moss over plate + Sleep**  
-   Curl into the blanket at the original switch. The nesting mouse takes hold of the little tow ring. *From A stolen blanket*.
-2. **Dream Right + release brake**  
-   Pull the blue brake through the wall. The mouse tows the cart with your sleeping weight still depressing its plate. *From Night crossing*.
-3. **Grip curtain in front of bell**  
-   Keep the first chime from reaching your ears. Wait until your body is completely behind the partition. *From The soundproof bell*.
-4. **Dream Left, hold near latch**  
-   Go back through the wall and lift the blue latch beside your empty starting spot. Your sleeping breath holds the far one. *From Wake the other side*.
-5. **Let go of curtain, ring**  
-   Wake where the cart stopped. Look back through the wall at the imprint of your dream on the old plate. *From Sleeping partner*.
+You can exchange a plant’s destination and its food independently. A cut made on the map has consequences at the root.
 
-**Prototype test**  
-Let a sleeping body drift out of view. Can the player tell where waking will put them from the remaining rope and sound cues?
+**Sun beneath** — Grow the cellar star in the first pot. The old pot shares a vein with the page.
 
-[Room data](fieldbook/sleep.json) · [Animation](art/plays/sleep.gd)
+Try *Feed water*. The hollow fruit fills with ordinary rain.
 
-<a id="sail"></a>
+### 25 · The Debt of Silk
 
-## 12 · A Coat of Weather
+A spider repairs the shortest open tear. Its repair pulls the two torn ends together.
 
-A falling open cape catches moving air. Pin a corner to make it a vane and redirect that flow along your facing. The fabric holds no charge. When you need it permanently, build a source from the surroundings.
+Make a crossing by damaging the right part of a net. The spider can sew an opening shut behind you or pull a room inside out.
 
-A pinned vane rearranges the room and temporarily removes the player's jump aid. The return is possible once the player can construct a self-sustaining source. A distant streamer should still indicate the direction after several rooms.
+**One large hole** — Open the original chasm from underneath. The two banks are torn edges of one wrapping.
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. Sailcloth | Opening the sail on the descent let the updraft carry you. Closing it midway lets you step off early. |
-| 2. Gust stitch | The vane remembered which way you faced when you pinned it. A downward facing is normally a mistake. |
-| 3. Mill reversal | Moving water to the other side of the axle reversed the exhaust. Watch the ribbon swap sides. |
-| 4. Reed stop | Air from a covered reed had to escape through its other end. Look below the grille for the second jet. |
-| 5. The breathing tower | Once the pipe powered the wheel, you could take the only cape away. Wait for the ribbon to keep moving on its own. |
+Try *Cut middle*. The spider restores the ordinary bridge.
 
-### The return · Down the updraft
+### 26 · The Empty Coat
 
-Run the original vent backward and sail into the sky below it. A ribbon hanging under the grille flutters inward every time the mill turns backward. A thin striped reed sits behind the vent.
+Shed your coat against a surface. It keeps your last posture and whatever touched its outside.
 
-**Failed input**  
-*Pin the vane facing Up*. The starter gust reinforces the familiar current. The lower reed sucks air in. Jumping only sends you back to the weathervane.
+Your abandoned posture can brace a hinge or carry an entire swarm. The memory of something touching you matters more than what you carried.
 
-1. **Jump Right, Sail on descent**  
-   Ride halfway up the first vent and close the sail while the ledge is still within reach. *From Sailcloth*.
-2. **Grip chute across axle**  
-   Redirect the little cooling stream to reverse the fan under the vent. The high vane starts falling. *From Mill reversal*.
-3. **Pin facing Down**  
-   Catch the falling current and steer it under the grille. Leave the cape pinned until the buried reed sounds. *From Gust stitch*.
-4. **Seal reed, take cape back**  
-   Let the air loop drive its own fan. The loose ribbon now streams through the floor of the first room. *From The breathing tower*.
-5. **Drop, then open Sail below**  
-   Fall through the open grille. Catch the return jet from the other pipe and drift to the underside of the wall. *From Reed stop*.
+**The one inside** — Bring the small silhouette out of the first hatch. An extra pair of feet walks inside your coat.
 
-**Prototype test**  
-Can players predict which way the exhaust will turn before committing their only cape?
+Try *Wear it*. The small feet merge with yours again.
 
-[Room data](fieldbook/sail.json) · [Animation](art/plays/sail.gd)
+### 27 · The Unfinished Save
 
-<a id="seasons"></a>
+Hold a checkpoint flag anywhere. Resting returns your body to its post while the cloth stays where you held it.
 
-## 13 · An Orchard of Hours
+A convenience becomes a second location. Can you leave one end of a checkpoint in a moving room and approach it from behind?
 
-Hold Pluck to rewind a living thing by one season. Your ring holds one season. Press Give against a second thing to age it. Each stage has its own structure. Anything that broke off before a rewind stays separate.
+**A third address** — Return through the back of the first checkpoint. The post has two shadows when the book closes.
 
-The ring conserves age. Permanence comes from detached objects. Stems, fruit and shells need a legible separation event. Decide how many useful detached objects can exist before a growing orchard clogs the puzzle.
+Try *Release flag*. The two ends reunite on the familiar bank.
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. An early harvest | A single year took a tree to fruiting age. Start by spending the ring, even though the last step needs it empty. |
-| 2. A younger lock | A root pulled out of the doorway when you made it younger. An empty ring can take the year that is blocking your way. |
-| 3. Windfall | The fallen apple remained full-sized when you rewound its parent. You can get your year back without losing the new seed. |
-| 4. The empty house | An empty husk and its inhabitant aged separately after hatching. The fallen fruit now has an independent history. |
-| 5. One year twice | The pollen stayed on the mirrors while its plant grew young again. A detached bud can survive a similar exchange. |
+### 28 · The Stray Tack
 
-### The return · The parent of the tree
+Push a brass tack through anything you can point at. While held, that exact point stays fixed on screen.
 
-Grow the orchard’s first tree from its own fruit and take the original year away. The old tree has a hollow trunk with a dry ring at its base. The big tree is keeping its own young shoot in the dark.
+A pin in empty air seems useless until you walk. The map, the camera and a falling object disagree about what stayed still.
 
-**Failed input**  
-*Give the year back to the tree*. The parent grows up around the seed. It takes all the light. The detached seed cannot hatch while the tall crown exists.
+**Rain on the inside** — Pin the opening rain to the back of the screen. A drip at the map margin runs upward.
 
-1. **Give to the original tree**  
-   Spend your one season to ripen its last apple. Leave the low shoot untouched. *From An early harvest*.
-2. **Shake, wait, Pluck parent**  
-   Let the fruit fall completely free. Take back the season. The shrinking trunk exposes a pocket of light. *From Windfall*.
-3. **Give year to the fallen seed**  
-   Change the age of the detached fruit. A new shoot opens inside the younger hollow parent. *From The empty house*.
-4. **Shake shoot, reclaim the year**  
-   Separate a bud before taking back the year again. The living bud stays in the opening of the parent. *From One year twice*.
-5. **Pluck lock after feeding bud**  
-   Give the spare year to the bud. With an empty ring, shrink the last root blocking the hollow. Walk inside the family tree. *From A younger lock*.
+Try *Drag tack*. The dry corner slips back over the stream.
 
-**Prototype test**  
-Test a shaken and an unshaken branch. Can a player tell exactly which apple a rewind will take back?
+### 29 · A Jar of Elsewhere
 
-[Room data](fieldbook/seasons.json) · [Animation](art/plays/seasons.gd)
+Seal a patch of air. Open the jar and its local weather continues inside the mouth for as long as you hold it.
 
-<a id="names"></a>
+Bottle a current, a dry pocket or a patch of indoor quiet. The return asks what kind of weather lives outside the view.
 
-## 14 · The Office of Names
+**The outer draft** — Fly the first kite through the edge of the sky. A thin strip at the edge has no rain or dust.
 
-Tap Name on two plaques to exchange them. Shape and mass stay put. Doors, animals and signs recognise a thing by the name above it. A plaque on your own hood belongs to the same system.
+Try *Use ordinary wind*. The kite hits the frame.
 
-Each observer has a clear job. A reader checks a label. A scale checks mass. A door checks location. This distinction can support whole districts with different ideas of what counts as a resident, passenger or parcel.
+### 30 · The Return Slip
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. A brass apple | The store read the apple as a key. The reverse side of that exchange is a real key that now smells like fruit to the animals. |
-| 2. A meal of stone | The forager followed a food plaque even if it was attached to a stone. Its gaze can point to an object you cannot reach. |
-| 3. Declared cargo | The belt accepted you once the shipping label was on your hood. Stand still to make the handoff stick. |
-| 4. A visitor from home | The courier read both the cargo name and the destination. Check both ends of a delivery before you dispatch. |
-| 5. A road called home | A blank room could receive the name Home. Another real room, however small, is also a possible address. |
+Stamp a moving parcel. Tear the slip to recall it along its actual route, carrying its present contents.
 
-### The return · Who owns the key?
+A shortcut is a physical journey backwards. Its most useful cargo may be a creature that entered long after dispatch.
 
-Reach the inside of the starting display without moving the real key or breaking the case. The little customs case is numbered as a room on the lift map. A miniature station plaque is riveted to its glass.
+**Unsent letter** — Deliver the first parcel to the attic it came from. A faint older postmark lies beneath your own.
 
-**Failed input**  
-*Name yourself the key*. The glass accepts your label, but the return lift only moves parcels between addresses. You have no shipping name left.
+Try *Tear both*. The porter arrives before the attic opens.
 
-1. **Name apple, then key**  
-   Open the store using the apple. The real key stays behind the glass and wears the spare fruit label. *From A brass apple*.
-2. **Call the fruit forager**  
-   Let its nose point through the case. The forager reveals a second plaque hidden behind the key. *From A meal of stone*.
-3. **Map + trade Home to case**  
-   Put the home address on the little room. The display is now an addressable station on the chart. *From A road called home*.
-4. **Swap your hood with crate**  
-   Give yourself the cargo name. Stand very still next to the newly opened store counter. *From Declared cargo*.
-5. **Pull return dispatch**  
-   Travel as a parcel to the renamed Home. The clerk delivers you inside the same case you could never touch. *From A visitor from home*.
+### 31 · The Wake That Waits
 
-**Prototype test**  
-Let an apple labelled Key open a reader and then fail on a key-shaped slot. Does the player predict both outcomes on the next pair of tests?
+Draw a wake while swimming. Beach yourself to freeze it. Re-enter anywhere to send the wave along the frozen route.
 
-[Room data](fieldbook/names.json) · [Animation](art/plays/names.gd)
+Getting out of the water edits a wave. A dry map becomes a place to leave a current until the right traveller passes.
 
-<a id="frame"></a>
+**The inland sea** — Launch the first shell into the chart’s blank ocean. The island in the book casts a ripple into the starting bay.
 
-## 15 · The Brass Viewfinder
+Try *Dive here*. The shell repeats its familiar trip.
 
-Hold Frame over a loose object. It keeps the size it appears to have in the viewfinder. Shift focus between the near rail and the distant rail. Release to make that apparent size real at the new depth. Weight follows volume.
+### 32 · Winter’s Hem
 
-Commit to three marked focal planes. Perspective can otherwise become a search for a pixel-perfect camera position. A useful late twist is taking the known-size reference out of the picture, making the player supply a reference from their own equipment.
+Draw a cold seam through moving water. Whatever freezes keeps its velocity until thawed.
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. A pebble of a hill | A far boulder became cup-sized when you kept its apparent size on a closer rail. The goal this time is a small shade. |
-| 2. A heavy feather | A close feather became huge when moved to the distant rail. The same change can restore you after the tiny passage. |
-| 3. Through the keyhole | The small key stayed the same size until you found a new sight line. Change where you stand before focusing again. |
-| 4. Eclipse for sale | The coin shaded a single eye only at the middle click. One more click hides the entire reflection. |
-| 5. A portrait passage | Your hood had a frame latch when you looked into the rear mirror. A curved reflection is another way to select yourself. |
+A frozen wave is a staircase and a stored direction. The final climb uses the return current that looked like a mistake.
 
-### The return · An eye in the cup
+**The falling stair** — Ride the first wave down to the sky below. The arrow in the old crest points into the trough.
 
-Enter the little cup from the first survey and see what its curved lining reflects. The empty cup contains a polished dimple. The rear wall has a round dark mark at exactly the scale of that reflection.
+Try *Thaw crest*. The familiar rise misses the lower shaft.
 
-**Failed input**  
-*Release the boulder into the cup*. It solves the familiar weight puzzle, but the stone covers the mirror you need to frame yourself. Rest it on the rim instead.
+### 33 · The Firefly Relay
 
-1. **Frame boulder, focus near**  
-   Shrink the distant boulder until it fits the small finder. Keep its silhouette locked to the brass grid. *From A pebble of a hill*.
-2. **Slide to the middle stop**  
-   Line it up over the outside edge of the cup. Its shadow cuts the central glare off the curved mirror. *From Eclipse for sale*.
-3. **Release on rim, move inside sight**  
-   Keep the centre clear. The distant reflection now shows a keyhole in the lining and a very small version of you. *From Through the keyhole*.
-4. **Frame reflection, focus near**  
-   Shrink yourself instead of the contents. Walk through the revealed glint while the boulder still blocks the glare. *From A portrait passage*.
-5. **Frame from inside, focus far**  
-   Project your little silhouette onto the back wall. Step out behind the landscape at normal height. *From A heavy feather*.
+Touch a spark to a moving body. Each contact hands it to the colder neighbour and warms the old one.
 
-**Prototype test**  
-Ask for a middle-sized shadow after teaching only near and far. Does the player use the eye marks to judge the size?
+A spark leaves behind a temporary refusal. Heat the wrong path first and the flame has only one choice left.
 
-[Room data](fieldbook/frame.json) · [Animation](art/plays/frame.gd)
+**Unlit lantern** — Hatch the firefly above the first lamp without lighting it. The unlit glass is colder than the egg.
 
-<a id="satchel"></a>
+Try *Touch lamp*. It steals the light before the nest.
 
-## 16 · The House in Your Bag
+### 34 · The Walking Hourglass
 
-Open the satchel to expose its three pockets. Hold Pack beside a loose object to load it into the selected pocket. Left and Right move the divider. Heat, gravity, light and living things cross an open divider even with the bag closed.
+Only footsteps run this glass. Turn it over and every loose grain retraces one footprint per step.
 
-The bag is a portable room. Heat, light and creatures keep running inside it. The small number of pockets makes it possible to reason about simultaneous effects. Every corner of the interface needs a clear physical meaning before a player can move inside it.
+Standing still holds a moving floor up. The clock records neither seconds nor distance, which makes the footprints under a menu useful.
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. A leaking pocket | The metal lining saved the crystal. The same partition can shield a living plant while the bag is open. |
-| 2. A private spring | The coal and ice made water inside a closed bag. That lets you start growing something before the flap opens. |
-| 3. A moth in transit | The lamp drew the moth through the flower in the middle pocket. The pollen travels while the flap is closed. |
-| 4. A bag of stairs | Turning the satchel changed which pocket counted as the floor. A plant can climb that same vertical distance. |
-| 5. Lost and found | You fit through the flap when the middle crate was gone. Inside the satchel you can reach things hidden behind its face. |
+**The fourth print** — Retrieve the footprint before the first step. One grain is already missing on arrival.
 
-### The return · Inside the lining
+Try *Walk four*. Your new prints erase the oldest mark.
 
-Use all three pockets to open the stitched door at the back of the first hot hall. A tiny latch faces inward behind the hot coal. A snowflake, leaf and moth are stitched on the outside in reverse order.
+### 35 · The Orchard Clock
 
-**Failed input**  
-*Enter before closing hot divider*. The new air feeds the coal. The plant shrivels and the moth leaves through the open flap. Your steps no longer reach the latch.
+Move a weight along a clock hand. Near the hub the hand runs faster. Touching hands trade their riders.
 
-1. **Pack ice beside coal, thaw**  
-   Turn the old failed delivery into a little spring. Move the water into the centre while the dividing wall is open. *From A private spring*.
-2. **Pack seed and moth, lamp Right**  
-   Pollinate the middle pocket. A stem starts growing inside the bag when the moth passes through. *From A moth in transit*.
-3. **Drop and tilt upright**  
-   Raise the wet centre pocket into a shaft. The stem now climbs toward the latch sewn in the lining. *From A bag of stairs*.
-4. **Seal the coal behind its divider**
-   Shut the hot side before lifting the flap. The metal partition protects the new growth from the rush of air. *From A leaking pocket*.
-5. **Jump inside, climb, Grip**  
-   Reach over the stem and tug the latch from the inside. The bag opens into the seam behind the original corridor. *From Lost and found*.
+A clock is a set of meeting places. The smallest hand is also the shadow of a very distant one.
 
-**Prototype test**  
-Close the flap while the coal is thawing the ice. Ask what will be in the middle pocket when it opens again.
+**Zero hour** — Leave the first clock before it starts. A spoke of darkness touches the starting step.
 
-[Room data](fieldbook/satchel.json) · [Animation](art/plays/satchel.gd)
+Try *Start clock*. The shadow leaves before you board.
 
-<a id="twin"></a>
+### 36 · The Memory of Ash
 
-## 17 · The Polite Reflection
+Sweep ash back into the outline it left. The object reforms around whatever now occupies that space.
 
-Your twin mirrors horizontal movement and jumps whenever it can see you. Behind a screen, it finishes its current motion and waits. It is solid on its own bank. Light through any opening, even a reflection in water, counts as sight.
+Every reconstruction is also a container. Restore a missing floor, an occupied bell or the empty envelope of a whole room.
 
-Visibility is a physical connection. The twin follows observed inputs and otherwise continues its last motion. If a body can hide itself while another observer still has a reflected view, a simple mirror puzzle becomes an exercise in arranging witnesses.
+**House of soot** — Rebuild the room around yourself and the stool. Leg marks repeat upside down along the top of the frame.
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. A formal bow | The twin copied a bow as well as a stride. Other eyes can follow a shared gesture if you give them a clear view. |
-| 2. Behind the reed | One hidden shuffle changed the distance between you for every later move. This time stagger the two jump starts. |
-| 3. Finish the jump | The twin kept the original arc when you braked behind the screen. Wait until your boots are hidden before pressing Down. |
-| 4. A second audience | Still water restored the second sight line. The extra pair of glints belongs to somebody looking back. |
-| 5. Let them leave | Even an actor outside the room answered a bow through the wet window. Keep that narrow connection intact. |
+Try *Restore stool*. Its legs take the corners needed by the house.
 
-### The return · Bow to nobody
+### 37 · The Door on Its Side
 
-Open the submerged third switch with the reflection of a reflection. An empty mask is carved between the paired plates. There is a second set of eyes in the water only when the twin is standing directly above the pool.
+Hang a door by any two pins. A traveller keeps speed relative to the door’s moving face.
 
-**Failed input**  
-*Brake in full view*. Both bodies drop short. You needed the twin to keep moving after you stopped. The third pair of eyes stays underwater.
+A door is a ramp, a moving wall and a reference frame. Its destination is less important than which way the hinges were travelling.
 
-1. **Left to both outer switches**  
-   Recreate the first bow. The white masks light and briefly show their reflection at the bottom of the pool. *From A formal bow*.
-2. **Hide + shuffle Right alone**  
-   Slip behind the low screen without summoning your twin. Set unequal run-up distances to the water. *From Behind the reed*.
-3. **Jump Right, brake in cover**  
-   Send the far body over the pool. Brake where the reeds hide you and let it finish the arc onto the centre stone. *From Finish the jump*.
-4. **Stand still until water clears**  
-   A second pale figure appears below the far traveller. The pond is a sight line and another stage. *From A second audience*.
-5. **Down through the visible line**  
-   Bow while all three faces can see one another. The underwater actor depresses the final mark from underneath. *From Let them leave*.
+**The standing fall** — Fall into the first door and step out above it with no run. The upper sockets travel with the clock.
 
-**Prototype test**  
-Use a curtain beside still water. Can players identify the second sight line without reading a caption about the reflection?
+Try *Run hard*. You overshoot the ledge you meant to land on.
 
-[Room data](fieldbook/twin.json) · [Animation](art/plays/twin.gd)
+### 38 · Chalk for the Lost
 
-<a id="interval"></a>
+Mark a wall, then close your map. Its chalk appears on the first surface your return route touches at that height.
 
-## 18 · The Room Between Notes
+The map remembers a collision instead of a destination. Sending a mark through a gap reveals what lies behind the legend.
 
-Hold Hum while a sound passes to learn it. On release, Up replies an octave higher and Down answers low. Echoes travel the actual route to a wall and back. A second impulse can reinforce or cancel the first.
+**Behind the cliff** — Mark the reverse side of the starting cliff. One edge of the first chalk cross is doubled.
 
-Distance supplies a rest. For an echo with speed v and reflector distance d, the round trip is 2d/v. Longer routes can make a silent space detectable before there is an entrance. Give every relevant beat a visual ring and generous timing tolerance.
+Try *Aim directly*. The near side gets another mark.
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. Call and answer | The low note could be held while the original sound faded. Leave enough space for the returning call. |
-| 2. Resonant shutter | A second push on an outward swing lifted the shutter. A message returned from the mountain can be reinforced the same way. |
-| 3. A measured rest | One beat was a trip to the wall and back. The two floor marks give you a ruler for a room you cannot see. |
-| 4. The quiet crossing | A reply in the hollow removed a local wave without silencing its source. The far echo is already travelling on its own. |
-| 5. The unheard room | The longest answer came from a chamber beyond the visible wall. Count that extra beat before you reply. |
+### 39 · The Ladder That Sheds
 
-### The return · Listen to the nest
+Climb a rung and the lowest unoccupied rung slides to the free end. A passenger holds a rung in place.
 
-Make the first moth reply to its own call inside the mountain. A second shell is carved behind the nest. Its return is one beat longer than the room. The low answer must come from beyond the wall.
+Climbing is also building. A single passenger can decide whether a ladder extends, stalls or grows down a well.
 
-**Failed input**  
-*Answer on the first opening*. The moth lands on your hand as before, ending the exchange. Its echo must hear the high reply before the animal does.
+**The first step** — Reach the nest below the first rung from above. The mouse stares at a mark under the floor.
 
-1. **Hold Hum at the low bell**  
-   Borrow the opening note. Leave your free hand down so the moth stays near its nest. *From Call and answer*.
-2. **Walk to the second stripe**  
-   Choose the distance for a full returning beat. The first white line carries the familiar answer to the roost. *From A measured rest*.
-3. **Release low in the hollow**  
-   Cancel the direct sound at the nest. The returning sound is already beyond the near wall so it survives. *From The quiet crossing*.
-4. **Wait one extra beat, Up + Hum**  
-   Answer the longer echo, the one that travelled through the mountain. Watch the second shell light behind the stone. *From The unheard room*.
-5. **Repeat on the outward swing**  
-   Reinforce that far reply. The whole nest swings out like a shutter, revealing a second roost of answering lights. *From Resonant shutter*.
+Try *Climb normally*. The base disappears with the nest.
 
-**Prototype test**  
-Let players measure an invisible room with three calls. Can they identify its location from the timing alone?
+### 40 · The Sky Anchor
 
-[Room data](fieldbook/interval.json) · [Animation](art/plays/interval.gd)
+Pay out a kite line through moving air. Tie it off and its pull follows the last guide the line touched.
 
-<a id="dollhouse"></a>
+A remote handle becomes a way to stand on wind. The hand can let go, and the guide itself can become the load.
 
-## 19 · A Smaller Inside
+**Under the wind** — Fly the bridge anchor through the cellar floor. The lower post has the same wear as the upper guide.
 
-Every dollhouse is a working entrance into the matching building. A thing crossing its tiny threshold arrives through the full-size door at room scale. Use the real doorway in reverse to get it back. An object need not be alive.
+Try *Release box*. The normal bridge rises and seals the cellar.
 
-The threshold, its counterpart and the direction of travel determine scale. Nesting one model inside the other joins two destinations. In a playable version, cap the active return path and render a proxy inside each model to avoid unbounded recursion.
+### 41 · The Travelling Lock
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. The parcel test | The crate arrived at full scale through the far house. A large object in the doorway can hold it open for the next arrival. |
-| 2. A toy-sized guest | Entry through the big door shrank the mouse. Even an oversized mirror can pass back through the model. |
-| 3. A shaft of daylight | A beam crossed the same threshold as a parcel. Each doorway gives it a new width and a new source. |
-| 4. A house in a house | An exit pressed against a second entrance let the parcel travel twice. Align the little stripes to connect the two journeys. |
-| 5. An impossible tenant | Going out at one scale and coming back at the other made a closed route. The light must finish where it began. |
+Close two sluices around a section of river. Drag either gate and the trapped water keeps its volume.
 
-### The return · The house nobody built
+The space between gates stores a river. Its shape decides whether it becomes a stair, a platform or a slowly travelling animal.
 
-Trace a closed journey of light back to the underside of the original model. A third unpainted stripe on the little roof is visible only in its reflection. The sealed entrance is on the underside of the model itself.
+**The river returns** — Water the tree above the first river with its own buried source. The bark carries the far bank’s wet ring.
 
-**Failed input**  
-*Send both rays toward the river*. The image is bright but open-ended. A model reads a return only if the ray enters its own stripe from the other side.
+Try *Squeeze here*. Water runs back through the tributary.
 
-1. **Send the parcel across again**  
-   Use the box to hold the far door open. A low reflected stripe appears on the water just under the model. *From The parcel test*.
-2. **Push the large mirror backward**  
-   Shrink the full-size mirror by sending it through the real entrance. Set it beneath the little house at the same angle as the stripe. *From A toy-sized guest*.
-3. **Turn model toward sun**  
-   Pass a small beam through the tiny opening. A larger beam leaves the opposite end and hits the river mirror. *From A shaft of daylight*.
-4. **Nest the striped return door**  
-   Fit the receiver between reflected ray and little roof. Point its exit at the underside stripe, reversing the earlier outward alignment. *From A house in a house*.
-5. **Wait for a complete circuit**  
-   The return beam enters the unpainted threshold. Follow the new doorway down into the room containing both models. *From An impossible tenant*.
+### 42 · The Winter Brood
 
-**Prototype test**  
-Offer a ray and a parcel. Once the parcel has made the trip, does the player expect the ray to arrive in the same place?
+Put a hollow egg over a moving thing. The chick hatches travelling in the direction of the last tremor inside.
 
-[Room data](fieldbook/dollhouse.json) · [Animation](art/plays/dollhouse.gd)
+A nest becomes a launcher. Both a delayed wave and the warmth that frees it can come from somewhere else.
 
-<a id="atlas"></a>
+**The unlaid egg** — Hatch the pale sky above the first nest. The stars rock once whenever the chick kicks.
 
-## 20 · The Sky Is a Map
+Try *Tap sky*. The outer shell shakes after the chick and aims it down.
 
-Kneel at any landmark and tap Chart to fix its star. Pin two stars to stretch a solid line between them. The sky wraps at its borders and always takes the shorter route. Pinning a third star releases the oldest one.
+### 43 · The Address of a Sound
 
-A pin order is a meaningful choice. Oldest-first eviction lets a player rotate a route about a chosen point. A map that wraps also has useful short paths beyond the visible border. Let the player pan just enough to see the repeated landmark.
+A crow flies to the last place it heard its own call. It drops a feather at the place it left.
 
-| Earlier room | What the player can carry forward |
-| --- | --- |
-| 1. The survey line | The chart created real ground between the first two points. Which point you mark first will matter after you leave it. |
-| 2. The disappearing floor | The far end stayed fixed because the third pin evicted the oldest one. Change endpoints while standing at the joint. |
-| 3. A short way west | The shorter way to an edge star passed through the side of the picture. Walk away from the destination to get there. |
-| 4. A star below | The underwater star was near the top of the chart through the other edge. Step across only after that short line is solid. |
-| 5. The unvisited star | Your position supplied the missing name of a blank room. The underside of the starting icon has no label yet either. |
+A feather is evidence of a departure. You can reconstruct a trip by repeatedly giving the bird a more recent memory.
 
-### The return · The first blank page
+**Home before dawn** — Call the first crow to the perch it left before you arrived. The first feather lies under a sealed hatch.
 
-Chart the title star by standing behind the very first landmark. The starting tower carries a tiny inverted star under its base. Two torn chart borders meet there. The place is reachable from the opposite corner of the sky.
+Try *Call at nest*. The bird lands twice and seals the hatch.
 
-**Failed input**  
-*Mark while travelling upward*. The older anchor falls away too soon. The vertical line vanishes and you cross the corner without anything to stand on.
+### 44 · The Capricious Ferryman
 
-1. **Chart both survey towers**  
-   Restore the first ordinary bridge. Its far endpoint must be the newer mark so it survives the exchange. *From The survey line*.
-2. **Cross, Pin the upper edge**  
-   Replace the near point at the fixed joint. Ride the changed slope upward to the very top of the chart. *From The disappearing floor*.
-3. **Pin submerged tower, step Up**  
-   Use the vertical wrap to stand below the waterline at the far border. Wait until your boots are level with the inverted star. *From A star below*.
-4. **Pin west mark, walk Right**  
-   Let the horizontal line take the short route across the seam. You enter from the left underneath the first tower. *From A short way west*.
-5. **Kneel at unmarked star + Chart**  
-   Fix the point behind the starting icon. Its outline unfolds into the same six-star arrangement as the route you just took. *From The unvisited star*.
+A frog jumps exactly the length of its shadow. The landing splash pushes floating things the same distance again.
 
-**Prototype test**  
-Before allowing a third pin, ask which route will survive. Mark the older endpoint with a worn ring so the player can check that prediction.
+A two-stage jump reaches places the frog cannot fit. A short jump can send a much larger structure moving.
 
-[Room data](fieldbook/atlas.json) · [Animation](art/plays/atlas.gd)
+**A skip inland** — Send the original lily into the treetop and land dry. The lily stem winds round the bottom rung.
+
+Try *Ride lily*. The last wet landing pushes the seed off.
+
+### 45 · The Sieve of Stars
+
+Hold a mesh across a falling stream. Stretch one side to widen holes in that direction only.
+
+You sort shapes by orientation, then sort the spaces between those shapes. An old outline can be built from only half its debris.
+
+**Rain upward** — Restore the sky from what fell through the first sieve. The holes in the mesh match dark gaps between stars.
+
+Try *Keep stones*. Their outlines make only the familiar roof.
+
+### 46 · The Walking Den
+
+Offer a hollow to a burrowing hare. It enters the smallest cavity it can turn around in and digs toward the nearest water.
+
+The entrance is a size test. The exit is a distance test. The smallest convincing burrow may be a sleeve or the space between floodgates.
+
+**The smaller inside** — Burrow out through the lining of the first shelter. A smaller set of ears turns inside the larger den.
+
+Try *Wet soil*. The hare repeats the old tunnel.
+
+### 47 · The Other Side of Ink
+
+Rub a blank page against a wall to copy its relief. Turn the page over and press to exchange bumps with hollows.
+
+Five old reliefs fit one another. The first impression gives the origin of a route and a way to recognise it without a compass.
+
+**The starting lip** — Find the starting point of the invisible road. A chipped tooth appears upside down under the first keyhole.
+
+Try *Use keyhole*. The deep impression makes an ordinary step.
+
+### 48 · A Knot in the Margin
+
+Tie a loop around a route. Tightening removes every detour that encloses nothing. A peg inside preserves a turn.
+
+When a route survives tightening it proves there is something in its interior, even if the room it encloses has never been drawn.
+
+**The first bend** — Determine which way the invisible road turns. An unexplained kink hangs over the old supply line.
+
+Try *Trust drawing*. The face of the map gives a mirror image.
+
+### 49 · The Homeward Plume
+
+A feather records the direction of the last flight through its square. Fan it to repeat that motion on loose objects.
+
+A path can be read from either end. Knowing which end left the nest converts scattered plumage into a direction and a distance.
+
+**The second bend** — Learn how far the invisible road runs above the peg. Two barbs lie on one side of the first quill.
+
+Try *Read one mark*. The overlapping flight looks like one long gust.
+
+### 50 · The Keeper of Turns
+
+A lantern shell turns a notch with every crossing of its rim. Its slit shows only what lies along the current heading.
+
+Counting matters because a physical slit rotates. The last room reveals where a route changes layer, a fact no flat drawing can show.
+
+**A light behind** — Locate the descent on the invisible road. The old upper window lights twice but the wall glows only once.
+
+Try *Count two passages*. The grazing wing contributes nothing.
+
+### 51 · The Road Under the Road
+
+Tap a hollow to send out dust. Hold a returning speck to pull yourself to its origin, following the route it actually took.
+
+Dust gives an ordinary wall a second interior. Four earlier returns describe one continuous hidden journey that can be tried from the very first arch.
+
+**The lost road** — Reach the unprinted room and leave a path back to the tailor. The four previous returns give the lip, turn, span and hidden depth.
+
+Try *Hold to end*. The speck pulls you through the opening and back to the start.

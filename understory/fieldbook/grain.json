@@ -1,0 +1,335 @@
+{
+  "slug": "grain",
+  "name": "The Listening Wood",
+  "icon": "tree",
+  "topic": 2,
+  "short": "Knock anywhere on bark.",
+  "idea": "Knock anywhere on bark. A pulse follows the grain and splits at forks.",
+  "law": "Knock anywhere on bark. A pulse follows the grain and splits at forks.",
+  "why": "Pressing on wood steals a vibration. Learning when to get out of the way turns your usual starting position into the last obstruction.",
+  "rooms": [
+    {
+      "name": "Windfall",
+      "biome": "grove",
+      "goal": "Drop the high fruit.",
+      "tell": "Dust runs along one stripe of bark.",
+      "place": "The Listening Wood",
+      "at": 2,
+      "wrong": "Knock trunk",
+      "reason": "The grain runs past the stem.",
+      "moves": [
+        {
+          "keys": "Trace",
+          "action": "Find the bent stripe."
+        },
+        {
+          "keys": "Tap side",
+          "action": "Follow the dust through the bend."
+        },
+        {
+          "keys": "Catch",
+          "action": "Vibration follows grain around corners."
+        }
+      ],
+      "insight": "Vibration follows grain around corners.",
+      "icon": "fruit",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [189, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 39]],
+          "miss": [[72, 108], [111, 74], [150, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "fruit",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 108]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39]]
+          },
+          {
+            "icon": "tree",
+            "route": [[111, 74], [111, 74], [111, 74], [111, 74]],
+            "miss": [[111, 74], [111, 74], [111, 74], [111, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Broken branch",
+      "biome": "frost",
+      "goal": "Reach the isolated bough.",
+      "tell": "Two cut ends bear matching rings.",
+      "place": "Windfall",
+      "at": 2,
+      "wrong": "Overlap sides",
+      "reason": "Dust stops at the smooth edge.",
+      "moves": [
+        {
+          "keys": "Lift twig",
+          "action": "Point rings toward the limb."
+        },
+        {
+          "keys": "End to end",
+          "action": "Close the gap in the grain."
+        },
+        {
+          "keys": "Knock",
+          "action": "A cut can carry a pulse across a join."
+        }
+      ],
+      "insight": "A cut can carry a pulse across a join.",
+      "icon": "leaf",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [189, 74]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 74], [228, 39]],
+          "miss": [[72, 74], [111, 74], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "leaf",
+            "route": [[150, 74], [150, 74], [189, 74], [228, 39]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "tree",
+            "route": [[72, 74], [72, 74], [72, 74], [72, 74]],
+            "miss": [[72, 74], [72, 74], [72, 74], [72, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "One heavy plum",
+      "biome": "rain",
+      "goal": "Drop only the ripe plum.",
+      "tell": "Both fruits tremble weakly together.",
+      "place": "Broken branch",
+      "at": 2,
+      "wrong": "Tap harder",
+      "reason": "Both stems shake equally.",
+      "moves": [
+        {
+          "keys": "Stand left",
+          "action": "Press your heel on the pale fork."
+        },
+        {
+          "keys": "Knock right",
+          "action": "Watch the dust take one branch."
+        },
+        {
+          "keys": "Collect",
+          "action": "A covered fork sends full force down the other."
+        }
+      ],
+      "insight": "A covered fork sends full force down the other.",
+      "icon": "fruit",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [111, 108], [72, 108], [189, 108]],
+          "miss": [[33, 108], [111, 108], [111, 108], [111, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [228, 39]],
+          "miss": [[72, 108], [111, 74], [72, 39], [189, 39]]
+        },
+        "props": [
+          {
+            "icon": "fruit",
+            "route": [[228, 39], [228, 39], [228, 39], [189, 108]],
+            "miss": [[228, 39], [228, 39], [228, 39], [228, 39]]
+          },
+          {
+            "icon": "fruit",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          },
+          {
+            "icon": "tree",
+            "route": [[111, 74], [111, 74], [111, 74], [111, 74]],
+            "miss": [[111, 74], [111, 74], [111, 74], [111, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Wooden piano",
+      "biome": "mill",
+      "goal": "Drop three steps in walking order.",
+      "tell": "Each shell prints a dark mute patch.",
+      "place": "Silver ruler",
+      "link": ["snail", 0],
+      "at": 1,
+      "wrong": "Park shell",
+      "reason": "The same fruit falls three times.",
+      "moves": [
+        {
+          "keys": "Set patrol",
+          "action": "Measure the fork with two knocks."
+        },
+        {
+          "keys": "Tap in time",
+          "action": "Let each step silence a new limb."
+        },
+        {
+          "keys": "Climb",
+          "action": "A moving weight selects the loud branch."
+        }
+      ],
+      "insight": "A moving weight selects the loud branch.",
+      "icon": "snail",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [228, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [189, 39], [228, 39]],
+          "miss": [[72, 108], [72, 108], [72, 39], [72, 39]]
+        },
+        "props": [
+          {
+            "icon": "snail",
+            "route": [[72, 108], [111, 108], [150, 108], [189, 108]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          },
+          {
+            "icon": "fruit",
+            "route": [[189, 39], [189, 74], [189, 74], [189, 108]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The endless ring",
+      "biome": "ink",
+      "goal": "Uncurl a ring of bark.",
+      "tell": "The annual ring meets itself under the knot.",
+      "place": "Weightless stone",
+      "link": ["echo", 1],
+      "at": 1,
+      "wrong": "Strike outside",
+      "reason": "Energy leaks into the roots.",
+      "moves": [
+        {
+          "keys": "Fit twig",
+          "action": "Bridge the split growth ring."
+        },
+        {
+          "keys": "Pour thump",
+          "action": "Start a pulse around the join."
+        },
+        {
+          "keys": "Lift hand",
+          "action": "A pulse can revisit its origin if nothing absorbs it."
+        }
+      ],
+      "insight": "A pulse can revisit its origin if nothing absorbs it.",
+      "icon": "jar",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 39], [150, 74]],
+          "miss": [[72, 108], [72, 108], [189, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "jar",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "rope",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39]]
+          },
+          {
+            "icon": "tree",
+            "route": [[72, 108], [72, 108], [72, 108], [72, 108]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "A hollow heel",
+      "biome": "grove",
+      "goal": "Open the knot directly under your starting boot.",
+      "tell": "Dust always disappears beneath your heel.",
+      "place": "Windfall",
+      "at": 5,
+      "wrong": "Stand still",
+      "reason": "The pulse returns to the one piece you are damping.",
+      "moves": [
+        {
+          "keys": "Trace",
+          "action": "Find the stripe below the fruit.",
+          "from": 0
+        },
+        {
+          "keys": "Join",
+          "action": "Fit the twig across its split.",
+          "from": 1
+        },
+        {
+          "keys": "Send snail",
+          "action": "Mute the branch to the fruit.",
+          "from": 3
+        },
+        {
+          "keys": "Tap once",
+          "action": "Feed the closed ring.",
+          "from": 4
+        },
+        {
+          "keys": "Jump",
+          "action": "Free the last fork just as the pulse reaches your footprint.",
+          "from": 2
+        }
+      ],
+      "icon": "boot",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [72, 74], [72, 108], [111, 135]],
+          "miss": [[33, 108], [72, 108], [111, 108], [72, 74], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 39], [111, 74], [72, 74], [111, 135]],
+          "miss": [[72, 108], [111, 74], [150, 39], [111, 74], [72, 74], [72, 108]]
+        },
+        "props": [
+          {
+            "icon": "boot",
+            "route": [[72, 108], [72, 108], [72, 108], [72, 108], [72, 108], [72, 108]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108], [72, 108], [72, 108]]
+          },
+          {
+            "icon": "fruit",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39], [189, 39], [189, 39]]
+          },
+          {
+            "icon": "tree",
+            "route": [[111, 74], [111, 74], [111, 74], [111, 74], [111, 74], [111, 74]],
+            "miss": [[111, 74], [111, 74], [111, 74], [111, 74], [111, 74], [111, 74]]
+          },
+          {
+            "icon": "snail",
+            "route": [[189, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[189, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["boot", 72, 108]
+}

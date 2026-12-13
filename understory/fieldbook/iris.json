@@ -1,0 +1,325 @@
+{
+  "slug": "iris",
+  "name": "The Borrowed Blink",
+  "icon": "eye",
+  "topic": 1,
+  "short": "Close one eye to pin the foreground.",
+  "idea": "Close one eye to pin the foreground. Walk with the other open to slide distant shapes behind it.",
+  "law": "Close one eye to pin the foreground. Walk with the other open to slide distant shapes behind it.",
+  "why": "Parallax becomes a measuring tool. The distant hill can close a cut in a near silhouette, and eventually the silhouette belongs to you.",
+  "rooms": [
+    {
+      "name": "A bitten hill",
+      "biome": "night",
+      "goal": "Complete the arch in silhouette.",
+      "tell": "A bite in the hill moves slower than the arch.",
+      "place": "The Borrowed Blink",
+      "at": 2,
+      "wrong": "Walk normally",
+      "reason": "Both outlines shift past the mark.",
+      "moves": [
+        {
+          "keys": "Close left",
+          "action": "Hold the near lip fixed."
+        },
+        {
+          "keys": "Walk right",
+          "action": "Slide the bite into the gap."
+        },
+        {
+          "keys": "Open",
+          "action": "Matching edges reveal the crossing."
+        }
+      ],
+      "insight": "Matching edges reveal the crossing.",
+      "icon": "stone",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 74], [189, 39]],
+          "miss": [[72, 74], [111, 74], [228, 39], [228, 39]]
+        },
+        "props": [
+          {
+            "icon": "stone",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39]]
+          },
+          {
+            "icon": "moon",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Nearer than dust",
+      "biome": "rain",
+      "goal": "Find the one seed within reach.",
+      "tell": "Most seeds drift when the hill shifts.",
+      "place": "A bitten hill",
+      "at": 1,
+      "wrong": "Grab largest",
+      "reason": "It moves with the far trees.",
+      "moves": [
+        {
+          "keys": "Blink",
+          "action": "Keep a hand against the near rail."
+        },
+        {
+          "keys": "Sidestep",
+          "action": "Watch which seed holds still."
+        },
+        {
+          "keys": "Pick",
+          "action": "Stillness identifies the pinned plane."
+        }
+      ],
+      "insight": "Stillness identifies the pinned plane.",
+      "icon": "seed",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [72, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 74]],
+          "miss": [[72, 108], [72, 108], [111, 108], [111, 108]]
+        },
+        "props": [
+          {
+            "icon": "seed",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "tree",
+            "route": [[228, 39], [228, 39], [228, 39], [228, 39]],
+            "miss": [[228, 39], [228, 39], [228, 39], [228, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Reverse the view",
+      "biome": "cave",
+      "goal": "Bring a distant bridge underneath you.",
+      "tell": "A reflection swaps which eye appears closed.",
+      "place": "Nearer than dust",
+      "at": 1,
+      "wrong": "Pin rail",
+      "reason": "The bridge moves away from your feet.",
+      "moves": [
+        {
+          "keys": "Face water",
+          "action": "Use the reflected left eye."
+        },
+        {
+          "keys": "Close right",
+          "action": "Anchor the hill instead."
+        },
+        {
+          "keys": "Step",
+          "action": "The near plane can slide under a fixed far one."
+        }
+      ],
+      "insight": "The near plane can slide under a fixed far one.",
+      "icon": "moon",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 135]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[150, 39], [150, 74], [150, 108], [150, 135]],
+          "miss": [[150, 39], [150, 39], [189, 39], [228, 39]]
+        },
+        "props": [
+          {
+            "icon": "moon",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          },
+          {
+            "icon": "door",
+            "route": [[150, 135], [150, 135], [150, 135], [150, 135]],
+            "miss": [[150, 135], [150, 135], [150, 135], [150, 135]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Pinned passenger",
+      "biome": "coast",
+      "goal": "Take the far window up with a lift.",
+      "tell": "Its image has the same drift as the far hill.",
+      "place": "A moving wall",
+      "link": ["mirror", 2],
+      "at": 2,
+      "wrong": "Print wall",
+      "reason": "The lift rises without the window.",
+      "moves": [
+        {
+          "keys": "Print crate",
+          "action": "Give it the distant view."
+        },
+        {
+          "keys": "Blink",
+          "action": "Lock the crate’s rim."
+        },
+        {
+          "keys": "Ride",
+          "action": "The moving frame lets you inspect a new height."
+        }
+      ],
+      "insight": "The moving frame lets you inspect a new height.",
+      "icon": "mirror",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [228, 39]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [228, 39]],
+          "miss": [[72, 108], [111, 108], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "mirror",
+            "route": [[111, 74], [111, 74], [111, 74], [111, 74]],
+            "miss": [[111, 74], [111, 74], [111, 74], [111, 74]]
+          },
+          {
+            "icon": "box",
+            "route": [[111, 108], [150, 108], [189, 108], [228, 39]],
+            "miss": [[111, 108], [150, 108], [150, 108], [150, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The third tree",
+      "biome": "dusk",
+      "goal": "Expose the missing middle distance.",
+      "tell": "Two trees smear in opposite directions.",
+      "place": "The absent sitter",
+      "link": ["plate", 1],
+      "at": 2,
+      "wrong": "Print still",
+      "reason": "All three overlap.",
+      "moves": [
+        {
+          "keys": "Prop glass",
+          "action": "Frame both hills."
+        },
+        {
+          "keys": "Alternate eyes",
+          "action": "Cancel drift only at the halfway tree."
+        },
+        {
+          "keys": "Develop",
+          "action": "The single sharp trunk belongs to a third plane."
+        }
+      ],
+      "insight": "The single sharp trunk belongs to a third plane.",
+      "icon": "book",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 74]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 74], [150, 39]],
+          "miss": [[72, 74], [111, 74], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "book",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "tree",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The bitten self",
+      "biome": "night",
+      "goal": "Walk through the bite in your own silhouette.",
+      "tell": "The arch drifts with your scarf on every visit.",
+      "place": "A bitten hill",
+      "at": 2,
+      "wrong": "Pin stone",
+      "reason": "The arch stays one step ahead.",
+      "moves": [
+        {
+          "keys": "Sidestep",
+          "action": "Find what moves with you.",
+          "from": 1
+        },
+        {
+          "keys": "Match",
+          "action": "Fit your profile inside the bite.",
+          "from": 0
+        },
+        {
+          "keys": "Expose",
+          "action": "Locate the middle plane.",
+          "from": 4
+        },
+        {
+          "keys": "Print",
+          "action": "Put your outline on its moving frame.",
+          "from": 3
+        },
+        {
+          "keys": "Swap eyes",
+          "action": "Slide your body through the pinned opening.",
+          "from": 2
+        }
+      ],
+      "icon": "hare",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 108], [150, 74], [150, 39]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 74], [189, 74], [150, 39], [150, 39]],
+          "miss": [[72, 74], [111, 74], [111, 74], [111, 74], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "hare",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]]
+          },
+          {
+            "icon": "stone",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39], [189, 39], [189, 39]]
+          },
+          {
+            "icon": "moon",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39], [111, 39], [111, 39]]
+          },
+          {
+            "icon": "mirror",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74], [150, 74], [150, 74]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["hare", 150, 39]
+}

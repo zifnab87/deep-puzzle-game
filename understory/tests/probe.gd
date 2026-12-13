@@ -48,7 +48,7 @@ func start():
 		skip = args[0].to_int()
 		limit = mini(limit,args[1].to_int())
 	if args.has("full"):
-		check(limit==20,"20 independent families")
+		check(limit==51,"Red Thread and 50 connected families")
 	var total := 0
 	var returns := Image.create(1500,(limit-skip)*160,false,Image.FORMAT_RGBA8)
 	var mistakes := Image.create(1800,(limit-skip)*160,false,Image.FORMAT_RGBA8)
@@ -173,7 +173,7 @@ func start():
 		await process_frame
 		press_viewer_button(view.get_node("%Audio"))
 		check(view.sound and view.score.enabled,"sound enabled")
-		view.score.effect("interval",0,false,0.0,0.9)
+		view.score.effect("thread",0,false,0.0,0.9)
 		if rendered:
 			check(view.score.voices.size()>=2,"procedural voices")
 		press_viewer_button(view.get_node("%Audio"))
@@ -196,8 +196,94 @@ func start():
 		view.scrub(0.999)
 		view._process(0.1)
 		check(view.step==5 and not view.playing,"stop")
+	if args.has("full"):
+		check_links()
+		check_road()
 	# Allow the audio server to release the now stopped dummy voices.
 	if rendered:
 		await create_timer(0.25).timeout
 	print("Checked ",total," poses, ",errors," failed checks.")
 	quit(1 if errors else 0)
+
+func check_links():
+	var total := 0
+	var used := {}
+	for i in range(1,view.entries.size()):
+		var entry: Dictionary = view.entries[i]
+		var opening: Dictionary = entry.rooms[0]
+		var ending: Dictionary = entry.rooms[5]
+		check(opening.biome==ending.biome,entry.name+" returns to its landscape")
+		for j in 6:
+			var page: Dictionary = entry.rooms[j]
+			var data: Dictionary = page.stage
+			var at := int(page.at)
+			var different := false
+			var size: int = page.moves.size()+1
+			for actor in [data.hero,data.tool]+data.props:
+				check(actor.route.size()==size and actor.miss.size()==size,page.name+" track length")
+				check(actor.route.slice(0,at)==actor.miss.slice(0,at),page.name+" setup agrees")
+				if actor.route[at]!=actor.miss[at]:
+					different = true
+				for point in actor.route+actor.miss:
+					check(Rect2(0,0,300,160).has_point(Vector2(point[0],point[1])),page.name+" onstage")
+			check(different,page.name+" different decision")
+			if j==3 or j==4:
+				check(page.has("partner"),entry.slug+" has a partner "+str(j))
+			if not page.has("partner"):
+				continue
+			total += 1
+			used[page.partner] = true
+			view.open_at(i,j)
+			view.scrub(0.82)
+			view.playing = false
+			view.inspect_lesson()
+			check(view.current==page.partner and view.step==int(page.link[1]),entry.name+" partner")
+			check(view.get_node("%Back").visible,"back from partner")
+			view.return_from_lesson()
+			check(view.current==i and view.step==j and is_equal_approx(view.time,0.82) and not view.playing,"restore related study")
+	check(used.size()==view.entries.size(),"all studies referenced")
+	check(total>=100,"two links per addition")
+	view.open_at(0,5)
+	view.read_chain()
+	check("The Hanging Sun" in view.book.get_node("%Text").get_parsed_text(),"reverse links in reader")
+	view.book.open_link("1/3")
+	check(view.current==1 and view.step==3 and not view.book.visible,"open reverse link")
+	view.inspect_lesson()
+	view.return_from_lesson()
+	view.return_from_lesson()
+	check(view.current==0 and view.step==5,"two levels of history")
+	print("Checked ",total," links and ",used.size()," destinations.")
+
+func draw_input(point: Vector2, motion := false, down := true):
+	var panel: Control = view.get_node("%Theatre")
+	var event: InputEventMouse
+	if motion:
+		event = InputEventMouseMotion.new()
+	else:
+		event = InputEventMouseButton.new()
+		event.button_index = MOUSE_BUTTON_RIGHT
+		event.pressed = down
+	event.position = panel.get_global_transform_with_canvas() * (point*panel.size/Vector2(300,160))
+	check(view.draw_road(event),"drawing input handled")
+
+func check_road():
+	var road = view.road
+	view.open_at(50,5)
+	draw_input(road.POINTS[0])
+	draw_input(road.POINTS.back(),false,false)
+	check(view.current==50 and view.step==5,"shortcut rejected")
+	draw_input(road.POINTS[0])
+	for j in [1,4,5,6]:
+		draw_input(road.POINTS[j],true)
+	draw_input(road.POINTS[7],false,false)
+	check(view.current==0 and view.step==5 and not view.theatre.play.bad,"fresh solution reaches Red Thread")
+	view.return_from_lesson()
+	check(view.current==50 and view.step==5,"back from the tailor")
+	for i in 4:
+		view.open_at(46+i,0)
+		var pin: Vector2 = road.POINTS[road.PARTS[i][0]]
+		draw_input(pin)
+		check(road.shown and not view.playing,"fragment "+str(i))
+		draw_input(pin,false,false)
+	check(not road.held,"released drawing")
+	print("Checked four rubbings, failed stroke, fresh route and return.")

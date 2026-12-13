@@ -6,6 +6,7 @@ const Entry = preload("res://ui/entry.tscn")
 const PAGE_SIZE := 10
 
 signal selected(index: int, step: int)
+signal related(index: int, step: int)
 signal dismissed
 signal notes_changed
 
@@ -40,9 +41,16 @@ func setup(catalogue: Array, favorites: Array, memos: Dictionary):
 	%PageBack.pressed.connect(turn_page.bind(-1))
 	%Close.pressed.connect(func(): dismissed.emit())
 	%Notebook.text_changed.connect(edit)
-	%Text.meta_clicked.connect(func(index): selected.emit(current, int(index)))
+	%Text.meta_clicked.connect(open_link)
 	%Copy.pressed.connect(copy_page)
 	prepared = true
+
+func open_link(meta):
+	var target := str(meta).split("/")
+	if target.size()==2:
+		related.emit(int(target[0]),int(target[1]))
+	else:
+		selected.emit(current,int(meta))
 
 func open_index(index: int, saved: bool):
 	current = index
@@ -136,7 +144,7 @@ func open_reader(index: int, step: int):
 		%Design.add_theme_font_size_override("font_size",font_size)
 		if %Design.get_visible_line_count()>=%Design.get_line_count():
 			break
-	%Text.text = "[color=#edc789]"+entry.law+"[/color]\n\n"+outline(entry,true,step)
+	%Text.text = "[color=#edc789]"+entry.law+"[/color]\n\n"+connections(index,true)+"\n"+outline(entry,true,step)
 	%Text.scroll_to_line(0)
 	typing = false
 	%Notebook.text = notes.get(index,"")
@@ -155,6 +163,11 @@ func outline(entry: Dictionary, markup: bool, selected_step := 0) -> String:
 			title = "[url=%d][color=#f6dda7][b]%s   →  Watch[/b][/color][/url]" % [i,title]
 		out += title+"\n"+room.goal+"\n\n"
 		out += ("Return to " if i==5 else "Learned at ")+room.place+"\n"+room.tell+"\n\n"
+		if room.has("partner"):
+			var other: Dictionary = entries[room.partner]
+			var origin := int(room.link[1])
+			var pair: String = "Pair with "+other.name+"  /  "+other.rooms[origin].name
+			out += ("[url=%d/%d][color=#89e7cf]%s   →[/color][/url]" % [room.partner,origin,pair] if markup else pair)+"\n"+other.law+"\n\n"
 		var mistake: String = "Mistake   /   "+room.wrong
 		out += ("[color=#ffad94]"+mistake+"[/color]" if markup else mistake)+"\n"+room.reason+"\n\n"
 		for k in room.moves.size():
@@ -182,5 +195,23 @@ func confirm_write(ok: bool):
 
 func copy_page():
 	var entry: Dictionary = entries[current]
-	DisplayServer.clipboard_set(entry.name+"\n"+entry.law+"\n\n"+outline(entry,false)+"Design notes\n"+entry.why+"\n\nMy notes\n"+notes.get(current,""))
+	DisplayServer.clipboard_set(entry.name+"\n"+entry.law+"\n\n"+connections(current,false)+outline(entry,false)+"Design notes\n"+entry.why+"\n\nMy notes\n"+notes.get(current,""))
 	%Copy.text = "Copied"
+
+func connections(index: int, markup: bool) -> String:
+	var result := ""
+	for i in entries.size():
+		for j in 6:
+			var room: Dictionary = entries[i].rooms[j]
+			if room.get("partner",-1)!=index:
+				continue
+			var label := "%02d   %s   /   %s" % [i+1,entries[i].name,room.name]
+			result += ("[url=%d/%d][color=#89e7cf]%s   →[/color][/url]" % [i,j,label] if markup else label)+"\n"
+	if not result.is_empty():
+		result = "Where this rule returns\n"+result+"\n"
+	if entries[index].slug in ["rubbing","knot","flock","lantern","burrow"]:
+		result += "The lost road\nHold the right mouse button over the gold glint in the first or last room of studies 47–50. The four pieces share a frame. Draw the route in one stroke in study 51, room 6. Release between the two sparks.\n\n"
+		for k in range(46,51):
+			var label := "%02d   %s" % [k+1, entries[k].rooms[5].name]
+			result += ("[url=%d/5][color=#f6dda7]%s   →[/color][/url]" % [k,label] if markup else label)+"\n"
+	return result

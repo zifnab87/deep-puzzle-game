@@ -1,0 +1,330 @@
+{
+  "slug": "ratios",
+  "name": "The Orchard Clock",
+  "icon": "clock",
+  "topic": 2,
+  "short": "Move a weight along a clock hand.",
+  "idea": "Move a weight along a clock hand. Near the hub the hand runs faster. Touching hands trade their riders.",
+  "law": "Move a weight along a clock hand. Near the hub the hand runs faster. Touching hands trade their riders.",
+  "why": "A clock is a set of meeting places. The smallest hand is also the shadow of a very distant one.",
+  "rooms": [
+    {
+      "name": "First meeting",
+      "biome": "mill",
+      "goal": "Deliver a crate at the low crossing.",
+      "tell": "Two hands swap leaves at each meeting.",
+      "place": "The Orchard Clock",
+      "at": 2,
+      "wrong": "Weight rim",
+      "reason": "The meeting happens overhead.",
+      "moves": [
+        {
+          "keys": "Board",
+          "action": "Take the slower hand."
+        },
+        {
+          "keys": "Slide in",
+          "action": "Advance its meeting with the other."
+        },
+        {
+          "keys": "Step",
+          "action": "Only touching hands exchange riders."
+        }
+      ],
+      "insight": "Only touching hands exchange riders.",
+      "icon": "box",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 74], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [228, 108]],
+          "miss": [[72, 108], [111, 74], [228, 39], [228, 39]]
+        },
+        "props": [
+          {
+            "icon": "box",
+            "route": [[150, 39], [150, 74], [150, 74], [228, 108]],
+            "miss": [[150, 39], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "gear",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Miss a train",
+      "biome": "ink",
+      "goal": "Stay aboard through the low crossing.",
+      "tell": "The tips touch before the shafts.",
+      "place": "First meeting",
+      "at": 1,
+      "wrong": "Ride tip",
+      "reason": "The low hand steals you.",
+      "moves": [
+        {
+          "keys": "Move inward",
+          "action": "Stand near the hub."
+        },
+        {
+          "keys": "Wait",
+          "action": "Let only the ends meet."
+        },
+        {
+          "keys": "Walk out",
+          "action": "The transfer happens at the point of contact."
+        }
+      ],
+      "insight": "The transfer happens at the point of contact.",
+      "icon": "leaf",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [228, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [228, 39]],
+          "miss": [[72, 108], [72, 108], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "leaf",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "nest",
+            "route": [[228, 39], [228, 39], [228, 39], [228, 39]],
+            "miss": [[228, 39], [228, 39], [228, 39], [228, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Stationary hour",
+      "biome": "dusk",
+      "goal": "Ride a hand that never turns.",
+      "tell": "A stopped spoke still takes passengers.",
+      "place": "Miss a train",
+      "at": 1,
+      "wrong": "Free spoke",
+      "reason": "It swings past the exit.",
+      "moves": [
+        {
+          "keys": "Wedge",
+          "action": "Rest the short hand against stone."
+        },
+        {
+          "keys": "Meet",
+          "action": "Bring the long hand to it."
+        },
+        {
+          "keys": "Cross",
+          "action": "A stopped hand remains a station."
+        }
+      ],
+      "insight": "A stopped hand remains a station.",
+      "icon": "stone",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 74], [189, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 39]],
+          "miss": [[72, 108], [72, 108], [228, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "stone",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39]]
+          },
+          {
+            "icon": "gear",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The pendulum train",
+      "biome": "night",
+      "goal": "Catch a returning swing on the short hand.",
+      "tell": "The swing shortens on its way home.",
+      "place": "Short way home",
+      "link": ["plumb", 2],
+      "at": 1,
+      "wrong": "Meet outward",
+      "reason": "The bob is beyond the tip.",
+      "moves": [
+        {
+          "keys": "Wrap",
+          "action": "Catch the intermediate nail."
+        },
+        {
+          "keys": "Slide",
+          "action": "Advance the short hand half a beat."
+        },
+        {
+          "keys": "Transfer",
+          "action": "The short return arc reaches a different station."
+        }
+      ],
+      "insight": "The short return arc reaches a different station.",
+      "icon": "stone",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [72, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [72, 39]],
+          "miss": [[72, 108], [72, 108], [228, 39], [228, 39]]
+        },
+        "props": [
+          {
+            "icon": "stone",
+            "route": [[72, 108], [111, 74], [150, 39], [189, 74]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          },
+          {
+            "icon": "pin",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Day hand",
+      "biome": "rain",
+      "goal": "Board the missing hand of the sundial.",
+      "tell": "A vine rides the shadow across the dial.",
+      "place": "Long legs",
+      "link": ["shade", 0],
+      "at": 2,
+      "wrong": "Wait for metal",
+      "reason": "The gap stays empty.",
+      "moves": [
+        {
+          "keys": "Lower lamp",
+          "action": "Stretch the dial’s shadow."
+        },
+        {
+          "keys": "Grow edge",
+          "action": "Give the shadow a living rim."
+        },
+        {
+          "keys": "Meet",
+          "action": "A hand can touch its own cast edge."
+        }
+      ],
+      "insight": "A hand can touch its own cast edge.",
+      "icon": "lamp",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 74]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 39]],
+          "miss": [[72, 108], [111, 74], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "lamp",
+            "route": [[33, 39], [33, 39], [33, 39], [33, 39]],
+            "miss": [[33, 39], [33, 39], [33, 39], [33, 39]]
+          },
+          {
+            "icon": "leaf",
+            "route": [[72, 108], [111, 74], [150, 74], [189, 39]],
+            "miss": [[72, 108], [111, 74], [111, 74], [111, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Zero hour",
+      "biome": "mill",
+      "goal": "Leave the first clock before it starts.",
+      "tell": "A spoke of darkness touches the starting step.",
+      "place": "First meeting",
+      "at": 3,
+      "wrong": "Start clock",
+      "reason": "The shadow leaves before you board.",
+      "moves": [
+        {
+          "keys": "Extend",
+          "action": "Grow the unlit hand.",
+          "from": 4
+        },
+        {
+          "keys": "Move in",
+          "action": "Avoid the premature transfer.",
+          "from": 1
+        },
+        {
+          "keys": "Wedge",
+          "action": "Stop the arrival spoke.",
+          "from": 2
+        },
+        {
+          "keys": "Wrap",
+          "action": "Bring the bob home close to the hub.",
+          "from": 3
+        },
+        {
+          "keys": "Meet",
+          "action": "Trade places with the weight at the motionless crossing.",
+          "from": 0
+        }
+      ],
+      "icon": "portal",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 74], [72, 39], [33, 39]],
+          "miss": [[33, 108], [72, 108], [111, 108], [111, 108], [111, 108], [111, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [150, 39], [72, 39], [33, 39]],
+          "miss": [[72, 108], [111, 74], [150, 74], [150, 74], [228, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "portal",
+            "route": [[33, 39], [33, 39], [33, 39], [33, 39], [33, 39], [33, 39]],
+            "miss": [[33, 39], [33, 39], [33, 39], [33, 39], [33, 39], [33, 39]]
+          },
+          {
+            "icon": "box",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]]
+          },
+          {
+            "icon": "gear",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "lamp",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39], [72, 39], [72, 39]]
+          },
+          {
+            "icon": "stone",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39], [111, 39], [111, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["portal", 33, 39]
+}

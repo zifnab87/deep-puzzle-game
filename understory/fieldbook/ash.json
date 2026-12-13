@@ -1,0 +1,330 @@
+{
+  "slug": "ash",
+  "name": "The Memory of Ash",
+  "icon": "feather",
+  "topic": 2,
+  "short": "Sweep ash back into the outline it left.",
+  "idea": "Sweep ash back into the outline it left. The object reforms around whatever now occupies that space.",
+  "law": "Sweep ash back into the outline it left. The object reforms around whatever now occupies that space.",
+  "why": "Every reconstruction is also a container. Restore a missing floor, an occupied bell or the empty envelope of a whole room.",
+  "rooms": [
+    {
+      "name": "An old stool",
+      "biome": "kiln",
+      "goal": "Reach the sill on a burnt stool.",
+      "tell": "Four little heaps surround bare feet.",
+      "place": "The Memory of Ash",
+      "at": 2,
+      "wrong": "Pile centre",
+      "reason": "The legs never meet their marks.",
+      "moves": [
+        {
+          "keys": "Brush",
+          "action": "Find the pale leg prints."
+        },
+        {
+          "keys": "Sweep outward",
+          "action": "Fill all four corners."
+        },
+        {
+          "keys": "Climb",
+          "action": "Restoration needs the outline."
+        }
+      ],
+      "insight": "Restoration needs the outline.",
+      "icon": "box",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [189, 74]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [189, 74]],
+          "miss": [[72, 108], [111, 108], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "box",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74]]
+          },
+          {
+            "icon": "fire",
+            "route": [[72, 108], [72, 108], [72, 108], [72, 108]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Buried bell",
+      "biome": "cave",
+      "goal": "Ring a bell without a clapper.",
+      "tell": "A pebble fits inside the soot ring.",
+      "place": "An old stool",
+      "at": 1,
+      "wrong": "Restore first",
+      "reason": "The pebble bounces off the bronze.",
+      "moves": [
+        {
+          "keys": "Push",
+          "action": "Roll the pebble into the ring."
+        },
+        {
+          "keys": "Sweep",
+          "action": "Rebuild around it."
+        },
+        {
+          "keys": "Tilt",
+          "action": "An enclosed object becomes part of the assembly."
+        }
+      ],
+      "insight": "An enclosed object becomes part of the assembly.",
+      "icon": "bell",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [189, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 74], [189, 74]],
+          "miss": [[72, 74], [72, 74], [228, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "bell",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74]]
+          },
+          {
+            "icon": "stone",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Paper bridge",
+      "biome": "ink",
+      "goal": "Cross on the underside of a lost page.",
+      "tell": "Soot stains the ceiling under the binding.",
+      "place": "Buried bell",
+      "at": 1,
+      "wrong": "Sweep floor",
+      "reason": "The paper reforms below the gap.",
+      "moves": [
+        {
+          "keys": "Brush up",
+          "action": "Find the reverse outline."
+        },
+        {
+          "keys": "Fill",
+          "action": "Match both corners overhead."
+        },
+        {
+          "keys": "Hang",
+          "action": "Ash remembers the surface that held it."
+        }
+      ],
+      "insight": "Ash remembers the surface that held it.",
+      "icon": "book",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 74], [228, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 74]],
+          "miss": [[72, 108], [72, 108], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "book",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "fire",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The quiet furnace",
+      "biome": "grove",
+      "goal": "Restore the sound of an empty bell.",
+      "tell": "A charred jar fits the missing clapper.",
+      "place": "A second bird",
+      "link": ["echo", 0],
+      "at": 1,
+      "wrong": "Add stone",
+      "reason": "The bell rings the wrong note.",
+      "moves": [
+        {
+          "keys": "Catch",
+          "action": "Take the old echo from the furnace."
+        },
+        {
+          "keys": "Place jar",
+          "action": "Leave its mouth down in the outline."
+        },
+        {
+          "keys": "Sweep",
+          "action": "An enclosed sound can ring a new bell."
+        }
+      ],
+      "insight": "An enclosed sound can ring a new bell.",
+      "icon": "jar",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 74], [189, 74]],
+          "miss": [[72, 74], [72, 74], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "jar",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74]]
+          },
+          {
+            "icon": "bell",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The second burning",
+      "biome": "frost",
+      "goal": "Find which parts of the room burned twice.",
+      "tell": "Only some ash drinks a drop of oil.",
+      "place": "Cold delivery",
+      "link": ["wick", 2],
+      "at": 1,
+      "wrong": "Light it",
+      "reason": "The second outline disappears.",
+      "moves": [
+        {
+          "keys": "Refill",
+          "action": "Use the spent oil channel."
+        },
+        {
+          "keys": "Brush dry",
+          "action": "Separate the wet grains from the dry."
+        },
+        {
+          "keys": "Compare",
+          "action": "Two fires left overlapping outlines of different rooms."
+        }
+      ],
+      "insight": "Two fires left overlapping outlines of different rooms.",
+      "icon": "fire",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [189, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 39]],
+          "miss": [[72, 108], [72, 108], [228, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "fire",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          },
+          {
+            "icon": "lamp",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "House of soot",
+      "biome": "kiln",
+      "goal": "Rebuild the room around yourself and the stool.",
+      "tell": "Leg marks repeat upside down along the top of the frame.",
+      "place": "An old stool",
+      "at": 1,
+      "wrong": "Restore stool",
+      "reason": "Its legs take the corners needed by the house.",
+      "moves": [
+        {
+          "keys": "Oil",
+          "action": "Separate the larger outline.",
+          "from": 4
+        },
+        {
+          "keys": "Look up",
+          "action": "Use the ceiling as its floor.",
+          "from": 2
+        },
+        {
+          "keys": "Sweep",
+          "action": "Fill three of the four marks.",
+          "from": 0
+        },
+        {
+          "keys": "Set jar",
+          "action": "Place the greeting at the threshold.",
+          "from": 3
+        },
+        {
+          "keys": "Step inside",
+          "action": "Close the last corner from within and wake in the old house.",
+          "from": 1
+        }
+      ],
+      "icon": "door",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 74], [150, 108], [33, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [189, 74], [150, 108], [33, 39]],
+          "miss": [[72, 108], [72, 108], [72, 108], [72, 108], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "door",
+            "route": [[33, 39], [33, 39], [33, 39], [33, 39], [33, 39], [33, 39]],
+            "miss": [[33, 39], [33, 39], [33, 39], [33, 39], [33, 39], [33, 39]]
+          },
+          {
+            "icon": "box",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74], [189, 74], [189, 74]]
+          },
+          {
+            "icon": "jar",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "book",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "fire",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39], [72, 39], [72, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["door", 33, 39]
+}

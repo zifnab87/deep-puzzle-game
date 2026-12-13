@@ -1,0 +1,315 @@
+{
+  "slug": "pollen",
+  "name": "The Painted Swarm",
+  "icon": "bee",
+  "topic": 3,
+  "short": "Brush pollen onto a surface.",
+  "idea": "Brush pollen onto a surface. Bees match the outline of its stain when they settle.",
+  "law": "Brush pollen onto a surface. Bees match the outline of its stain when they settle.",
+  "why": "One stroke can draw a platform or a hole. Later the swarm is your only way to see the thing carrying the stain.",
+  "rooms": [
+    {
+      "name": "Yellow shelf",
+      "biome": "dusk",
+      "goal": "Make a perch halfway up the wall.",
+      "tell": "Bees settle along a stripe on the hive.",
+      "place": "The Painted Swarm",
+      "at": 2,
+      "wrong": "Dust floor",
+      "reason": "The swarm gathers underfoot.",
+      "moves": [
+        {
+          "keys": "Brush",
+          "action": "Start at shoulder height."
+        },
+        {
+          "keys": "Sweep",
+          "action": "Paint a flat rim."
+        },
+        {
+          "keys": "Land",
+          "action": "Bees support the edge you drew."
+        }
+      ],
+      "insight": "Bees support the edge you drew.",
+      "icon": "flower",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 74], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 74]],
+          "miss": [[72, 108], [111, 74], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "flower",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Hollow fruit",
+      "biome": "mill",
+      "goal": "Let the heavy kernel fall through.",
+      "tell": "The middle of a ring stays clear.",
+      "place": "Yellow shelf",
+      "at": 2,
+      "wrong": "Fill circle",
+      "reason": "The kernel sits on the swarm.",
+      "moves": [
+        {
+          "keys": "Trace",
+          "action": "Outline the fruit’s skin."
+        },
+        {
+          "keys": "Lift brush",
+          "action": "Leave the centre dry."
+        },
+        {
+          "keys": "Tap",
+          "action": "A hollow mark keeps a real opening."
+        }
+      ],
+      "insight": "A hollow mark keeps a real opening.",
+      "icon": "fruit",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 135]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [150, 74], [189, 108], [150, 135]],
+          "miss": [[72, 108], [150, 74], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "fruit",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "seed",
+            "route": [[150, 135], [150, 135], [150, 135], [150, 135]],
+            "miss": [[150, 135], [150, 135], [150, 135], [150, 135]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "No landing",
+      "biome": "coast",
+      "goal": "Keep a flock airborne until the crow lands.",
+      "tell": "The stain trembles as its owner flies.",
+      "place": "Hollow fruit",
+      "at": 1,
+      "wrong": "Dust nest",
+      "reason": "The swarm settles too soon.",
+      "moves": [
+        {
+          "keys": "Brush crow",
+          "action": "Use the moving tail."
+        },
+        {
+          "keys": "Follow",
+          "action": "Wait for it to fold its wings."
+        },
+        {
+          "keys": "Hop",
+          "action": "Only a still stain becomes solid."
+        }
+      ],
+      "insight": "Only a still stain becomes solid.",
+      "icon": "crow",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [189, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [189, 39]],
+          "miss": [[72, 108], [72, 108], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "crow",
+            "route": [[72, 39], [111, 74], [150, 74], [189, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          },
+          {
+            "icon": "nest",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The honey clock",
+      "biome": "cave",
+      "goal": "Build a stair one missed beat at a time.",
+      "tell": "Each lap wipes wet pollen away.",
+      "place": "The perpetual loom",
+      "link": ["thread", 4],
+      "at": 1,
+      "wrong": "Loop fast",
+      "reason": "No edge survives long enough to settle.",
+      "moves": [
+        {
+          "keys": "Sew detour",
+          "action": "Lengthen the shuttle’s absence."
+        },
+        {
+          "keys": "Brush gap",
+          "action": "Leave a ledge between visits."
+        },
+        {
+          "keys": "Jump",
+          "action": "A repeating wipe makes a temporary stair."
+        }
+      ],
+      "insight": "A repeating wipe makes a temporary stair.",
+      "icon": "coin",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [228, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [228, 39]],
+          "miss": [[72, 108], [72, 108], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "coin",
+            "route": [[72, 108], [111, 74], [228, 39], [189, 74]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          },
+          {
+            "icon": "rope",
+            "route": [[72, 108], [72, 108], [72, 108], [72, 108]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The unseen host",
+      "biome": "night",
+      "goal": "Expose the animal between two planes.",
+      "tell": "A swarm hangs in empty air when you blink.",
+      "place": "Nearer than dust",
+      "link": ["iris", 1],
+      "at": 1,
+      "wrong": "Dust background",
+      "reason": "It drifts with the trees.",
+      "moves": [
+        {
+          "keys": "Pin plane",
+          "action": "Find the outline that holds still."
+        },
+        {
+          "keys": "Sweep air",
+          "action": "Brush along the missing edge."
+        },
+        {
+          "keys": "Wait",
+          "action": "A stain makes even an invisible back apparent."
+        }
+      ],
+      "insight": "A stain makes even an invisible back apparent.",
+      "icon": "book",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 74]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [72, 74], [111, 74], [150, 39]],
+          "miss": [[72, 108], [72, 108], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "book",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          },
+          {
+            "icon": "eye",
+            "route": [[111, 74], [111, 74], [111, 74], [111, 74]],
+            "miss": [[111, 74], [111, 74], [111, 74], [111, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The hive inside",
+      "biome": "dusk",
+      "goal": "Enter the hollow behind your original shelf.",
+      "tell": "A second outline breathes behind the first hive.",
+      "place": "Yellow shelf",
+      "at": 3,
+      "wrong": "Fill outline",
+      "reason": "The bees seal its mouth.",
+      "moves": [
+        {
+          "keys": "Blink",
+          "action": "Find the invisible host.",
+          "from": 4
+        },
+        {
+          "keys": "Dust wing",
+          "action": "Wait for the host to land.",
+          "from": 2
+        },
+        {
+          "keys": "Paint rim",
+          "action": "Build the shelf round its jaw.",
+          "from": 0
+        },
+        {
+          "keys": "Time wipe",
+          "action": "Let brass clean the hinge.",
+          "from": 3
+        },
+        {
+          "keys": "Drop",
+          "action": "Pass through the unpainted throat.",
+          "from": 1
+        }
+      ],
+      "icon": "nest",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 74], [150, 108], [150, 135]],
+          "miss": [[33, 108], [72, 108], [111, 108], [111, 108], [111, 108], [111, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [150, 39], [150, 108], [150, 135]],
+          "miss": [[72, 108], [111, 74], [150, 74], [150, 74], [189, 39], [228, 39]]
+        },
+        "props": [
+          {
+            "icon": "nest",
+            "route": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]],
+            "miss": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]]
+          },
+          {
+            "icon": "crow",
+            "route": [[72, 39], [111, 74], [150, 74], [150, 39], [150, 39], [150, 39]],
+            "miss": [[72, 39], [111, 74], [150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "coin",
+            "route": [[72, 108], [111, 74], [228, 39], [189, 74], [189, 74], [189, 74]],
+            "miss": [[72, 108], [111, 74], [228, 39], [228, 39], [228, 39], [228, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["nest", 150, 135]
+}

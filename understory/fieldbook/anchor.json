@@ -1,0 +1,325 @@
+{
+  "slug": "anchor",
+  "name": "The Unfinished Save",
+  "icon": "flag",
+  "topic": 4,
+  "short": "Leave the flag behind when you rest.",
+  "idea": "Hold a checkpoint flag anywhere. Resting returns your body to its post while the cloth stays where you held it.",
+  "law": "Hold a checkpoint flag anywhere. Resting returns your body to its post while the cloth stays where you held it.",
+  "why": "A convenience becomes a second location. Can you leave one end of a checkpoint in a moving room and approach it from behind?",
+  "rooms": [
+    {
+      "name": "Two addresses",
+      "biome": "rain",
+      "goal": "Light the high post and return to the low one.",
+      "tell": "The cloth keeps fluttering after a traveller vanishes.",
+      "place": "The Unfinished Save",
+      "at": 1,
+      "wrong": "Tap flag",
+      "reason": "The post moves along with the cloth.",
+      "moves": [
+        {
+          "keys": "Hold",
+          "action": "Lift only the cloth."
+        },
+        {
+          "keys": "Drag",
+          "action": "Brush the high lamp."
+        },
+        {
+          "keys": "Rest",
+          "action": "The body returns to the post while the held flag stays out."
+        }
+      ],
+      "insight": "The body returns to the post while the held flag stays out.",
+      "icon": "lamp",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [72, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [189, 108], [189, 74]],
+          "miss": [[72, 108], [189, 108], [72, 108], [72, 108]]
+        },
+        "props": [
+          {
+            "icon": "lamp",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74]]
+          },
+          {
+            "icon": "pin",
+            "route": [[72, 108], [72, 108], [72, 108], [72, 108]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The long way",
+      "biome": "grove",
+      "goal": "Retrieve cloth through the opposite window.",
+      "tell": "Two windows share a rain streak.",
+      "place": "Two addresses",
+      "at": 2,
+      "wrong": "Follow hallway",
+      "reason": "The line goes taut round the long bend.",
+      "moves": [
+        {
+          "keys": "Hold",
+          "action": "Park it beside the streak."
+        },
+        {
+          "keys": "Rest + climb",
+          "action": "Walk above the hall."
+        },
+        {
+          "keys": "Pull",
+          "action": "Touching edges are close even when the walk is long."
+        }
+      ],
+      "insight": "Touching edges are close even when the walk is long.",
+      "icon": "door",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [228, 74], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 74]],
+          "miss": [[72, 108], [111, 74], [72, 108], [72, 108]]
+        },
+        "props": [
+          {
+            "icon": "door",
+            "route": [[228, 108], [228, 108], [228, 108], [228, 108]],
+            "miss": [[228, 108], [228, 108], [228, 108], [228, 108]]
+          },
+          {
+            "icon": "pin",
+            "route": [[72, 108], [72, 108], [72, 108], [72, 108]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The post walks",
+      "biome": "night",
+      "goal": "Return to the roof without climbing.",
+      "tell": "The nail of the post bites into the lift.",
+      "place": "The long way",
+      "at": 3,
+      "wrong": "Rest early",
+      "reason": "The post is still on the ground.",
+      "moves": [
+        {
+          "keys": "Tap lift",
+          "action": "Plant the post in its deck."
+        },
+        {
+          "keys": "Hold",
+          "action": "Leave the flag in the valley."
+        },
+        {
+          "keys": "Rest high",
+          "action": "You return to the moving support."
+        }
+      ],
+      "insight": "You return to the moving support.",
+      "icon": "box",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [228, 39]],
+          "miss": [[33, 108], [72, 108], [111, 108], [111, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [150, 39]],
+          "miss": [[72, 108], [111, 74], [150, 74], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "box",
+            "route": [[72, 108], [111, 108], [150, 74], [228, 39]],
+            "miss": [[72, 108], [111, 108], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "pin",
+            "route": [[72, 108], [72, 108], [72, 108], [72, 108]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The unburnt wick",
+      "biome": "dusk",
+      "goal": "Bring cold oil past the hearth.",
+      "tell": "Only a burning body lights the old channel.",
+      "place": "Cold delivery",
+      "link": ["wick", 2],
+      "at": 1,
+      "wrong": "Carry oil",
+      "reason": "The hearth lights the load on your back.",
+      "moves": [
+        {
+          "keys": "Dip cloth",
+          "action": "Feed it from a spent wick."
+        },
+        {
+          "keys": "Rest",
+          "action": "Separate the wet cloth from your warm coat."
+        },
+        {
+          "keys": "Pull above",
+          "action": "Draw the clean oil through the high window."
+        }
+      ],
+      "insight": "Draw the clean oil through the high window.",
+      "icon": "lamp",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [72, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 39]],
+          "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "props": [
+          {
+            "icon": "lamp",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39]]
+          },
+          {
+            "icon": "fire",
+            "route": [[72, 108], [72, 108], [72, 108], [72, 108]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Page of rest",
+      "biome": "mill",
+      "goal": "Find where the book goes when closed.",
+      "tell": "A scrap waves behind the moving page number.",
+      "place": "Margin of error",
+      "link": ["mirror", 4],
+      "at": 2,
+      "wrong": "Pin page",
+      "reason": "The scrap folds away with it.",
+      "moves": [
+        {
+          "keys": "Hold",
+          "action": "Reach under the mirrored page."
+        },
+        {
+          "keys": "Close book",
+          "action": "Keep the flag held behind the paper."
+        },
+        {
+          "keys": "Rest",
+          "action": "A fold can leave the cloth in a room you have yet to enter."
+        }
+      ],
+      "insight": "A fold can leave the cloth in a room you have yet to enter.",
+      "icon": "book",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [72, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [189, 39], [150, 39]],
+          "miss": [[72, 74], [111, 74], [111, 39], [111, 39]]
+        },
+        "props": [
+          {
+            "icon": "book",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          },
+          {
+            "icon": "mirror",
+            "route": [[111, 74], [111, 74], [111, 74], [111, 74]],
+            "miss": [[111, 74], [111, 74], [111, 74], [111, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "A third address",
+      "biome": "rain",
+      "goal": "Return through the back of the first checkpoint.",
+      "tell": "The post has two shadows when the book closes.",
+      "place": "Two addresses",
+      "at": 4,
+      "wrong": "Release flag",
+      "reason": "The two ends reunite on the familiar bank.",
+      "moves": [
+        {
+          "keys": "Tap lift",
+          "action": "Give the post a moving address.",
+          "from": 2
+        },
+        {
+          "keys": "Dip",
+          "action": "Trace the upper seam with cold oil.",
+          "from": 3
+        },
+        {
+          "keys": "Rest",
+          "action": "Leave the cloth over the first lamp.",
+          "from": 0
+        },
+        {
+          "keys": "Close book",
+          "action": "Keep the oily cloth inside the fold.",
+          "from": 4
+        },
+        {
+          "keys": "Pull below",
+          "action": "Reach through the adjoining sill into the unprinted room.",
+          "from": 1
+        }
+      ],
+      "icon": "portal",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 108], [228, 39], [111, 135]],
+          "miss": [[33, 108], [72, 108], [111, 108], [150, 108], [150, 108], [150, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 74], [150, 39], [150, 135]],
+          "miss": [[72, 108], [111, 74], [150, 74], [189, 74], [72, 108], [72, 108]]
+        },
+        "props": [
+          {
+            "icon": "portal",
+            "route": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]],
+            "miss": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]]
+          },
+          {
+            "icon": "box",
+            "route": [[72, 108], [111, 108], [150, 74], [228, 39], [228, 39], [228, 39]],
+            "miss": [[72, 108], [111, 108], [150, 74], [228, 39], [228, 39], [228, 39]]
+          },
+          {
+            "icon": "lamp",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74], [189, 74], [189, 74]]
+          },
+          {
+            "icon": "book",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["portal", 150, 135]
+}

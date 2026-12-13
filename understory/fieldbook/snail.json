@@ -1,0 +1,325 @@
+{
+  "slug": "snail",
+  "name": "The Distance Keeper",
+  "icon": "snail",
+  "topic": 2,
+  "short": "Knock twice to set a snail’s stride.",
+  "idea": "Knock twice to set a snail’s stride. It repeats that distance between turns.",
+  "law": "Knock twice to set a snail’s stride. It repeats that distance between turns.",
+  "why": "The wet track measures time on terrain. A short trail may mean a missing second or a bend out of sight.",
+  "rooms": [
+    {
+      "name": "Silver ruler",
+      "biome": "mill",
+      "goal": "Ride to the flag.",
+      "tell": "Two dripping taps send a snail out and back.",
+      "place": "The Distance Keeper",
+      "at": 2,
+      "wrong": "Knock quickly",
+      "reason": "The snail turns before the gap.",
+      "moves": [
+        {
+          "keys": "Knock",
+          "action": "Start it walking."
+        },
+        {
+          "keys": "Wait two drips",
+          "action": "Knock again at the flag."
+        },
+        {
+          "keys": "Board",
+          "action": "Longer intervals buy longer patrols."
+        }
+      ],
+      "insight": "Longer intervals buy longer patrols.",
+      "icon": "drum",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 74], [189, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [189, 108], [150, 108]],
+          "miss": [[72, 108], [111, 108], [111, 108], [72, 108]]
+        },
+        "props": [
+          {
+            "icon": "drum",
+            "route": [[72, 108], [72, 108], [72, 108], [72, 108]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          },
+          {
+            "icon": "flag",
+            "route": [[189, 108], [189, 108], [189, 108], [189, 108]],
+            "miss": [[189, 108], [189, 108], [189, 108], [189, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Opposite lip",
+      "biome": "ink",
+      "goal": "Turn below the window.",
+      "tell": "The same stride leaves identical wet bands.",
+      "place": "Silver ruler",
+      "at": 1,
+      "wrong": "Call left",
+      "reason": "It starts from the old lip and turns in the open.",
+      "moves": [
+        {
+          "keys": "Move right",
+          "action": "Stand under the far bell."
+        },
+        {
+          "keys": "Knock twice",
+          "action": "Repeat the familiar interval from here."
+        },
+        {
+          "keys": "Duck",
+          "action": "The first knock fixes the origin."
+        }
+      ],
+      "insight": "The first knock fixes the origin.",
+      "icon": "pin",
+      "stage": {
+        "hero": {
+          "route": [[228, 108], [228, 108], [189, 108], [111, 74]],
+          "miss": [[228, 108], [228, 108], [228, 108], [228, 108]]
+        },
+        "tool": {
+          "route": [[228, 108], [189, 108], [111, 108], [150, 108]],
+          "miss": [[228, 108], [228, 108], [189, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "pin",
+            "route": [[111, 108], [111, 108], [111, 108], [111, 108]],
+            "miss": [[111, 108], [111, 108], [111, 108], [111, 108]]
+          },
+          {
+            "icon": "drum",
+            "route": [[228, 108], [228, 108], [228, 108], [228, 108]],
+            "miss": [[228, 108], [228, 108], [228, 108], [228, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The short mile",
+      "biome": "dusk",
+      "goal": "Take the shell below the branch.",
+      "tell": "The measured route ends early on bent wood.",
+      "place": "Opposite lip",
+      "at": 2,
+      "wrong": "Lengthen stride",
+      "reason": "The snail rounds the tip and returns overhead.",
+      "moves": [
+        {
+          "keys": "Measure",
+          "action": "Count the same two drips."
+        },
+        {
+          "keys": "Bend branch",
+          "action": "Spend the stride around a corner."
+        },
+        {
+          "keys": "Drop",
+          "action": "Distance follows the surface even out of sight."
+        }
+      ],
+      "insight": "Distance follows the surface even out of sight.",
+      "icon": "tree",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 74]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 108], [150, 135]],
+          "miss": [[72, 108], [111, 108], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "tree",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "drop",
+            "route": [[150, 135], [150, 135], [150, 135], [150, 135]],
+            "miss": [[150, 135], [150, 135], [150, 135], [150, 135]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Two conductors",
+      "biome": "night",
+      "goal": "Make two shells meet as a stair.",
+      "tell": "Only one keeper can hear you from each end.",
+      "place": "Imaginary guest",
+      "link": ["echo", 2],
+      "at": 2,
+      "wrong": "Run across",
+      "reason": "The first snail turns before the other starts.",
+      "moves": [
+        {
+          "keys": "Record knock",
+          "action": "Send the jar to the far lip."
+        },
+        {
+          "keys": "Tip + tap",
+          "action": "Start both patrols together."
+        },
+        {
+          "keys": "Leap",
+          "action": "A distant sound can set a second origin."
+        }
+      ],
+      "insight": "A distant sound can set a second origin.",
+      "icon": "snail",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [150, 39]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 108], [150, 74]],
+          "miss": [[72, 108], [111, 108], [111, 108], [72, 108]]
+        },
+        "props": [
+          {
+            "icon": "snail",
+            "route": [[228, 108], [189, 108], [150, 108], [150, 74]],
+            "miss": [[228, 108], [189, 108], [189, 108], [189, 108]]
+          },
+          {
+            "icon": "jar",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The missing stripe",
+      "biome": "rain",
+      "goal": "Measure the blank strip in a drawing.",
+      "tell": "The old wet bands match the page at half size.",
+      "place": "Wall garden",
+      "link": ["shade", 1],
+      "at": 2,
+      "wrong": "Copy length",
+      "reason": "The page is smaller than the tree.",
+      "moves": [
+        {
+          "keys": "Compare",
+          "action": "Match two real tracks to two printed ones."
+        },
+        {
+          "keys": "Grow root",
+          "action": "Give the snail a surface round the binding."
+        },
+        {
+          "keys": "Count",
+          "action": "The missing stripe costs one extra turn behind the page."
+        }
+      ],
+      "insight": "The missing stripe costs one extra turn behind the page.",
+      "icon": "book",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [72, 108], [111, 74]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [111, 74], [111, 39]],
+          "miss": [[72, 108], [111, 108], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "book",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "leaf",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The dry mile",
+      "biome": "mill",
+      "goal": "Find the tunnel inside the first track.",
+      "tell": "The middle stripe dries a beat before the others.",
+      "place": "Silver ruler",
+      "at": 4,
+      "wrong": "Add distance",
+      "reason": "The keeper completes the hidden detour before you can board.",
+      "moves": [
+        {
+          "keys": "Move right",
+          "action": "Start from the dry end.",
+          "from": 1
+        },
+        {
+          "keys": "Measure",
+          "action": "Use the familiar long interval.",
+          "from": 0
+        },
+        {
+          "keys": "Pour knock",
+          "action": "Set the second keeper against it.",
+          "from": 3
+        },
+        {
+          "keys": "Subtract",
+          "action": "Allow one turn for the absent stripe.",
+          "from": 4
+        },
+        {
+          "keys": "Bend",
+          "action": "Ride the hidden part of the stride into the trunk.",
+          "from": 2
+        }
+      ],
+      "icon": "portal",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 108], [150, 108], [150, 135]],
+          "miss": [[33, 108], [72, 108], [111, 108], [150, 108], [150, 108], [150, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 108], [189, 108], [189, 74], [150, 135]],
+          "miss": [[72, 108], [111, 108], [150, 108], [189, 108], [228, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "portal",
+            "route": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]],
+            "miss": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]]
+          },
+          {
+            "icon": "jar",
+            "route": [[189, 108], [189, 108], [189, 108], [189, 108], [189, 108], [189, 108]],
+            "miss": [[189, 108], [189, 108], [189, 108], [189, 108], [189, 108], [189, 108]]
+          },
+          {
+            "icon": "tree",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "drop",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39], [111, 39], [111, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["portal", 150, 135]
+}

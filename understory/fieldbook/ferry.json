@@ -1,0 +1,325 @@
+{
+  "slug": "ferry",
+  "name": "The Capricious Ferryman",
+  "icon": "frog",
+  "topic": 3,
+  "short": "A frog jumps exactly the length of its shadow.",
+  "idea": "A frog jumps exactly the length of its shadow. The landing splash pushes floating things the same distance again.",
+  "law": "A frog jumps exactly the length of its shadow. The landing splash pushes floating things the same distance again.",
+  "why": "A two-stage jump reaches places the frog cannot fit. A short jump can send a much larger structure moving.",
+  "rooms": [
+    {
+      "name": "One dark span",
+      "biome": "rain",
+      "goal": "Cross the lily gap.",
+      "tell": "The shadow ends at the next wet print.",
+      "place": "The Capricious Ferryman",
+      "at": 2,
+      "wrong": "Light above",
+      "reason": "The tiny shadow barely moves the frog.",
+      "moves": [
+        {
+          "keys": "Board",
+          "action": "Climb onto the frog."
+        },
+        {
+          "keys": "Lower lamp",
+          "action": "Stretch its shadow to the pad."
+        },
+        {
+          "keys": "Croak",
+          "action": "Shadow length fixes jump distance."
+        }
+      ],
+      "insight": "Shadow length fixes jump distance.",
+      "icon": "lamp",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 74], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [228, 108]],
+          "miss": [[72, 108], [111, 108], [111, 108], [111, 108]]
+        },
+        "props": [
+          {
+            "icon": "lamp",
+            "route": [[72, 39], [72, 74], [33, 74], [33, 39]],
+            "miss": [[72, 39], [72, 74], [72, 74], [72, 74]]
+          },
+          {
+            "icon": "leaf",
+            "route": [[150, 108], [150, 108], [189, 108], [228, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Second landing",
+      "biome": "grove",
+      "goal": "Push a box under a low arch.",
+      "tell": "A splash travels as far as the jump.",
+      "place": "One dark span",
+      "at": 2,
+      "wrong": "Jump to arch",
+      "reason": "The frog blocks the low opening.",
+      "moves": [
+        {
+          "keys": "Aim halfway",
+          "action": "End the shadow just before the box."
+        },
+        {
+          "keys": "Croak",
+          "action": "Stop outside the arch."
+        },
+        {
+          "keys": "Wait",
+          "action": "The splash repeats the span without a rider."
+        }
+      ],
+      "insight": "The splash repeats the span without a rider.",
+      "icon": "box",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [189, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 108], [189, 108]],
+          "miss": [[72, 108], [111, 108], [228, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "box",
+            "route": [[150, 108], [150, 108], [189, 108], [267, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "wave",
+            "route": [[189, 108], [189, 108], [189, 108], [189, 108]],
+            "miss": [[189, 108], [189, 108], [189, 108], [189, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Stay dry",
+      "biome": "night",
+      "goal": "Reach the ledge without dislodging the seed.",
+      "tell": "Dry landings make no second ring.",
+      "place": "Second landing",
+      "at": 2,
+      "wrong": "Land wet",
+      "reason": "The ripple carries the seed away.",
+      "moves": [
+        {
+          "keys": "Measure",
+          "action": "Look for the dry tip."
+        },
+        {
+          "keys": "Raise lamp",
+          "action": "Shorten the span to stone."
+        },
+        {
+          "keys": "Jump",
+          "action": "A dry landing cancels the second stroke."
+        }
+      ],
+      "insight": "A dry landing cancels the second stroke.",
+      "icon": "stone",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 74], [189, 39]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [189, 39]],
+          "miss": [[72, 108], [111, 108], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "stone",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39]]
+          },
+          {
+            "icon": "seed",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "An open rung",
+      "biome": "dusk",
+      "goal": "Launch from a step that vanishes behind you.",
+      "tell": "A free rung rises just after lift-off.",
+      "place": "One more rung",
+      "link": ["ladder", 0],
+      "at": 1,
+      "wrong": "Wait aboard",
+      "reason": "The loaded rung cannot rise.",
+      "moves": [
+        {
+          "keys": "Stand",
+          "action": "Let the ladder cast a short mark."
+        },
+        {
+          "keys": "Croak",
+          "action": "Free the bottom rung."
+        },
+        {
+          "keys": "Land",
+          "action": "The departing foot builds the next perch."
+        }
+      ],
+      "insight": "The departing foot builds the next perch.",
+      "icon": "spring",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 74], [228, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [228, 39]],
+          "miss": [[72, 108], [72, 108], [150, 135], [150, 135]]
+        },
+        "props": [
+          {
+            "icon": "spring",
+            "route": [[111, 74], [150, 74], [189, 74], [228, 39]],
+            "miss": [[111, 74], [111, 74], [111, 74], [111, 74]]
+          },
+          {
+            "icon": "lamp",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Tow moonlight",
+      "biome": "mill",
+      "goal": "Jump while the light travels without you.",
+      "tell": "The shadow changes as the loose guide rises.",
+      "place": "Reverse cargo",
+      "link": ["kite", 2],
+      "at": 1,
+      "wrong": "Tie guide",
+      "reason": "The span stays too long.",
+      "moves": [
+        {
+          "keys": "Hook lamp",
+          "action": "Attach it to the last guide."
+        },
+        {
+          "keys": "Free post",
+          "action": "Let the kite lift the lamp."
+        },
+        {
+          "keys": "Croak",
+          "action": "The moving shadow is measured only at takeoff."
+        }
+      ],
+      "insight": "The moving shadow is measured only at takeoff.",
+      "icon": "kite",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [150, 39]],
+          "miss": [[72, 108], [72, 108], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "kite",
+            "route": [[72, 39], [111, 39], [150, 39], [189, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          },
+          {
+            "icon": "lamp",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "A skip inland",
+      "biome": "rain",
+      "goal": "Send the original lily into the treetop and land dry.",
+      "tell": "The lily stem winds round the bottom rung.",
+      "place": "One dark span",
+      "at": 5,
+      "wrong": "Ride lily",
+      "reason": "The last wet landing pushes the seed off.",
+      "moves": [
+        {
+          "keys": "Free lamp",
+          "action": "Lift the guide.",
+          "from": 4
+        },
+        {
+          "keys": "Climb",
+          "action": "Feed a rung under the lily.",
+          "from": 3
+        },
+        {
+          "keys": "Measure",
+          "action": "Fix the span at one pad.",
+          "from": 0
+        },
+        {
+          "keys": "Jump",
+          "action": "Let the splash push the lily onto the rising rung.",
+          "from": 1
+        },
+        {
+          "keys": "Land high",
+          "action": "Use the dry branch to stop the chain.",
+          "from": 2
+        }
+      ],
+      "icon": "tree",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 74], [150, 108], [33, 39]],
+          "miss": [[33, 108], [72, 108], [111, 108], [150, 74], [150, 108], [150, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 108], [150, 74], [189, 74], [33, 39]],
+          "miss": [[72, 108], [111, 108], [150, 108], [150, 74], [189, 74], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "tree",
+            "route": [[33, 39], [33, 39], [33, 39], [33, 39], [33, 39], [33, 39]],
+            "miss": [[33, 39], [33, 39], [33, 39], [33, 39], [33, 39], [33, 39]]
+          },
+          {
+            "icon": "lamp",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39], [72, 39], [72, 39]]
+          },
+          {
+            "icon": "spring",
+            "route": [[111, 74], [111, 74], [111, 74], [111, 74], [111, 74], [111, 74]],
+            "miss": [[111, 74], [111, 74], [111, 74], [111, 74], [111, 74], [111, 74]]
+          },
+          {
+            "icon": "kite",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39], [189, 39], [189, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["tree", 33, 39]
+}

@@ -1,0 +1,325 @@
+{
+  "slug": "lock",
+  "name": "The Travelling Lock",
+  "icon": "wave",
+  "topic": 0,
+  "short": "Close two sluices around a section of river.",
+  "idea": "Close two sluices around a section of river. Drag either gate and the trapped water keeps its volume.",
+  "law": "Close two sluices around a section of river. Drag either gate and the trapped water keeps its volume.",
+  "why": "The space between gates stores a river. Its shape decides whether it becomes a stair, a platform or a slowly travelling animal.",
+  "rooms": [
+    {
+      "name": "One tall drink",
+      "biome": "coast",
+      "goal": "Raise the ferry without adding water.",
+      "tell": "A narrow cup leaves a higher wet line.",
+      "place": "The Travelling Lock",
+      "at": 2,
+      "wrong": "Widen",
+      "reason": "The raft grounds in the shallows.",
+      "moves": [
+        {
+          "keys": "Close",
+          "action": "Trap both banks."
+        },
+        {
+          "keys": "Push",
+          "action": "Halve the width."
+        },
+        {
+          "keys": "Board",
+          "action": "The same water rises when squeezed."
+        }
+      ],
+      "insight": "The same water rises when squeezed.",
+      "icon": "box",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [189, 39]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [189, 39]],
+          "miss": [[72, 108], [111, 108], [228, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "box",
+            "route": [[150, 108], [150, 108], [150, 74], [189, 39]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "pin",
+            "route": [[72, 108], [72, 108], [72, 108], [72, 108]],
+            "miss": [[72, 108], [72, 108], [72, 108], [72, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The low bridge",
+      "biome": "dusk",
+      "goal": "Take a fish below the arch.",
+      "tell": "A fin touches the roof before the raft does.",
+      "place": "One tall drink",
+      "at": 2,
+      "wrong": "Squeeze",
+      "reason": "The fish is pushed above the arch.",
+      "moves": [
+        {
+          "keys": "Seal",
+          "action": "Catch the fish downstream."
+        },
+        {
+          "keys": "Spread",
+          "action": "Lower the surface below the stone."
+        },
+        {
+          "keys": "Slide",
+          "action": "A wide shallow lock can pass a low roof."
+        }
+      ],
+      "insight": "A wide shallow lock can pass a low roof.",
+      "icon": "stone",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [228, 108]],
+          "miss": [[72, 108], [111, 74], [189, 39], [189, 39]]
+        },
+        "props": [
+          {
+            "icon": "stone",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39]]
+          },
+          {
+            "icon": "fish",
+            "route": [[150, 108], [150, 108], [189, 108], [228, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Dry walker",
+      "biome": "frost",
+      "goal": "Carry water over dry ground.",
+      "tell": "Both gates leave matching wet prints.",
+      "place": "The low bridge",
+      "at": 2,
+      "wrong": "Move one",
+      "reason": "The shrinking end spills over.",
+      "moves": [
+        {
+          "keys": "Close",
+          "action": "Trap a small column."
+        },
+        {
+          "keys": "Drag both",
+          "action": "Keep the distance constant."
+        },
+        {
+          "keys": "Ride",
+          "action": "The whole wet volume can move."
+        }
+      ],
+      "insight": "The whole wet volume can move.",
+      "icon": "seed",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 74], [228, 39]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [228, 39]],
+          "miss": [[72, 108], [111, 108], [150, 135], [150, 135]]
+        },
+        "props": [
+          {
+            "icon": "seed",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "pin",
+            "route": [[228, 39], [228, 39], [228, 39], [228, 39]],
+            "miss": [[228, 39], [228, 39], [228, 39], [228, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "An extra lung",
+      "biome": "kiln",
+      "goal": "Raise the surface with both gates fixed.",
+      "tell": "A bubble displaces water above it.",
+      "place": "A borrowed sky",
+      "link": ["film", 2],
+      "at": 2,
+      "wrong": "Pierce it",
+      "reason": "The new height collapses.",
+      "moves": [
+        {
+          "keys": "Turn shell",
+          "action": "Catch air on two rims."
+        },
+        {
+          "keys": "Push under",
+          "action": "Move it into the sealed lock."
+        },
+        {
+          "keys": "Hold",
+          "action": "A trapped pocket takes space away from water."
+        }
+      ],
+      "insight": "A trapped pocket takes space away from water.",
+      "icon": "cloud",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 39]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [150, 39]],
+          "miss": [[72, 108], [111, 108], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "cloud",
+            "route": [[150, 135], [150, 74], [150, 39], [150, 39]],
+            "miss": [[150, 135], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "shell",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Unlisted tributary",
+      "biome": "cave",
+      "goal": "Find a tributary missing from the chart.",
+      "tell": "The height falls even at a fixed width.",
+      "place": "The wet ring",
+      "link": ["reed", 1],
+      "at": 1,
+      "wrong": "Squeeze harder",
+      "reason": "The invisible outlet drains faster.",
+      "moves": [
+        {
+          "keys": "Prime",
+          "action": "Lift a reed over the wall."
+        },
+        {
+          "keys": "Match",
+          "action": "Equalise both levels until flow stops."
+        },
+        {
+          "keys": "Mark",
+          "action": "The stopping height locates a hidden bank."
+        }
+      ],
+      "insight": "The stopping height locates a hidden bank.",
+      "icon": "wind",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [72, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 74]],
+          "miss": [[72, 108], [72, 108], [228, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "wind",
+            "route": [[150, 74], [111, 74], [189, 39], [189, 39]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "book",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The river returns",
+      "biome": "coast",
+      "goal": "Water the tree above the first river with its own buried source.",
+      "tell": "The bark carries the far bank’s wet ring.",
+      "place": "One tall drink",
+      "at": 1,
+      "wrong": "Squeeze here",
+      "reason": "Water runs back through the tributary.",
+      "moves": [
+        {
+          "keys": "Spread",
+          "action": "Clear the low bridge.",
+          "from": 1
+        },
+        {
+          "keys": "Match",
+          "action": "Find the height of the hidden source.",
+          "from": 4
+        },
+        {
+          "keys": "Translate",
+          "action": "Walk the whole river over the dry lip.",
+          "from": 2
+        },
+        {
+          "keys": "Sink air",
+          "action": "Block the return mouth with a bubble.",
+          "from": 3
+        },
+        {
+          "keys": "Squeeze",
+          "action": "Raise the stolen column into the roots.",
+          "from": 0
+        }
+      ],
+      "icon": "tree",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 74], [150, 108], [33, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [189, 74], [150, 108], [33, 39]],
+          "miss": [[72, 108], [72, 108], [72, 108], [72, 108], [228, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "tree",
+            "route": [[33, 39], [33, 39], [33, 39], [33, 39], [33, 39], [33, 39]],
+            "miss": [[33, 39], [33, 39], [33, 39], [33, 39], [33, 39], [33, 39]]
+          },
+          {
+            "icon": "box",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "cloud",
+            "route": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]],
+            "miss": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]]
+          },
+          {
+            "icon": "wind",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["tree", 33, 39]
+}

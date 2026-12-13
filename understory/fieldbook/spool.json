@@ -1,0 +1,325 @@
+{
+  "slug": "spool",
+  "name": "The Borrowed Horizon",
+  "icon": "rope",
+  "topic": 0,
+  "short": "Hook the far end of a belt to scenery.",
+  "idea": "Hook the far end of a belt to scenery. Walking feeds the same length out of its other end.",
+  "law": "Hook the far end of a belt to scenery. Walking feeds the same length out of its other end.",
+  "why": "An empty crossing is a reservoir of slack. The camera can hide either end without breaking their connection.",
+  "rooms": [
+    {
+      "name": "Other end",
+      "biome": "ink",
+      "goal": "Bring the far box to the arch.",
+      "tell": "Two coloured knots slide in opposite directions.",
+      "place": "The Borrowed Horizon",
+      "at": 2,
+      "wrong": "Walk left",
+      "reason": "The distant knot moves away.",
+      "moves": [
+        {
+          "keys": "Hook",
+          "action": "Catch the box handle."
+        },
+        {
+          "keys": "Walk right",
+          "action": "Feed the far end toward you."
+        },
+        {
+          "keys": "Stop",
+          "action": "Both ends spend the same length."
+        }
+      ],
+      "insight": "Both ends spend the same length.",
+      "icon": "box",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[228, 108], [189, 108], [150, 74], [111, 74]],
+          "miss": [[228, 108], [189, 108], [228, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "box",
+            "route": [[228, 108], [228, 108], [150, 74], [111, 108]],
+            "miss": [[228, 108], [228, 108], [228, 108], [228, 108]]
+          },
+          {
+            "icon": "pin",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Spend air",
+      "biome": "kiln",
+      "goal": "Pull farther than the floor allows.",
+      "tell": "A jump moves the belt at its apex.",
+      "place": "Other end",
+      "at": 2,
+      "wrong": "Run straight",
+      "reason": "The wall stops the belt one span early.",
+      "moves": [
+        {
+          "keys": "Hook low",
+          "action": "Start below the crossbar."
+        },
+        {
+          "keys": "Jump high",
+          "action": "Use the extra rise."
+        },
+        {
+          "keys": "Catch",
+          "action": "Vertical travel also pays out belt."
+        }
+      ],
+      "insight": "Vertical travel also pays out belt.",
+      "icon": "flag",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 39], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[228, 108], [189, 108], [150, 108], [150, 74]],
+          "miss": [[228, 108], [189, 108], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "flag",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "stone",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Unwatched end",
+      "biome": "mill",
+      "goal": "Leave the lamp in the room behind you.",
+      "tell": "A knot still crawls through the doorway.",
+      "place": "Spend air",
+      "at": 2,
+      "wrong": "Unhook first",
+      "reason": "The lamp follows the loose end.",
+      "moves": [
+        {
+          "keys": "Tie lamp",
+          "action": "Leave the first end outside."
+        },
+        {
+          "keys": "Walk through",
+          "action": "Keep feeding past the edge."
+        },
+        {
+          "keys": "Pull",
+          "action": "The offscreen end still travels."
+        }
+      ],
+      "insight": "The offscreen end still travels.",
+      "icon": "lamp",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [267, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[228, 108], [189, 108], [150, 74], [33, 39]],
+          "miss": [[228, 108], [189, 108], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "lamp",
+            "route": [[33, 39], [33, 39], [33, 39], [33, 39]],
+            "miss": [[33, 39], [33, 39], [33, 39], [33, 39]]
+          },
+          {
+            "icon": "pin",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Notched night",
+      "biome": "rain",
+      "goal": "Keep the distant lamp high while returning.",
+      "tell": "The gear clicks once per knot.",
+      "place": "High tide mark",
+      "link": ["ratchet", 0],
+      "at": 3,
+      "wrong": "Backtrack freely",
+      "reason": "The lamp drops into the well.",
+      "moves": [
+        {
+          "keys": "Thread gear",
+          "action": "Seat each knot as a tooth."
+        },
+        {
+          "keys": "Walk out",
+          "action": "Raise the far end."
+        },
+        {
+          "keys": "Return",
+          "action": "A pawl stores the maximum payout."
+        }
+      ],
+      "insight": "A pawl stores the maximum payout.",
+      "icon": "gear",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 74]],
+          "miss": [[33, 108], [72, 108], [111, 108], [111, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [228, 39]],
+          "miss": [[72, 108], [111, 74], [150, 74], [72, 108]]
+        },
+        "props": [
+          {
+            "icon": "gear",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "lamp",
+            "route": [[228, 39], [228, 39], [228, 39], [228, 39]],
+            "miss": [[228, 39], [228, 39], [228, 39], [228, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "False distance",
+      "biome": "grove",
+      "goal": "Measure the room hidden behind the seam.",
+      "tell": "A weight circles twice while one knot travels out.",
+      "place": "Uncharted swing",
+      "link": ["plumb", 4],
+      "at": 2,
+      "wrong": "Count screens",
+      "reason": "The same chamber appears twice.",
+      "moves": [
+        {
+          "keys": "Pin far",
+          "action": "Loop the belt over the unseen pivot. Use the pendulum to check its position."
+        },
+        {
+          "keys": "Walk back",
+          "action": "Read the changing angle."
+        },
+        {
+          "keys": "Compare",
+          "action": "The paid length exposes an overlap between rooms."
+        }
+      ],
+      "insight": "The paid length exposes an overlap between rooms.",
+      "icon": "stone",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 39]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 108], [150, 39]],
+          "miss": [[72, 108], [111, 74], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "stone",
+            "route": [[72, 108], [111, 74], [150, 108], [189, 74]],
+            "miss": [[72, 108], [111, 74], [111, 74], [111, 74]]
+          },
+          {
+            "icon": "pin",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Zero-length road",
+      "biome": "ink",
+      "goal": "Make the first room pull itself through its own arch.",
+      "tell": "The far hook is visible in the wall behind your starting point.",
+      "place": "Other end",
+      "at": 3,
+      "wrong": "Hook box",
+      "reason": "The cargo arrives alone as before.",
+      "moves": [
+        {
+          "keys": "Measure",
+          "action": "Feed one arch width.",
+          "from": 0
+        },
+        {
+          "keys": "Subtract",
+          "action": "Allow for the shared wall.",
+          "from": 4
+        },
+        {
+          "keys": "Tie outside",
+          "action": "Hook the other face of the room.",
+          "from": 2
+        },
+        {
+          "keys": "Jump",
+          "action": "Spend the remaining span vertically.",
+          "from": 1
+        },
+        {
+          "keys": "Latch",
+          "action": "Hold the overlap and walk through the doubled doorway.",
+          "from": 3
+        }
+      ],
+      "icon": "portal",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 108], [189, 108], [228, 108]],
+          "miss": [[33, 108], [72, 108], [111, 108], [111, 108], [111, 108], [111, 108]]
+        },
+        "tool": {
+          "route": [[228, 108], [189, 108], [150, 74], [111, 74], [72, 39], [33, 39]],
+          "miss": [[228, 108], [189, 108], [150, 74], [150, 74], [72, 108], [72, 108]]
+        },
+        "props": [
+          {
+            "icon": "portal",
+            "route": [[33, 39], [33, 39], [33, 39], [33, 39], [33, 39], [33, 39]],
+            "miss": [[33, 39], [33, 39], [33, 39], [33, 39], [33, 39], [33, 39]]
+          },
+          {
+            "icon": "box",
+            "route": [[228, 108], [228, 108], [150, 74], [111, 108], [111, 108], [111, 108]],
+            "miss": [[228, 108], [228, 108], [150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "gear",
+            "route": [[111, 74], [111, 74], [111, 74], [111, 74], [111, 74], [111, 74]],
+            "miss": [[111, 74], [111, 74], [111, 74], [111, 74], [111, 74], [111, 74]]
+          },
+          {
+            "icon": "lamp",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39], [72, 39], [72, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["portal", 33, 39]
+}

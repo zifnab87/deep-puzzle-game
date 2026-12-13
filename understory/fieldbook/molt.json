@@ -1,0 +1,320 @@
+{
+  "slug": "molt",
+  "name": "The Empty Coat",
+  "icon": "mask",
+  "topic": 3,
+  "short": "Shed your coat against a surface.",
+  "idea": "Shed your coat against a surface. It keeps your last posture and whatever touched its outside.",
+  "law": "Shed your coat against a surface. It keeps your last posture and whatever touched its outside.",
+  "why": "Your abandoned posture can brace a hinge or carry an entire swarm. The memory of something touching you matters more than what you carried.",
+  "rooms": [
+    {
+      "name": "Doorstop",
+      "biome": "frost",
+      "goal": "Keep a low hatch from closing.",
+      "tell": "An empty sleeve stays bent around a twig.",
+      "place": "The Empty Coat",
+      "at": 2,
+      "wrong": "Shed upright",
+      "reason": "The tall coat is squeezed out.",
+      "moves": [
+        {
+          "keys": "Crouch",
+          "action": "Fit the hatch."
+        },
+        {
+          "keys": "Shed",
+          "action": "Leave your bent shoulders underneath."
+        },
+        {
+          "keys": "Crawl",
+          "action": "The shell keeps its last pose."
+        }
+      ],
+      "insight": "The shell keeps its last pose.",
+      "icon": "door",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [150, 108]],
+          "miss": [[72, 108], [111, 108], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "door",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Outside pocket",
+      "biome": "coast",
+      "goal": "Deliver a burr across the grate.",
+      "tell": "Burrs stay on abandoned sleeves.",
+      "place": "Doorstop",
+      "at": 1,
+      "wrong": "Pocket burr",
+      "reason": "The lining turns out empty.",
+      "moves": [
+        {
+          "keys": "Brush",
+          "action": "Graze the burr with your sleeve."
+        },
+        {
+          "keys": "Shed",
+          "action": "Leave it outside the cloth."
+        },
+        {
+          "keys": "Pull",
+          "action": "Only external contacts stay with a coat."
+        }
+      ],
+      "insight": "Only external contacts stay with a coat.",
+      "icon": "seed",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [189, 74]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 74]],
+          "miss": [[72, 108], [72, 108], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "seed",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74]]
+          },
+          {
+            "icon": "lamp",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Second skin",
+      "biome": "grove",
+      "goal": "Pass the eye as a four-legged creature.",
+      "tell": "The eye counts feet in the silhouette.",
+      "place": "Outside pocket",
+      "at": 1,
+      "wrong": "Carry coat",
+      "reason": "Its feet leave the ground.",
+      "moves": [
+        {
+          "keys": "Shed",
+          "action": "Leave a crouching pair."
+        },
+        {
+          "keys": "Back in",
+          "action": "Stand astride the empty feet."
+        },
+        {
+          "keys": "Walk",
+          "action": "Overlapping coats make one outline."
+        }
+      ],
+      "insight": "Overlapping coats make one outline.",
+      "icon": "boot",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [150, 39]],
+          "miss": [[72, 108], [72, 108], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "boot",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "eye",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Feather bed",
+      "biome": "ink",
+      "goal": "Suspend a coat under a moving wing.",
+      "tell": "Bees circle the dusty cuff.",
+      "place": "No landing",
+      "link": ["pollen", 2],
+      "at": 2,
+      "wrong": "Shed running",
+      "reason": "The moving cloth never settles.",
+      "moves": [
+        {
+          "keys": "Brush",
+          "action": "Cover both arms."
+        },
+        {
+          "keys": "Reach + shed",
+          "action": "Leave them extended under the perch."
+        },
+        {
+          "keys": "Board",
+          "action": "The swarm can settle while you travel on."
+        }
+      ],
+      "insight": "The swarm can settle while you travel on.",
+      "icon": "bee",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 74], [228, 39]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [228, 39]],
+          "miss": [[72, 108], [111, 74], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "bee",
+            "route": [[72, 108], [111, 74], [150, 74], [228, 39]],
+            "miss": [[72, 108], [111, 74], [111, 74], [111, 74]]
+          },
+          {
+            "icon": "feather",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The spare reader",
+      "biome": "kiln",
+      "goal": "Keep two pages open across a repair.",
+      "tell": "Sleeve prints cross both torn corners.",
+      "place": "The page wound",
+      "link": ["web", 4],
+      "at": 1,
+      "wrong": "Hold book",
+      "reason": "The sewing pulls your hands together.",
+      "moves": [
+        {
+          "keys": "Spread",
+          "action": "Touch both corners."
+        },
+        {
+          "keys": "Shed",
+          "action": "Leave a reader bracing the book."
+        },
+        {
+          "keys": "Mend",
+          "action": "The rigid posture holds the binding apart."
+        }
+      ],
+      "insight": "The rigid posture holds the binding apart.",
+      "icon": "book",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 74]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 74], [189, 74]],
+          "miss": [[72, 74], [72, 74], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "book",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          },
+          {
+            "icon": "web",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The one inside",
+      "biome": "frost",
+      "goal": "Bring the small silhouette out of the first hatch.",
+      "tell": "An extra pair of feet walks inside your coat.",
+      "place": "Doorstop",
+      "at": 5,
+      "wrong": "Wear it",
+      "reason": "The small feet merge with yours again.",
+      "moves": [
+        {
+          "keys": "Brush door",
+          "action": "Collect the shape on your sleeve.",
+          "from": 1
+        },
+        {
+          "keys": "Crouch",
+          "action": "Leave room inside the shed shell.",
+          "from": 0
+        },
+        {
+          "keys": "Brace",
+          "action": "Keep the two halves open.",
+          "from": 4
+        },
+        {
+          "keys": "Dust cuffs",
+          "action": "Give the coat a stationary perch.",
+          "from": 3
+        },
+        {
+          "keys": "Step away",
+          "action": "Separate the two outlines and let the guest walk out.",
+          "from": 2
+        }
+      ],
+      "icon": "hare",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 108], [150, 74], [150, 135]],
+          "miss": [[33, 108], [72, 108], [111, 108], [150, 108], [150, 74], [150, 74]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [111, 74], [150, 108], [150, 135]],
+          "miss": [[72, 108], [111, 108], [150, 74], [111, 74], [150, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "hare",
+            "route": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]],
+            "miss": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]]
+          },
+          {
+            "icon": "door",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "bee",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "book",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39], [111, 39], [111, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["hare", 150, 135]
+}

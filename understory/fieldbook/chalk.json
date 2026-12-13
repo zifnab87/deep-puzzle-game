@@ -1,0 +1,325 @@
+{
+  "slug": "chalk",
+  "name": "Chalk for the Lost",
+  "icon": "pin",
+  "topic": 4,
+  "short": "Mark a wall, then close your map.",
+  "idea": "Mark a wall, then close your map. Its chalk appears on the first surface your return route touches at that height.",
+  "law": "Mark a wall, then close your map. Its chalk appears on the first surface your return route touches at that height.",
+  "why": "The map remembers a collision instead of a destination. Sending a mark through a gap reveals what lies behind the legend.",
+  "rooms": [
+    {
+      "name": "Chalk line",
+      "biome": "cave",
+      "goal": "Mark the far cliff from here.",
+      "tell": "Low lines stop at a nearby stump.",
+      "place": "Chalk for the Lost",
+      "at": 1,
+      "wrong": "Draw low",
+      "reason": "The stump gets the cross.",
+      "moves": [
+        {
+          "keys": "Raise",
+          "action": "Line up with the cliff face."
+        },
+        {
+          "keys": "Mark",
+          "action": "Place chalk above the stump."
+        },
+        {
+          "keys": "Close",
+          "action": "The first surface at that height receives the mark."
+        }
+      ],
+      "insight": "The first surface at that height receives the mark.",
+      "icon": "stone",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [189, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 74]],
+          "miss": [[72, 108], [72, 108], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "stone",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74]]
+          },
+          {
+            "icon": "book",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Open target",
+      "biome": "night",
+      "goal": "Reach through a moving doorway.",
+      "tell": "The line ends wherever the door was when the book shut.",
+      "place": "Chalk line",
+      "at": 2,
+      "wrong": "Close early",
+      "reason": "The moving door catches the cross.",
+      "moves": [
+        {
+          "keys": "Draw",
+          "action": "Leave a mark level with the slit."
+        },
+        {
+          "keys": "Wait",
+          "action": "Keep the map open until it clears."
+        },
+        {
+          "keys": "Close",
+          "action": "Closing time decides the target."
+        }
+      ],
+      "insight": "Closing time decides the target.",
+      "icon": "door",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [228, 39]],
+          "miss": [[72, 108], [111, 74], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "door",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "book",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Nothing there",
+      "biome": "kiln",
+      "goal": "Bring a mark round behind you.",
+      "tell": "A blank margin has chalk dust along its opposite edge.",
+      "place": "Open target",
+      "at": 1,
+      "wrong": "Aim at moon",
+      "reason": "The background catches nothing below the border.",
+      "moves": [
+        {
+          "keys": "Mark sky",
+          "action": "Find a height with no surfaces."
+        },
+        {
+          "keys": "Close",
+          "action": "Let the cross pass the edge."
+        },
+        {
+          "keys": "Turn",
+          "action": "An uninterrupted line returns from the opposite side."
+        }
+      ],
+      "insight": "An uninterrupted line returns from the opposite side.",
+      "icon": "moon",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [72, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [33, 74]],
+          "miss": [[72, 108], [72, 108], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "moon",
+            "route": [[33, 39], [33, 39], [33, 39], [33, 39]],
+            "miss": [[33, 39], [33, 39], [33, 39], [33, 39]]
+          },
+          {
+            "icon": "book",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "A borrowed wall",
+      "biome": "frost",
+      "goal": "Deliver a cross to a moving ceiling.",
+      "tell": "A hinged panel crosses the mark twice.",
+      "place": "The passing room",
+      "link": ["hinge", 1],
+      "at": 2,
+      "wrong": "Close late",
+      "reason": "The panel has turned away.",
+      "moves": [
+        {
+          "keys": "Hang",
+          "action": "Fit the panel to the cart."
+        },
+        {
+          "keys": "Close",
+          "action": "Catch it upright."
+        },
+        {
+          "keys": "Ride",
+          "action": "Marks stay on the face even when it turns."
+        }
+      ],
+      "insight": "Marks stay on the face even when it turns.",
+      "icon": "door",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 74], [228, 39]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [228, 39]],
+          "miss": [[72, 108], [111, 74], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "door",
+            "route": [[111, 108], [150, 74], [189, 39], [228, 39]],
+            "miss": [[111, 108], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "pin",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "A map of holes",
+      "biome": "coast",
+      "goal": "Find the one path you never walked.",
+      "tell": "Five chalk marks outline a blank sixth shape.",
+      "place": "Missing ink",
+      "link": ["plate", 4],
+      "at": 1,
+      "wrong": "Trace trail",
+      "reason": "Your path hides the unvisited wall.",
+      "moves": [
+        {
+          "keys": "Print",
+          "action": "Keep the stationary map lines."
+        },
+        {
+          "keys": "Sweep",
+          "action": "Send chalk from each open margin."
+        },
+        {
+          "keys": "Compare",
+          "action": "The only unmarked surface sits behind a second wall."
+        }
+      ],
+      "insight": "The only unmarked surface sits behind a second wall.",
+      "icon": "book",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [72, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [33, 39]],
+          "miss": [[72, 108], [72, 108], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "book",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          },
+          {
+            "icon": "mirror",
+            "route": [[111, 74], [111, 74], [111, 74], [111, 74]],
+            "miss": [[111, 74], [111, 74], [111, 74], [111, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Behind the cliff",
+      "biome": "cave",
+      "goal": "Mark the reverse side of the starting cliff.",
+      "tell": "One edge of the first chalk cross is doubled.",
+      "place": "Chalk line",
+      "at": 1,
+      "wrong": "Aim directly",
+      "reason": "The near side gets another mark.",
+      "moves": [
+        {
+          "keys": "Compare",
+          "action": "Find the blank cliff in the print.",
+          "from": 4
+        },
+        {
+          "keys": "Wait",
+          "action": "Leave the moving gap open.",
+          "from": 1
+        },
+        {
+          "keys": "Turn panel",
+          "action": "Carry the first cross clear.",
+          "from": 3
+        },
+        {
+          "keys": "Send high",
+          "action": "Wrap a second cross through the empty row.",
+          "from": 2
+        },
+        {
+          "keys": "Close",
+          "action": "Catch the rear face and step between the two marks.",
+          "from": 0
+        }
+      ],
+      "icon": "portal",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 108], [150, 74], [72, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 74], [33, 39], [72, 39]],
+          "miss": [[72, 108], [72, 108], [72, 108], [72, 108], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "portal",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39], [72, 39], [72, 39]]
+          },
+          {
+            "icon": "stone",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74], [189, 74], [189, 74]]
+          },
+          {
+            "icon": "door",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "book",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["portal", 72, 39]
+}

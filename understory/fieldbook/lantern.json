@@ -1,0 +1,325 @@
+{
+  "slug": "lantern",
+  "name": "The Keeper of Turns",
+  "icon": "shell",
+  "topic": 4,
+  "short": "A lantern shell turns a notch with every crossing of its rim.",
+  "idea": "A lantern shell turns a notch with every crossing of its rim. Its slit shows only what lies along the current heading.",
+  "law": "A lantern shell turns a notch with every crossing of its rim. Its slit shows only what lies along the current heading.",
+  "why": "Counting matters because a physical slit rotates. The last room reveals where a route changes layer, a fact no flat drawing can show.",
+  "rooms": [
+    {
+      "name": "Two moths",
+      "biome": "dusk",
+      "goal": "Turn the light through two notches with one moth.",
+      "tell": "The shell clicks on entry and exit.",
+      "place": "The Keeper of Turns",
+      "at": 2,
+      "wrong": "Catch moth",
+      "reason": "Only one crossing turns the slit.",
+      "moves": [
+        {
+          "keys": "Set rim",
+          "action": "Put the shell across the flight."
+        },
+        {
+          "keys": "Wait",
+          "action": "Let the moth enter and leave."
+        },
+        {
+          "keys": "Look",
+          "action": "One transit advances the slit twice."
+        }
+      ],
+      "insight": "One transit advances the slit twice.",
+      "icon": "moth",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [189, 74]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 39]],
+          "miss": [[72, 108], [111, 74], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "moth",
+            "route": [[72, 39], [111, 74], [150, 74], [228, 39]],
+            "miss": [[72, 39], [111, 74], [111, 74], [111, 74]]
+          },
+          {
+            "icon": "eye",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Tangent",
+      "biome": "mill",
+      "goal": "Keep the slit on the low window.",
+      "tell": "An insect skims the rim without entering.",
+      "place": "Two moths",
+      "at": 1,
+      "wrong": "Centre path",
+      "reason": "Two clicks carry the light past the window.",
+      "moves": [
+        {
+          "keys": "Lower",
+          "action": "Touch only the feather tips."
+        },
+        {
+          "keys": "Sweep",
+          "action": "Keep the body outside."
+        },
+        {
+          "keys": "Watch",
+          "action": "A tangent makes no crossing."
+        }
+      ],
+      "insight": "A tangent makes no crossing.",
+      "icon": "feather",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 74], [228, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [228, 108]],
+          "miss": [[72, 108], [72, 108], [228, 39], [228, 39]]
+        },
+        "props": [
+          {
+            "icon": "feather",
+            "route": [[72, 74], [111, 74], [150, 74], [189, 74]],
+            "miss": [[72, 74], [72, 74], [72, 74], [72, 74]]
+          },
+          {
+            "icon": "eye",
+            "route": [[228, 108], [228, 108], [228, 108], [228, 108]],
+            "miss": [[228, 108], [228, 108], [228, 108], [228, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Inside job",
+      "biome": "coast",
+      "goal": "Turn the shell exactly once.",
+      "tell": "A cocoon hangs inside the rim.",
+      "place": "Tangent",
+      "at": 1,
+      "wrong": "Send another",
+      "reason": "The return click undoes the alignment.",
+      "moves": [
+        {
+          "keys": "Close",
+          "action": "Put the cocoon inside first."
+        },
+        {
+          "keys": "Warm",
+          "action": "Wait for it to leave."
+        },
+        {
+          "keys": "Watch",
+          "action": "A traveller born inside contributes just one crossing."
+        }
+      ],
+      "insight": "A traveller born inside contributes just one crossing.",
+      "icon": "seed",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 39]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [150, 39]],
+          "miss": [[72, 108], [72, 108], [228, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "seed",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "moth",
+            "route": [[150, 74], [150, 74], [150, 39], [189, 39]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Hatch in place",
+      "biome": "cave",
+      "goal": "Keep a new hatchling inside through the second transit.",
+      "tell": "A still egg sinks rather than launching.",
+      "place": "A quiet birth",
+      "link": ["brood", 2],
+      "at": 1,
+      "wrong": "Tap egg",
+      "reason": "The chick crosses too soon.",
+      "moves": [
+        {
+          "keys": "Settle",
+          "action": "Let every tremor expire."
+        },
+        {
+          "keys": "Hatch",
+          "action": "Keep the quiet chick within the rim."
+        },
+        {
+          "keys": "Release",
+          "action": "Delay its single crossing until the others finish."
+        }
+      ],
+      "insight": "Delay its single crossing until the others finish.",
+      "icon": "nest",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 74]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 39]],
+          "miss": [[72, 108], [72, 108], [189, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "nest",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "fire",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Buried heading",
+      "biome": "night",
+      "goal": "Aim the slit into the ground.",
+      "tell": "Light catches dust below a solid floor.",
+      "place": "The answering arch",
+      "link": ["burrow", 0],
+      "at": 2,
+      "wrong": "Sweep surface",
+      "reason": "The deep beam never finds a receiver.",
+      "moves": [
+        {
+          "keys": "Listen",
+          "action": "Find the hollow from its returning dust."
+        },
+        {
+          "keys": "Seat shell",
+          "action": "Put its rim across the opening."
+        },
+        {
+          "keys": "Turn",
+          "action": "The lower slit shines through a separate depth."
+        }
+      ],
+      "insight": "The lower slit shines through a separate depth.",
+      "icon": "portal",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 135]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [150, 135]],
+          "miss": [[72, 108], [111, 74], [189, 39], [189, 39]]
+        },
+        "props": [
+          {
+            "icon": "portal",
+            "route": [[150, 135], [150, 135], [150, 135], [150, 135]],
+            "miss": [[150, 135], [150, 135], [150, 135], [150, 135]]
+          },
+          {
+            "icon": "drop",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "A light behind",
+      "biome": "dusk",
+      "goal": "Locate the descent on the invisible road.",
+      "tell": "The old upper window lights twice but the wall glows only once.",
+      "place": "Two moths",
+      "at": 5,
+      "wrong": "Count two passages",
+      "reason": "The grazing wing contributes nothing.",
+      "moves": [
+        {
+          "keys": "Count",
+          "action": "Let one complete flight cross twice.",
+          "from": 0
+        },
+        {
+          "keys": "Ignore",
+          "action": "Keep the grazing wing outside.",
+          "from": 1
+        },
+        {
+          "keys": "Hatch",
+          "action": "Still the chick inside the rim.",
+          "from": 3
+        },
+        {
+          "keys": "Release",
+          "action": "Spend its single outward click.",
+          "from": 2
+        },
+        {
+          "keys": "Aim",
+          "action": "At the second span the light points behind the wall. Cross to its back.",
+          "from": 4
+        }
+      ],
+      "icon": "moon",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 74], [150, 108], [150, 135]],
+          "miss": [[33, 108], [72, 108], [111, 108], [150, 74], [150, 108], [150, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 74], [150, 74], [189, 39], [150, 108], [150, 135]],
+          "miss": [[72, 108], [111, 74], [150, 74], [189, 39], [150, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "moon",
+            "route": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]],
+            "miss": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]]
+          },
+          {
+            "icon": "moth",
+            "route": [[72, 39], [111, 74], [150, 74], [228, 39], [228, 39], [228, 39]],
+            "miss": [[72, 39], [111, 74], [150, 74], [228, 39], [228, 39], [228, 39]]
+          },
+          {
+            "icon": "nest",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "star",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39], [189, 39], [189, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["moon", 150, 135]
+}

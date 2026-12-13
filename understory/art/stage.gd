@@ -1,28 +1,9 @@
 @tool
 extends Node2D
 ## Only the current family draws. Switching rooms reuses its performer.
-const PLAYS := [
-	preload("res://art/plays/thread.gd"),
-	preload("res://art/plays/down.gd"),
-	preload("res://art/plays/aperture.gd"),
-	preload("res://art/plays/resonance.gd"),
-	preload("res://art/plays/courier.gd"),
-	preload("res://art/plays/fold.gd"),
-	preload("res://art/plays/silhouette.gd"),
-	preload("res://art/plays/waterline.gd"),
-	preload("res://art/plays/impulse.gd"),
-	preload("res://art/plays/script.gd"),
-	preload("res://art/plays/sleep.gd"),
-	preload("res://art/plays/sail.gd"),
-	preload("res://art/plays/seasons.gd"),
-	preload("res://art/plays/names.gd"),
-	preload("res://art/plays/frame.gd"),
-	preload("res://art/plays/satchel.gd"),
-	preload("res://art/plays/twin.gd"),
-	preload("res://art/plays/interval.gd"),
-	preload("res://art/plays/dollhouse.gd"),
-	preload("res://art/plays/atlas.gd"),
-]
+const ThreadPlay = preload("res://art/plays/thread.gd")
+const Study = preload("res://art/plays/study.gd")
+var catalogue: Array
 @onready var landscape = %Landscape
 var play
 var selected := -1
@@ -38,7 +19,9 @@ func stage(family: int, room: int, biome: String, mistake: bool, clue: Array = [
 			remove_child(play)
 			play.queue_free()
 		selected = family
-		play = PLAYS[family].new()
+		play = ThreadPlay.new() if family==0 else Study.new()
+		if family!=0:
+			play.family = catalogue[family]
 		play.landscape = landscape
 		add_child(play)
 	play.room = room

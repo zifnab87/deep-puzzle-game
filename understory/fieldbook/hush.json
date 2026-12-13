@@ -1,0 +1,335 @@
+{
+  "slug": "hush",
+  "name": "A Mouthful of Quiet",
+  "icon": "snow",
+  "topic": 2,
+  "short": "Hold your breath to swallow nearby sounds.",
+  "idea": "Hold your breath to swallow nearby sounds. Exhale to release them in reverse order.",
+  "law": "Hold your breath to swallow nearby sounds. Exhale to release them in reverse order.",
+  "why": "A moving pocket of silence is a shield, a sorting device and an instrument you can play from the other end.",
+  "rooms": [
+    {
+      "name": "Soft shoes",
+      "biome": "frost",
+      "goal": "Cross the bat nursery quietly.",
+      "tell": "Snow stops quivering near your face.",
+      "place": "A Mouthful of Quiet",
+      "at": 2,
+      "wrong": "Breathe out",
+      "reason": "The steps escape under the roost.",
+      "moves": [
+        {
+          "keys": "Inhale",
+          "action": "Catch the crunch."
+        },
+        {
+          "keys": "Hold",
+          "action": "Carry it beyond the bats."
+        },
+        {
+          "keys": "Exhale",
+          "action": "Silence moves with you."
+        }
+      ],
+      "insight": "Silence moves with you.",
+      "icon": "bat",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [72, 74], [150, 74], [189, 74]],
+          "miss": [[72, 108], [72, 74], [150, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "bat",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          },
+          {
+            "icon": "boot",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Last in",
+      "biome": "coast",
+      "goal": "Answer the drum before the bell.",
+      "tell": "Two trapped sparks stack above your hood.",
+      "place": "Soft shoes",
+      "at": 1,
+      "wrong": "Visit drum first",
+      "reason": "The bell escapes first.",
+      "moves": [
+        {
+          "keys": "Catch bell",
+          "action": "Stand near its lip."
+        },
+        {
+          "keys": "Catch drum",
+          "action": "Add the lower note."
+        },
+        {
+          "keys": "Exhale",
+          "action": "The newest sound escapes first."
+        }
+      ],
+      "insight": "The newest sound escapes first.",
+      "icon": "bell",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [189, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [189, 74], [228, 39]],
+          "miss": [[72, 74], [72, 74], [72, 39], [111, 39]]
+        },
+        "props": [
+          {
+            "icon": "bell",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39]]
+          },
+          {
+            "icon": "drum",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39]]
+          },
+          {
+            "icon": "door",
+            "route": [[228, 39], [228, 39], [228, 39], [228, 39]],
+            "miss": [[228, 39], [228, 39], [228, 39], [228, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Overflow",
+      "biome": "grove",
+      "goal": "Send just the oldest call to the crow.",
+      "tell": "Only two sparks fit under the hood.",
+      "place": "Last in",
+      "at": 2,
+      "wrong": "Exhale",
+      "reason": "Both recent sounds startle the bird.",
+      "moves": [
+        {
+          "keys": "Catch call",
+          "action": "Fill the other space with a tap."
+        },
+        {
+          "keys": "Tap again",
+          "action": "Push the oldest spark out."
+        },
+        {
+          "keys": "Hold",
+          "action": "A third sound ejects the first on its own."
+        }
+      ],
+      "insight": "A third sound ejects the first on its own.",
+      "icon": "crow",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [228, 39]],
+          "miss": [[72, 108], [111, 108], [150, 108], [150, 108]]
+        },
+        "props": [
+          {
+            "icon": "crow",
+            "route": [[228, 39], [228, 39], [189, 74], [150, 108]],
+            "miss": [[228, 39], [228, 39], [228, 39], [228, 39]]
+          },
+          {
+            "icon": "drum",
+            "route": [[111, 108], [111, 108], [111, 108], [111, 108]],
+            "miss": [[111, 108], [111, 108], [111, 108], [111, 108]]
+          },
+          {
+            "icon": "bell",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "No third step",
+      "biome": "ink",
+      "goal": "Deliver a distant alarm without moving your feet.",
+      "tell": "Your footsteps would displace a stored note.",
+      "place": "Imaginary guest",
+      "link": ["echo", 2],
+      "at": 2,
+      "wrong": "Walk nearer",
+      "reason": "Your first footstep reaches the lip before the alarm. The jar catches a crunch instead.",
+      "moves": [
+        {
+          "keys": "Fill",
+          "action": "Catch a tap and then the alarm."
+        },
+        {
+          "keys": "Exhale into jar",
+          "action": "Stopper the alarm before the tap can replace it."
+        },
+        {
+          "keys": "Roll",
+          "action": "Deliver a selected sound without carrying it on foot."
+        }
+      ],
+      "insight": "Deliver a selected sound without carrying it on foot.",
+      "icon": "jar",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [111, 74], [228, 39]],
+          "miss": [[72, 108], [111, 108], [150, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "jar",
+            "route": [[111, 74], [150, 74], [150, 74], [189, 74]],
+            "miss": [[111, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "boot",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Between floors",
+      "biome": "kiln",
+      "goal": "Carry silence to the floor below.",
+      "tell": "A reed hums while its two ends share water.",
+      "place": "Air brake",
+      "link": ["reed", 3],
+      "at": 1,
+      "wrong": "Break column",
+      "reason": "The lower mouth starts gurgling.",
+      "moves": [
+        {
+          "keys": "Prime",
+          "action": "Connect both rooms."
+        },
+        {
+          "keys": "Inhale",
+          "action": "Swallow the vibration at the high end."
+        },
+        {
+          "keys": "Wait",
+          "action": "Silencing one end quiets the entire column."
+        }
+      ],
+      "insight": "Silencing one end quiets the entire column.",
+      "icon": "wind",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [189, 74]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [189, 74]],
+          "miss": [[72, 108], [72, 108], [150, 135], [150, 135]]
+        },
+        "props": [
+          {
+            "icon": "wind",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "drop",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The first lullaby",
+      "biome": "frost",
+      "goal": "Return the nursery song with its missing first note.",
+      "tell": "The smallest bat opens its mouth before any sound is heard.",
+      "place": "Soft shoes",
+      "at": 5,
+      "wrong": "Release all",
+      "reason": "The shoe crunch wakes the parent.",
+      "moves": [
+        {
+          "keys": "Prime",
+          "action": "Listen through the nursery pipe.",
+          "from": 4
+        },
+        {
+          "keys": "Inhale",
+          "action": "Catch the lost note and one footstep.",
+          "from": 0
+        },
+        {
+          "keys": "Add tap",
+          "action": "Eject the note alone to the nest.",
+          "from": 2
+        },
+        {
+          "keys": "Breathe out",
+          "action": "Let the tap escape before the step.",
+          "from": 1
+        },
+        {
+          "keys": "Catch step",
+          "action": "Trap the crunch in glass and hear the answering choir.",
+          "from": 3
+        }
+      ],
+      "icon": "nest",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [150, 108], [111, 108], [150, 108]],
+          "miss": [[33, 108], [72, 108], [111, 108], [150, 108], [111, 108], [111, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [189, 74], [150, 108], [150, 39]],
+          "miss": [[72, 108], [111, 108], [150, 74], [189, 74], [150, 108], [189, 108]]
+        },
+        "props": [
+          {
+            "icon": "nest",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]]
+          },
+          {
+            "icon": "bat",
+            "route": [[111, 39], [111, 39], [111, 39], [111, 39], [111, 39], [111, 39]],
+            "miss": [[111, 39], [111, 39], [111, 39], [111, 39], [111, 39], [111, 39]]
+          },
+          {
+            "icon": "bell",
+            "route": [[189, 74], [189, 74], [189, 74], [189, 74], [189, 74], [189, 74]],
+            "miss": [[189, 74], [189, 74], [189, 74], [189, 74], [189, 74], [189, 74]]
+          },
+          {
+            "icon": "wind",
+            "route": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]],
+            "miss": [[150, 108], [150, 108], [150, 108], [150, 108], [150, 108], [150, 108]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["nest", 150, 39]
+}

@@ -1,0 +1,330 @@
+{
+  "slug": "film",
+  "name": "The Second Surface",
+  "icon": "shell",
+  "topic": 0,
+  "short": "Two feet rest on water.",
+  "idea": "Two feet rest on water. One point passes through. Air pockets have the same skin.",
+  "law": "Two feet rest on water. One point passes through. Air pockets have the same skin.",
+  "why": "The shell changes between boat, diving weight and an upside-down lift. The return asks which side of a pool a footprint belongs to.",
+  "rooms": [
+    {
+      "name": "Flat landing",
+      "biome": "coast",
+      "goal": "Cross on the empty shell.",
+      "tell": "Paired footprints dimple the pond. A single pebble vanishes.",
+      "place": "The Second Surface",
+      "at": 2,
+      "wrong": "Land on lip",
+      "reason": "The edge punches through with you aboard.",
+      "moves": [
+        {
+          "keys": "Push",
+          "action": "Float the shell clear of the reeds."
+        },
+        {
+          "keys": "Jump centre",
+          "action": "Spread the landing across both lips."
+        },
+        {
+          "keys": "Ride",
+          "action": "Two separated contacts share the surface."
+        }
+      ],
+      "insight": "Two separated contacts share the surface.",
+      "icon": "stone",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 74], [228, 108]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 74], [228, 108]],
+          "miss": [[72, 108], [111, 108], [111, 135], [150, 135]]
+        },
+        "props": [
+          {
+            "icon": "stone",
+            "route": [[111, 108], [111, 108], [111, 108], [111, 108]],
+            "miss": [[111, 108], [111, 108], [111, 108], [111, 108]]
+          },
+          {
+            "icon": "wave",
+            "route": [[189, 108], [189, 108], [189, 108], [189, 108]],
+            "miss": [[189, 108], [189, 108], [189, 108], [189, 108]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Needle dive",
+      "biome": "dusk",
+      "goal": "Get under the ice shelf.",
+      "tell": "A chipped rim leaves only one dimple.",
+      "place": "Flat landing",
+      "at": 2,
+      "wrong": "Stay flat",
+      "reason": "The shell jams against the ice.",
+      "moves": [
+        {
+          "keys": "Step left",
+          "action": "Load the broken rim."
+        },
+        {
+          "keys": "Tilt",
+          "action": "Turn the shell onto one point."
+        },
+        {
+          "keys": "Duck",
+          "action": "One point can take the whole load below."
+        }
+      ],
+      "insight": "One point can take the whole load below.",
+      "icon": "ice",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 108], [228, 135]],
+          "miss": [[33, 108], [72, 108], [72, 108], [72, 108]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [150, 108], [228, 135]],
+          "miss": [[72, 108], [111, 108], [189, 108], [228, 108]]
+        },
+        "props": [
+          {
+            "icon": "ice",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          },
+          {
+            "icon": "fish",
+            "route": [[228, 135], [228, 135], [228, 135], [228, 135]],
+            "miss": [[228, 135], [228, 135], [228, 135], [228, 135]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "A borrowed sky",
+      "biome": "frost",
+      "goal": "Ride an air pocket up a dry shaft.",
+      "tell": "A trapped bubble holds two drifting grains apart.",
+      "place": "Needle dive",
+      "at": 2,
+      "wrong": "Aim centre",
+      "reason": "The pointed keel punctures the pocket.",
+      "moves": [
+        {
+          "keys": "Dive",
+          "action": "Slip below the vent."
+        },
+        {
+          "keys": "Roll",
+          "action": "Catch the rim on both sides of the bubble."
+        },
+        {
+          "keys": "Rise",
+          "action": "A bubble has a load-bearing surface too."
+        }
+      ],
+      "insight": "A bubble has a load-bearing surface too.",
+      "icon": "cloud",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [111, 135], [150, 108], [150, 39]],
+          "miss": [[33, 108], [111, 135], [111, 135], [111, 135]]
+        },
+        "tool": {
+          "route": [[111, 135], [111, 135], [150, 108], [150, 39]],
+          "miss": [[111, 135], [111, 135], [150, 135], [150, 135]]
+        },
+        "props": [
+          {
+            "icon": "cloud",
+            "route": [[150, 135], [150, 108], [150, 108], [150, 39]],
+            "miss": [[150, 135], [150, 108], [150, 108], [150, 108]]
+          },
+          {
+            "icon": "stone",
+            "route": [[150, 74], [150, 74], [150, 74], [150, 74]],
+            "miss": [[150, 74], [150, 74], [150, 74], [150, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Two prongs",
+      "biome": "kiln",
+      "goal": "Trap enough air to raise the fern.",
+      "tell": "A lone sharp root pops every bubble.",
+      "place": "Wall garden",
+      "link": ["shade", 1],
+      "at": 1,
+      "wrong": "Grow straight",
+      "reason": "A single tip drains the vent into the pond.",
+      "moves": [
+        {
+          "keys": "Lower lamp",
+          "action": "Send two root shadows up the wall."
+        },
+        {
+          "keys": "Tip shell",
+          "action": "Divert the next bubble between them."
+        },
+        {
+          "keys": "Let go",
+          "action": "Separated roots make a cradle for the skin."
+        }
+      ],
+      "insight": "Separated roots make a cradle for the skin.",
+      "icon": "leaf",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [150, 74], [228, 74]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[111, 135], [150, 135], [150, 74], [228, 39]],
+          "miss": [[111, 135], [111, 135], [150, 135], [189, 135]]
+        },
+        "props": [
+          {
+            "icon": "leaf",
+            "route": [[150, 39], [150, 74], [150, 74], [228, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39]]
+          },
+          {
+            "icon": "lamp",
+            "route": [[72, 39], [72, 39], [72, 39], [72, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Smallest pond",
+      "biome": "cave",
+      "goal": "Plant a forked seed beyond the dry bank.",
+      "tell": "A suspended drop has the same two dimples.",
+      "place": "Snail lamp",
+      "link": ["dew", 2],
+      "at": 1,
+      "wrong": "Hang by stem",
+      "reason": "The seed slips through and sprouts too soon.",
+      "moves": [
+        {
+          "keys": "Turn fork",
+          "action": "Offer both prongs to the underside."
+        },
+        {
+          "keys": "Slide Dew",
+          "action": "Carry the seed across in the meniscus."
+        },
+        {
+          "keys": "Twist",
+          "action": "A drop is a pond you can turn over."
+        }
+      ],
+      "insight": "A drop is a pond you can turn over.",
+      "icon": "drop",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 108], [189, 108]],
+          "miss": [[33, 108], [33, 108], [33, 108], [33, 108]]
+        },
+        "tool": {
+          "route": [[72, 74], [111, 74], [150, 74], [189, 74]],
+          "miss": [[72, 74], [72, 74], [111, 135], [150, 135]]
+        },
+        "props": [
+          {
+            "icon": "drop",
+            "route": [[72, 39], [111, 39], [150, 39], [189, 39]],
+            "miss": [[72, 39], [72, 39], [72, 39], [72, 39]]
+          },
+          {
+            "icon": "seed",
+            "route": [[72, 74], [111, 74], [150, 74], [189, 74]],
+            "miss": [[72, 74], [72, 74], [72, 74], [72, 74]]
+          }
+        ]
+      }
+    },
+    {
+      "name": "The ceiling pond",
+      "biome": "coast",
+      "goal": "Walk the underside of the starting pond.",
+      "tell": "The circles beneath the bank are pairs of footprints.",
+      "place": "Flat landing",
+      "at": 3,
+      "wrong": "Right too soon",
+      "reason": "The tips break the film from below. You surface outside.",
+      "moves": [
+        {
+          "keys": "Board flat",
+          "action": "Float over the first pair.",
+          "from": 0
+        },
+        {
+          "keys": "Lean",
+          "action": "Dive between the prints.",
+          "from": 1
+        },
+        {
+          "keys": "Roll under",
+          "action": "Offer both lips to the bottom skin.",
+          "from": 4
+        },
+        {
+          "keys": "Brace",
+          "action": "Catch the prongs beneath the bank.",
+          "from": 3
+        },
+        {
+          "keys": "Release air",
+          "action": "Ride the bubble against the ceiling into the hollow.",
+          "from": 2
+        }
+      ],
+      "icon": "boot",
+      "stage": {
+        "hero": {
+          "route": [[33, 108], [72, 108], [111, 135], [150, 135], [189, 74], [150, 74]],
+          "miss": [[33, 108], [72, 108], [111, 135], [111, 135], [111, 135], [111, 135]]
+        },
+        "tool": {
+          "route": [[72, 108], [111, 108], [111, 135], [150, 135], [189, 74], [150, 74]],
+          "miss": [[72, 108], [111, 108], [111, 135], [111, 135], [150, 135], [189, 135]]
+        },
+        "props": [
+          {
+            "icon": "boot",
+            "route": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]],
+            "miss": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]]
+          },
+          {
+            "icon": "wave",
+            "route": [[189, 108], [189, 108], [189, 108], [189, 108], [189, 108], [189, 108]],
+            "miss": [[189, 108], [189, 108], [189, 108], [189, 108], [189, 108], [189, 108]]
+          },
+          {
+            "icon": "cloud",
+            "route": [[150, 135], [150, 135], [150, 135], [189, 74], [189, 74], [189, 74]],
+            "miss": [[150, 135], [150, 135], [150, 135], [150, 135], [150, 135], [150, 135]]
+          },
+          {
+            "icon": "leaf",
+            "route": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]],
+            "miss": [[150, 39], [150, 39], [150, 39], [150, 39], [150, 39], [150, 39]]
+          },
+          {
+            "icon": "drop",
+            "route": [[189, 39], [189, 39], [189, 39], [189, 39], [189, 39], [189, 39]],
+            "miss": [[189, 39], [189, 39], [189, 39], [189, 39], [189, 39], [189, 39]]
+          }
+        ]
+      }
+    }
+  ],
+  "foreshadow": ["boot", 150, 135]
+}
