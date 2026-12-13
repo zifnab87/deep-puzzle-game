@@ -1,0 +1,79 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://collections/floor_layout.gd" id="asset_1"]
+
+[sub_resource type="StandardMaterial3D" id="Cloth"]
+albedo_color = Color(1, 1, 1, 1)
+vertex_color_use_as_albedo = true
+
+[sub_resource type="StandardMaterial3D" id="Cream"]
+albedo_color = Color(1, 0.9529411764705882, 0.8588235294117647, 1)
+
+[sub_resource type="StandardMaterial3D" id="Gold"]
+albedo_color = Color(0.9176470588235294, 0.7058823529411765, 0.396078431372549, 1)
+
+[sub_resource type="BoxMesh" id="StacksMesh"]
+size = Vector3(0.94, 1, 0.8)
+
+[sub_resource type="MultiMesh" id="StacksBatch"]
+resource_local_to_scene = true
+transform_format = 1
+use_colors = true
+mesh = SubResource("StacksMesh")
+
+[sub_resource type="BoxMesh" id="PagesMesh"]
+size = Vector3(0.82, 1, 0.65)
+
+[sub_resource type="MultiMesh" id="PagesBatch"]
+resource_local_to_scene = true
+transform_format = 1
+use_colors = true
+mesh = SubResource("PagesMesh")
+
+[sub_resource type="BoxMesh" id="BandsMesh"]
+size = Vector3(0.19, 1, 0.71)
+
+[sub_resource type="MultiMesh" id="BandsBatch"]
+resource_local_to_scene = true
+transform_format = 1
+use_colors = true
+mesh = SubResource("BandsMesh")
+
+[node name="FloorLayout" type="Node3D"]
+script = ExtResource("asset_1")
+
+[node name="North" type="Node3D" parent="."]
+unique_name_in_owner = true
+rotation = Vector3(0, 0, 0)
+
+[node name="East" type="Node3D" parent="."]
+unique_name_in_owner = true
+rotation = Vector3(0, -1.5707963267948966, 0)
+
+[node name="South" type="Node3D" parent="."]
+unique_name_in_owner = true
+rotation = Vector3(0, -3.141592653589793, 0)
+
+[node name="West" type="Node3D" parent="."]
+unique_name_in_owner = true
+rotation = Vector3(0, -4.71238898038469, 0)
+
+[node name="DistantStacks" type="Node3D" parent="."]
+
+[node name="Stacks" type="MultiMeshInstance3D" parent="DistantStacks"]
+unique_name_in_owner = true
+cast_shadow = 0
+material_override = SubResource("Cloth")
+multimesh = SubResource("StacksBatch")
+
+[node name="Pages" type="MultiMeshInstance3D" parent="DistantStacks"]
+unique_name_in_owner = true
+cast_shadow = 0
+material_override = SubResource("Cream")
+multimesh = SubResource("PagesBatch")
+
+[node name="Bands" type="MultiMeshInstance3D" parent="DistantStacks"]
+unique_name_in_owner = true
+cast_shadow = 0
+material_override = SubResource("Gold")
+multimesh = SubResource("BandsBatch")

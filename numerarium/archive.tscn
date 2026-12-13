@@ -1,0 +1,232 @@
+[gd_scene load_steps=15 format=3]
+
+[ext_resource type="Script" path="res://archive.gd" id="asset_1"]
+[ext_resource type="PackedScene" path="res://world/room.tscn" id="asset_2"]
+[ext_resource type="PackedScene" path="res://world/hall.tscn" id="asset_3"]
+[ext_resource type="PackedScene" path="res://world/night_sky.tscn" id="asset_4"]
+[ext_resource type="PackedScene" path="res://collections/floor_layout.tscn" id="asset_5"]
+[ext_resource type="PackedScene" path="res://collections/cabinet.tscn" id="asset_6"]
+[ext_resource type="PackedScene" path="res://player/navigation.tscn" id="asset_7"]
+[ext_resource type="Script" path="res://effects/delivery.gd" id="asset_8"]
+[ext_resource type="Script" path="res://furniture.gd" id="asset_9"]
+[ext_resource type="Script" path="res://shelving.gd" id="asset_10"]
+[ext_resource type="PackedScene" path="res://ui/hud.tscn" id="asset_11"]
+[ext_resource type="PackedScene" path="res://ui/menu.tscn" id="asset_12"]
+[ext_resource type="Script" path="res://sound.gd" id="asset_13"]
+
+[ext_resource type="Script" path="res://world/editor_layers.gd" id="layers"]
+
+[node name="Numerarium" type="Node3D"]
+script = ExtResource("asset_1")
+
+[node name="EditorLayers" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("layers")
+
+[node name="Hall" instance=ExtResource("asset_3") parent="."]
+unique_name_in_owner = true
+
+[node name="GreatHall" type="Node3D" parent="."]
+unique_name_in_owner = true
+
+[node name="LowerRoom" instance=ExtResource("asset_2") parent="GreatHall"]
+unique_name_in_owner = true
+
+[node name="LowerStacks" instance=ExtResource("asset_5") parent="GreatHall"]
+unique_name_in_owner = true
+
+[node name="LowerCabinets" type="Node3D" parent="GreatHall"]
+unique_name_in_owner = true
+
+[node name="North" type="Node3D" parent="GreatHall/LowerCabinets"]
+rotation = Vector3(0, 0, 0)
+
+[node name="Primes" instance=ExtResource("asset_6") parent="GreatHall/LowerCabinets/North"]
+position = Vector3(-6.42, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "prime"
+
+[node name="Triangular" instance=ExtResource("asset_6") parent="GreatHall/LowerCabinets/North"]
+position = Vector3(0, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "tri"
+
+[node name="Squares" instance=ExtResource("asset_6") parent="GreatHall/LowerCabinets/North"]
+position = Vector3(6.42, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "sq"
+
+[node name="East" type="Node3D" parent="GreatHall/LowerCabinets"]
+rotation = Vector3(0, -1.5707963267948966, 0)
+
+[node name="Cubes" instance=ExtResource("asset_6") parent="GreatHall/LowerCabinets/East"]
+position = Vector3(-6.42, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "cube"
+
+[node name="Pronic" instance=ExtResource("asset_6") parent="GreatHall/LowerCabinets/East"]
+position = Vector3(0, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "pronic"
+
+[node name="Pentagonal" instance=ExtResource("asset_6") parent="GreatHall/LowerCabinets/East"]
+position = Vector3(6.42, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "pent"
+
+[node name="South" type="Node3D" parent="GreatHall/LowerCabinets"]
+rotation = Vector3(0, -3.141592653589793, 0)
+
+[node name="PowersOfTwo" instance=ExtResource("asset_6") parent="GreatHall/LowerCabinets/South"]
+position = Vector3(-6.42, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "two"
+
+[node name="Fibonacci" instance=ExtResource("asset_6") parent="GreatHall/LowerCabinets/South"]
+position = Vector3(0, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "fibo"
+
+[node name="Perfect" instance=ExtResource("asset_6") parent="GreatHall/LowerCabinets/South"]
+position = Vector3(6.42, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "perfect"
+
+[node name="West" type="Node3D" parent="GreatHall/LowerCabinets"]
+rotation = Vector3(0, -4.71238898038469, 0)
+
+[node name="Semiprimes" instance=ExtResource("asset_6") parent="GreatHall/LowerCabinets/West"]
+position = Vector3(-6.42, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "semi"
+
+[node name="ThreeFactors" instance=ExtResource("asset_6") parent="GreatHall/LowerCabinets/West"]
+position = Vector3(0, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "triprime"
+
+[node name="Abundant" instance=ExtResource("asset_6") parent="GreatHall/LowerCabinets/West"]
+position = Vector3(6.42, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "abundant"
+
+[node name="Observatory" type="Node3D" parent="."]
+unique_name_in_owner = true
+position = Vector3(0, 12, 0)
+visible = false
+
+[node name="UpperRoom" instance=ExtResource("asset_2") parent="Observatory"]
+unique_name_in_owner = true
+
+[node name="Constellations" instance=ExtResource("asset_4") parent="Observatory"]
+unique_name_in_owner = true
+
+[node name="UpperStacks" instance=ExtResource("asset_5") parent="Observatory"]
+unique_name_in_owner = true
+first_number = 961
+
+[node name="UpperCabinets" type="Node3D" parent="Observatory"]
+unique_name_in_owner = true
+
+[node name="North" type="Node3D" parent="Observatory/UpperCabinets"]
+rotation = Vector3(0, 0, 0)
+
+[node name="FourFactors" instance=ExtResource("asset_6") parent="Observatory/UpperCabinets/North"]
+position = Vector3(-6.42, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "four"
+
+[node name="FiveFactors" instance=ExtResource("asset_6") parent="Observatory/UpperCabinets/North"]
+position = Vector3(0, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "five"
+
+[node name="SixOrMore" instance=ExtResource("asset_6") parent="Observatory/UpperCabinets/North"]
+position = Vector3(6.42, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "six"
+
+[node name="East" type="Node3D" parent="Observatory/UpperCabinets"]
+rotation = Vector3(0, -1.5707963267948966, 0)
+
+[node name="Lucas" instance=ExtResource("asset_6") parent="Observatory/UpperCabinets/East"]
+position = Vector3(-6.42, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "lucas"
+
+[node name="Catalan" instance=ExtResource("asset_6") parent="Observatory/UpperCabinets/East"]
+position = Vector3(0, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "cat"
+
+[node name="Factorials" instance=ExtResource("asset_6") parent="Observatory/UpperCabinets/East"]
+position = Vector3(6.42, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "fact"
+
+[node name="South" type="Node3D" parent="Observatory/UpperCabinets"]
+rotation = Vector3(0, -3.141592653589793, 0)
+
+[node name="Hexagonal" instance=ExtResource("asset_6") parent="Observatory/UpperCabinets/South"]
+position = Vector3(-6.42, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "hex"
+
+[node name="Tetrahedral" instance=ExtResource("asset_6") parent="Observatory/UpperCabinets/South"]
+position = Vector3(0, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "tet"
+
+[node name="SquarePyramids" instance=ExtResource("asset_6") parent="Observatory/UpperCabinets/South"]
+position = Vector3(6.42, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "pyramid"
+
+[node name="West" type="Node3D" parent="Observatory/UpperCabinets"]
+rotation = Vector3(0, -4.71238898038469, 0)
+
+[node name="Sphenic" instance=ExtResource("asset_6") parent="Observatory/UpperCabinets/West"]
+position = Vector3(-6.42, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "sphenic"
+
+[node name="HighlyComposite" instance=ExtResource("asset_6") parent="Observatory/UpperCabinets/West"]
+position = Vector3(0, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "high"
+
+[node name="Constants" instance=ExtResource("asset_6") parent="Observatory/UpperCabinets/West"]
+position = Vector3(6.42, 0, -23.8)
+scale = Vector3(1.24, 1.24, 1.24)
+family = "special"
+
+[node name="CollectionManager" type="Node3D" parent="."]
+unique_name_in_owner = true
+script = ExtResource("asset_10")
+
+[node name="StackManager" type="Node3D" parent="."]
+unique_name_in_owner = true
+script = ExtResource("asset_9")
+
+[node name="Nearby" type="Node3D" parent="StackManager"]
+unique_name_in_owner = true
+
+[node name="Deliveries" type="Node3D" parent="."]
+unique_name_in_owner = true
+script = ExtResource("asset_8")
+
+[node name="Player" instance=ExtResource("asset_7") parent="."]
+unique_name_in_owner = true
+
+[node name="Sound" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("asset_13")
+
+[node name="Interface" type="CanvasLayer" parent="."]
+
+[node name="Overlay" instance=ExtResource("asset_11") parent="Interface"]
+unique_name_in_owner = true
+
+[node name="Menu" instance=ExtResource("asset_12") parent="Interface"]
+unique_name_in_owner = true
+visible = false

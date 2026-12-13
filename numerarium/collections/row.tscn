@@ -1,0 +1,58 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://collections/row.gd" id="asset_1"]
+
+[sub_resource type="BoxMesh" id="Timber"]
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="Mahogany"]
+albedo_color = Color(0.5372549019607843, 0.2627450980392157, 0.2196078431372549, 1)
+
+[sub_resource type="StandardMaterial3D" id="Brass"]
+albedo_color = Color(0.9176470588235294, 0.7058823529411765, 0.396078431372549, 1)
+
+[sub_resource type="StandardMaterial3D" id="Recess"]
+albedo_color = Color(0.06274509803921569, 0.12549019607843137, 0.1803921568627451, 1)
+shading_mode = 0
+
+[sub_resource type="StandardMaterial3D" id="Guide"]
+albedo_color = Color(0.36470588235294116, 0.4745098039215686, 0.5137254901960784, 1)
+shading_mode = 0
+
+[sub_resource type="MultiMesh" id="SlotMarks"]
+resource_local_to_scene = true
+transform_format = 1
+mesh = SubResource("Timber")
+
+[node name="ShelfRow" type="Node3D"]
+script = ExtResource("asset_1")
+
+[node name="Backing" type="MeshInstance3D" parent="."]
+mesh = SubResource("Timber")
+material_override = SubResource("Recess")
+cast_shadow = 0
+position = Vector3(0, 0.5, 0.386)
+scale = Vector3(4.1, 1, 0.178)
+
+[node name="Ledge" type="MeshInstance3D" parent="."]
+mesh = SubResource("Timber")
+material_override = SubResource("Mahogany")
+cast_shadow = 0
+position = Vector3(0, 0.06, 0.47)
+scale = Vector3(4.03, 0.12, 0.54)
+
+[node name="Inlay" type="MeshInstance3D" parent="."]
+mesh = SubResource("Timber")
+material_override = SubResource("Brass")
+cast_shadow = 0
+position = Vector3(0, 0.095, 0.75)
+scale = Vector3(4, 0.031, 0.024)
+
+[node name="Vacancies" type="MultiMeshInstance3D" parent="."]
+unique_name_in_owner = true
+multimesh = SubResource("SlotMarks")
+material_override = SubResource("Guide")
+cast_shadow = 0
+
+[node name="Numbers" type="Node3D" parent="."]
+unique_name_in_owner = true

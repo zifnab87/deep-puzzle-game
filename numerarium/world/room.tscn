@@ -1,0 +1,396 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://world/inlaid_floor.tscn" id="asset_2"]
+[ext_resource type="PackedScene" path="res://world/wall_frame.tscn" id="asset_3"]
+[ext_resource type="PackedScene" path="res://world/window.tscn" id="asset_4"]
+[ext_resource type="PackedScene" path="res://world/bookcase.tscn" id="asset_5"]
+[ext_resource type="PackedScene" path="res://world/roof.tscn" id="asset_6"]
+[ext_resource type="PackedScene" path="res://world/planter.tscn" id="asset_7"]
+[ext_resource type="PackedScene" path="res://world/lantern.tscn" id="asset_8"]
+[ext_resource type="PackedScene" path="res://world/orrery.tscn" id="asset_9"]
+
+[sub_resource type="BoxMesh" id="Banner"]
+size = Vector3(2.54, 4.88, 0.1)
+
+[sub_resource type="TorusMesh" id="Badge"]
+inner_radius = 0.963
+outer_radius = 1.037
+
+[sub_resource type="StandardMaterial3D" id="Brass"]
+albedo_color = Color(0.9176470588235294, 0.7058823529411765, 0.396078431372549, 1)
+
+[sub_resource type="StandardMaterial3D" id="Light"]
+albedo_color = Color(0.32941176470588235, 0.9294117647058824, 0.7803921568627451, 1)
+shading_mode = 0
+
+[sub_resource type="CylinderMesh" id="Lamp"]
+top_radius = 0.079
+bottom_radius = 0.079
+height = 0.015
+
+[sub_resource type="StandardMaterial3D" id="Silk0"]
+albedo_color = Color(0.09803921568627451, 0.5686274509803921, 0.5333333333333333, 1)
+
+[sub_resource type="StandardMaterial3D" id="Silk1"]
+albedo_color = Color(0.7607843137254902, 0.3607843137254902, 0.24705882352941178, 1)
+
+[sub_resource type="StandardMaterial3D" id="Silk2"]
+albedo_color = Color(0.26666666666666666, 0.39215686274509803, 0.6784313725490196, 1)
+
+[sub_resource type="StandardMaterial3D" id="Silk3"]
+albedo_color = Color(0.6313725490196078, 0.2980392156862745, 0.5098039215686274, 1)
+
+[sub_resource type="StandardMaterial3D" id="Silk4"]
+albedo_color = Color(0.09803921568627451, 0.5686274509803921, 0.5333333333333333, 1)
+
+[node name="Room" type="Node3D"]
+
+[node name="Interior" type="Node3D" parent="."]
+scale = Vector3(3.08, 1, 3.08)
+
+[node name="InlaidFloor" instance=ExtResource("asset_2") parent="Interior"]
+
+[node name="Roof" instance=ExtResource("asset_6") parent="Interior"]
+unique_name_in_owner = true
+visible = false
+
+[node name="North" type="Node3D" parent="Interior"]
+rotation = Vector3(0, 0, 0)
+
+[node name="Frame" instance=ExtResource("asset_3") parent="Interior/North"]
+
+[node name="Window1" instance=ExtResource("asset_4") parent="Interior/North"]
+position = Vector3(-7.2, 4.8, -9.12)
+
+[node name="Window2" instance=ExtResource("asset_4") parent="Interior/North"]
+position = Vector3(-3.6, 4.8, -9.12)
+
+[node name="Window4" instance=ExtResource("asset_4") parent="Interior/North"]
+position = Vector3(3.6, 4.8, -9.12)
+
+[node name="Window5" instance=ExtResource("asset_4") parent="Interior/North"]
+position = Vector3(7.2, 4.8, -9.12)
+
+[node name="East" type="Node3D" parent="Interior"]
+rotation = Vector3(0, -1.5707963267948966, 0)
+
+[node name="Frame" instance=ExtResource("asset_3") parent="Interior/East"]
+
+[node name="Window1" instance=ExtResource("asset_4") parent="Interior/East"]
+position = Vector3(-7.2, 4.8, -9.12)
+
+[node name="Bookcase1" instance=ExtResource("asset_5") parent="Interior/East"]
+position = Vector3(-7.2, 0, -8.71)
+
+[node name="Window2" instance=ExtResource("asset_4") parent="Interior/East"]
+position = Vector3(-3.6, 4.8, -9.12)
+
+[node name="Bookcase2" instance=ExtResource("asset_5") parent="Interior/East"]
+position = Vector3(-3.6, 0, -8.71)
+
+[node name="Window3" instance=ExtResource("asset_4") parent="Interior/East"]
+position = Vector3(0, 4.8, -9.12)
+
+[node name="Bookcase3" instance=ExtResource("asset_5") parent="Interior/East"]
+position = Vector3(0, 0, -8.71)
+
+[node name="Window4" instance=ExtResource("asset_4") parent="Interior/East"]
+position = Vector3(3.6, 4.8, -9.12)
+
+[node name="Bookcase4" instance=ExtResource("asset_5") parent="Interior/East"]
+position = Vector3(3.6, 0, -8.71)
+
+[node name="Window5" instance=ExtResource("asset_4") parent="Interior/East"]
+position = Vector3(7.2, 4.8, -9.12)
+
+[node name="Bookcase5" instance=ExtResource("asset_5") parent="Interior/East"]
+position = Vector3(7.2, 0, -8.71)
+
+[node name="South" type="Node3D" parent="Interior"]
+rotation = Vector3(0, -3.141592653589793, 0)
+
+[node name="Frame" instance=ExtResource("asset_3") parent="Interior/South"]
+
+[node name="Banner1" type="Node3D" parent="Interior/South"]
+position = Vector3(-7.2, 6.96, -8.92)
+
+[node name="Fabric" type="MeshInstance3D" parent="Interior/South/Banner1"]
+mesh = SubResource("Banner")
+material_override = SubResource("Silk0")
+cast_shadow = 0
+
+[node name="Ring" type="MeshInstance3D" parent="Interior/South/Banner1"]
+mesh = SubResource("Badge")
+material_override = SubResource("Brass")
+cast_shadow = 0
+position = Vector3(0, 0, 0.074)
+rotation = Vector3(1.5708, 0, 0)
+
+[node name="Symbol" type="Label3D" parent="Interior/South/Banner1"]
+text = "Σ"
+font_size = 72
+outline_size = 0
+pixel_size = 0.019622641509433963
+position = Vector3(0, 0, 0.105)
+modulate = Color(1,0.8,0.53,1)
+
+[node name="Banner2" type="Node3D" parent="Interior/South"]
+position = Vector3(-3.6, 6.96, -8.92)
+
+[node name="Fabric" type="MeshInstance3D" parent="Interior/South/Banner2"]
+mesh = SubResource("Banner")
+material_override = SubResource("Silk1")
+cast_shadow = 0
+
+[node name="Ring" type="MeshInstance3D" parent="Interior/South/Banner2"]
+mesh = SubResource("Badge")
+material_override = SubResource("Brass")
+cast_shadow = 0
+position = Vector3(0, 0, 0.074)
+rotation = Vector3(1.5708, 0, 0)
+
+[node name="Symbol" type="Label3D" parent="Interior/South/Banner2"]
+text = "π"
+font_size = 72
+outline_size = 0
+pixel_size = 0.019622641509433963
+position = Vector3(0, 0, 0.105)
+modulate = Color(1,0.8,0.53,1)
+
+[node name="Banner3" type="Node3D" parent="Interior/South"]
+position = Vector3(0, 6.96, -8.92)
+
+[node name="Fabric" type="MeshInstance3D" parent="Interior/South/Banner3"]
+mesh = SubResource("Banner")
+material_override = SubResource("Silk2")
+cast_shadow = 0
+
+[node name="Ring" type="MeshInstance3D" parent="Interior/South/Banner3"]
+mesh = SubResource("Badge")
+material_override = SubResource("Brass")
+cast_shadow = 0
+position = Vector3(0, 0, 0.074)
+rotation = Vector3(1.5708, 0, 0)
+
+[node name="Symbol" type="Label3D" parent="Interior/South/Banner3"]
+text = "∞"
+font_size = 72
+outline_size = 0
+pixel_size = 0.019622641509433963
+position = Vector3(0, 0, 0.105)
+modulate = Color(1,0.8,0.53,1)
+
+[node name="Banner4" type="Node3D" parent="Interior/South"]
+position = Vector3(3.6, 6.96, -8.92)
+
+[node name="Fabric" type="MeshInstance3D" parent="Interior/South/Banner4"]
+mesh = SubResource("Banner")
+material_override = SubResource("Silk3")
+cast_shadow = 0
+
+[node name="Ring" type="MeshInstance3D" parent="Interior/South/Banner4"]
+mesh = SubResource("Badge")
+material_override = SubResource("Brass")
+cast_shadow = 0
+position = Vector3(0, 0, 0.074)
+rotation = Vector3(1.5708, 0, 0)
+
+[node name="Symbol" type="Label3D" parent="Interior/South/Banner4"]
+text = "φ"
+font_size = 72
+outline_size = 0
+pixel_size = 0.019622641509433963
+position = Vector3(0, 0, 0.105)
+modulate = Color(1,0.8,0.53,1)
+
+[node name="Banner5" type="Node3D" parent="Interior/South"]
+position = Vector3(7.2, 6.96, -8.92)
+
+[node name="Fabric" type="MeshInstance3D" parent="Interior/South/Banner5"]
+mesh = SubResource("Banner")
+material_override = SubResource("Silk4")
+cast_shadow = 0
+
+[node name="Ring" type="MeshInstance3D" parent="Interior/South/Banner5"]
+mesh = SubResource("Badge")
+material_override = SubResource("Brass")
+cast_shadow = 0
+position = Vector3(0, 0, 0.074)
+rotation = Vector3(1.5708, 0, 0)
+
+[node name="Symbol" type="Label3D" parent="Interior/South/Banner5"]
+text = "√"
+font_size = 72
+outline_size = 0
+pixel_size = 0.019622641509433963
+position = Vector3(0, 0, 0.105)
+modulate = Color(1,0.8,0.53,1)
+
+[node name="West" type="Node3D" parent="Interior"]
+rotation = Vector3(0, -4.71238898038469, 0)
+
+[node name="Frame" instance=ExtResource("asset_3") parent="Interior/West"]
+
+[node name="Window1" instance=ExtResource("asset_4") parent="Interior/West"]
+position = Vector3(-7.2, 4.8, -9.12)
+
+[node name="Bookcase1" instance=ExtResource("asset_5") parent="Interior/West"]
+position = Vector3(-7.2, 0, -8.71)
+
+[node name="Window2" instance=ExtResource("asset_4") parent="Interior/West"]
+position = Vector3(-3.6, 4.8, -9.12)
+
+[node name="Bookcase2" instance=ExtResource("asset_5") parent="Interior/West"]
+position = Vector3(-3.6, 0, -8.71)
+
+[node name="Window3" instance=ExtResource("asset_4") parent="Interior/West"]
+position = Vector3(0, 4.8, -9.12)
+
+[node name="Bookcase3" instance=ExtResource("asset_5") parent="Interior/West"]
+position = Vector3(0, 0, -8.71)
+
+[node name="Window4" instance=ExtResource("asset_4") parent="Interior/West"]
+position = Vector3(3.6, 4.8, -9.12)
+
+[node name="Bookcase4" instance=ExtResource("asset_5") parent="Interior/West"]
+position = Vector3(3.6, 0, -8.71)
+
+[node name="Window5" instance=ExtResource("asset_4") parent="Interior/West"]
+position = Vector3(7.2, 4.8, -9.12)
+
+[node name="Bookcase5" instance=ExtResource("asset_5") parent="Interior/West"]
+position = Vector3(7.2, 0, -8.71)
+
+[node name="Furnishings" type="Node3D" parent="Interior"]
+unique_name_in_owner = true
+
+[node name="ReadingDesk0" instance=ExtResource("asset_5") parent="Interior/Furnishings"]
+position = Vector3(-3.8, 0, 8.4)
+rotation = Vector3(0, 3.141592, 0)
+scale = Vector3(2.1, 1.08, 1)
+
+[node name="Planter1A" instance=ExtResource("asset_7") parent="Interior/Furnishings"]
+position = Vector3(-8, 0, -6.4)
+
+[node name="Planter1B" instance=ExtResource("asset_7") parent="Interior/Furnishings"]
+position = Vector3(-8, 0, 6.4)
+
+[node name="Lantern1" instance=ExtResource("asset_8") parent="Interior/Furnishings"]
+position = Vector3(-7.5, 5, -4.65)
+
+[node name="Lantern2" instance=ExtResource("asset_8") parent="Interior/Furnishings"]
+position = Vector3(-7.5, 5.85, 1.0499999999999998)
+
+[node name="Lantern3" instance=ExtResource("asset_8") parent="Interior/Furnishings"]
+position = Vector3(-7.5, 6.7, 6.75)
+
+[node name="ReadingDesk1" instance=ExtResource("asset_5") parent="Interior/Furnishings"]
+position = Vector3(3.8, 0, 8.4)
+rotation = Vector3(0, 3.141592, 0)
+scale = Vector3(2.1, 1.08, 1)
+
+[node name="Planter2A" instance=ExtResource("asset_7") parent="Interior/Furnishings"]
+position = Vector3(8, 0, -6.4)
+
+[node name="Planter2B" instance=ExtResource("asset_7") parent="Interior/Furnishings"]
+position = Vector3(8, 0, 6.4)
+
+[node name="Lantern4" instance=ExtResource("asset_8") parent="Interior/Furnishings"]
+position = Vector3(7.5, 5, -4.65)
+
+[node name="Lantern5" instance=ExtResource("asset_8") parent="Interior/Furnishings"]
+position = Vector3(7.5, 5.85, 1.0499999999999998)
+
+[node name="Lantern6" instance=ExtResource("asset_8") parent="Interior/Furnishings"]
+position = Vector3(7.5, 6.7, 6.75)
+
+[node name="FloorLights" type="Node3D" parent="."]
+unique_name_in_owner = true
+
+[node name="Hour1" type="MeshInstance3D" parent="FloorLights"]
+mesh = SubResource("Lamp")
+material_override = SubResource("Light")
+cast_shadow = 0
+position = Vector3(3.3572, 0.049, 0)
+visible = false
+
+[node name="Hour2" type="MeshInstance3D" parent="FloorLights"]
+mesh = SubResource("Lamp")
+material_override = SubResource("Light")
+cast_shadow = 0
+position = Vector3(2.907420485585118, 0.049, 1.6785999999999999)
+visible = false
+
+[node name="Hour3" type="MeshInstance3D" parent="FloorLights"]
+mesh = SubResource("Lamp")
+material_override = SubResource("Light")
+cast_shadow = 0
+position = Vector3(1.6786000000000005, 0.049, 2.9074204855851176)
+visible = false
+
+[node name="Hour4" type="MeshInstance3D" parent="FloorLights"]
+mesh = SubResource("Lamp")
+material_override = SubResource("Light")
+cast_shadow = 0
+position = Vector3(2.0556921170487473e-16, 0.049, 3.3572)
+visible = false
+
+[node name="Hour5" type="MeshInstance3D" parent="FloorLights"]
+mesh = SubResource("Lamp")
+material_override = SubResource("Light")
+cast_shadow = 0
+position = Vector3(-1.6785999999999994, 0.049, 2.907420485585118)
+visible = false
+
+[node name="Hour6" type="MeshInstance3D" parent="FloorLights"]
+mesh = SubResource("Lamp")
+material_override = SubResource("Light")
+cast_shadow = 0
+position = Vector3(-2.907420485585118, 0.049, 1.6785999999999999)
+visible = false
+
+[node name="Hour7" type="MeshInstance3D" parent="FloorLights"]
+mesh = SubResource("Lamp")
+material_override = SubResource("Light")
+cast_shadow = 0
+position = Vector3(-3.3572, 0.049, 4.1113842340974945e-16)
+visible = false
+
+[node name="Hour8" type="MeshInstance3D" parent="FloorLights"]
+mesh = SubResource("Lamp")
+material_override = SubResource("Light")
+cast_shadow = 0
+position = Vector3(-2.907420485585118, 0.049, -1.6785999999999992)
+visible = false
+
+[node name="Hour9" type="MeshInstance3D" parent="FloorLights"]
+mesh = SubResource("Lamp")
+material_override = SubResource("Light")
+cast_shadow = 0
+position = Vector3(-1.6786000000000016, 0.049, -2.9074204855851167)
+visible = false
+
+[node name="Hour10" type="MeshInstance3D" parent="FloorLights"]
+mesh = SubResource("Lamp")
+material_override = SubResource("Light")
+cast_shadow = 0
+position = Vector3(-6.167076351146241e-16, 0.049, -3.3572)
+visible = false
+
+[node name="Hour11" type="MeshInstance3D" parent="FloorLights"]
+mesh = SubResource("Lamp")
+material_override = SubResource("Light")
+cast_shadow = 0
+position = Vector3(1.6786000000000005, 0.049, -2.9074204855851176)
+visible = false
+
+[node name="Hour12" type="MeshInstance3D" parent="FloorLights"]
+mesh = SubResource("Lamp")
+material_override = SubResource("Light")
+cast_shadow = 0
+position = Vector3(2.9074204855851167, 0.049, -1.6786000000000016)
+visible = false
+
+[node name="Orrery" instance=ExtResource("asset_9") parent="."]
+unique_name_in_owner = true
+position = Vector3(0, 7.24, -24.86)

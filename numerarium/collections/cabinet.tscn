@@ -1,0 +1,556 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://collections/cabinet.gd" id="controller"]
+
+[sub_resource type="SystemFont" id="SystemFont_2gvm3"]
+font_names = PackedStringArray("Segoe UI", "DejaVu Sans")
+font_weight = 650
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nu386"]
+albedo_color = Color(0.2901961, 0.14117648, 0.16078432, 1)
+roughness = 0.66
+
+[sub_resource type="BoxMesh" id="BoxMesh_cnhuc"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pmign"]
+albedo_color = Color(0.5372549, 0.2627451, 0.21960784, 1)
+roughness = 0.66
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v0dxj"]
+albedo_color = Color(0.5882353, 0.3764706, 0.18431373, 1)
+roughness = 0.66
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7ksm7"]
+shading_mode = 0
+albedo_color = Color(0.22098042, 0.10431374, 0.17843139, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xl8af"]
+albedo_color = Color(0.91764706, 0.7058824, 0.39607844, 1)
+metallic = 0.34
+roughness = 0.29
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ly7h8"]
+shading_mode = 0
+albedo_color = Color(1, 0.6862745, 0.89411765, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_mkj4u"]
+top_radius = 1.0
+bottom_radius = 1.0
+height = 1.0
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_rooax"]
+top_radius = 1.0
+bottom_radius = 1.0
+height = 1.0
+radial_segments = 48
+rings = 1
+
+[sub_resource type="SphereMesh" id="SphereMesh_i4jo2"]
+radius = 1.0
+height = 2.0
+radial_segments = 16
+rings = 8
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1uf66"]
+shading_mode = 0
+albedo_color = Color(1, 0.9019608, 0.68235296, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4y5s1"]
+albedo_color = Color(0.6313726, 0.29803923, 0.50980395, 1)
+roughness = 0.66
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pobsm"]
+shading_mode = 0
+albedo_color = Color(0.32831374, 0.15498039, 0.26509804, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g2ry2"]
+albedo_color = Color(0.91764706, 0.7058824, 0.39607844, 1)
+roughness = 0.66
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_giw4p"]
+shading_mode = 0
+albedo_color = Color(0.391451, 0.18478432, 0.31607845, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jfxvf"]
+shading_mode = 0
+albedo_color = Color(0.0627451, 0.07450981, 0.12941177, 1)
+
+[sub_resource type="Gradient" id="Gradient_65k5b"]
+offsets = PackedFloat32Array(0, 0.46, 1)
+colors = PackedColorArray(1, 0.6862745, 0.89411765, 0.41, 1, 0.6862745, 0.89411765, 0.1476, 1, 0.6862745, 0.89411765, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_a3cxp"]
+gradient = SubResource("Gradient_65k5b")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dgav4"]
+transparency = 1
+blend_mode = 1
+shading_mode = 0
+albedo_texture = SubResource("GradientTexture2D_a3cxp")
+
+[sub_resource type="QuadMesh" id="QuadMesh_7k01y"]
+
+[node name="Cabinet" type="Node3D" unique_id=680375966]
+script = ExtResource("controller")
+
+[node name="Pedestal" type="Node3D" parent="." unique_id=330003526]
+
+[node name="HighestValue" type="Label3D" parent="Pedestal" unique_id=666714625]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.86, 0.68)
+pixel_size = 0.0035849058
+modulate = Color(1, 0.9019608, 0.68235296, 1)
+text = "Awaiting first number"
+font = SubResource("SystemFont_2gvm3")
+font_size = 72
+outline_size = 0
+
+[node name="Base" type="MeshInstance3D" parent="Pedestal" unique_id=178351892]
+material_override = SubResource("StandardMaterial3D_nu386")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(4.54, 0, 0, 0, 1.53, 0, 0, 0, 0.61, 0, 0.765, 0)
+cast_shadow = 0
+
+[node name="Inset" type="Node3D" parent="Pedestal"]
+
+[node name="Inset1" type="MeshInstance3D" parent="Pedestal/Inset"]
+material_override = SubResource("StandardMaterial3D_pmign")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(4.1, 0, 0, 0, 0.97, 0, 0, 0, 0.41, 0, 0.86, 0.390001)
+cast_shadow = 0
+
+[node name="Inset2" type="MeshInstance3D" parent="Pedestal/Inset"]
+material_override = SubResource("StandardMaterial3D_pmign")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(4.66, 0, 0, 0, 0.15, 0, 0, 0, 1.12, 0, 0.14, 0.129999)
+cast_shadow = 0
+
+[node name="Inset3" type="MeshInstance3D" parent="Pedestal/Inset"]
+material_override = SubResource("StandardMaterial3D_pmign")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(4.66, 0, 0, 0, 0.15, 0, 0, 0, 1.12, 0, 0.32, 0.129999)
+cast_shadow = 0
+
+[node name="Inset4" type="MeshInstance3D" parent="Pedestal/Inset"]
+material_override = SubResource("StandardMaterial3D_pmign")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(4.66, 0, 0, 0, 0.15, 0, 0, 0, 1.12, 0, 1.455, 0.129999)
+cast_shadow = 0
+
+[node name="Trim" type="MeshInstance3D" parent="Pedestal" unique_id=1796935692]
+material_override = SubResource("StandardMaterial3D_v0dxj")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(3.92, 0, 0, 0, 0.79, 0, 0, 0, 0.054, 0, 0.86, 0.6)
+cast_shadow = 0
+
+[node name="Inlay" type="MeshInstance3D" parent="Pedestal" unique_id=17928831]
+unique_name_in_owner = true
+material_override = SubResource("StandardMaterial3D_7ksm7")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(3.83, 0, 0, 0, 0.71, 0, 0, 0, 0.045, 0, 0.86, 0.640001)
+cast_shadow = 0
+
+[node name="FootRails" type="Node3D" parent="Pedestal"]
+
+[node name="FootRails1" type="MeshInstance3D" parent="Pedestal/FootRails"]
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(4.66, 0, 0, 0, 0.033, 0, 0, 0, 0.043, 0, 0.2, 0.695)
+cast_shadow = 0
+
+[node name="FootRails2" type="MeshInstance3D" parent="Pedestal/FootRails"]
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(4.66, 0, 0, 0, 0.033, 0, 0, 0, 0.043, 0, 0.38, 0.695)
+cast_shadow = 0
+
+[node name="FootRails3" type="MeshInstance3D" parent="Pedestal/FootRails"]
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(4.66, 0, 0, 0, 0.033, 0, 0, 0, 0.043, 0, 1.515, 0.695)
+cast_shadow = 0
+
+[node name="Tacks" type="Node3D" parent="Pedestal"]
+
+[node name="Tacks1" type="MeshInstance3D" parent="Pedestal/Tacks"]
+material_override = SubResource("StandardMaterial3D_ly7h8")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.074246, -0.074246, 0, 0.074246, 0.074246, 0, 0, 0, 0.018, -1.52, 0.86, 0.690001)
+cast_shadow = 0
+
+[node name="Tacks2" type="MeshInstance3D" parent="Pedestal/Tacks"]
+material_override = SubResource("StandardMaterial3D_ly7h8")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.01365, 0, 0, 0, 0.2625, 0, 0, 0, 0.023, -1.52, 0.86, 0.690001)
+cast_shadow = 0
+
+[node name="Tacks3" type="MeshInstance3D" parent="Pedestal/Tacks"]
+material_override = SubResource("StandardMaterial3D_ly7h8")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.21, 0, 0, 0, 0.01365, 0, 0, 0, 0.023, -1.52, 0.86, 0.690001)
+cast_shadow = 0
+
+[node name="Tacks4" type="MeshInstance3D" parent="Pedestal/Tacks"]
+material_override = SubResource("StandardMaterial3D_ly7h8")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.074246, -0.074246, 0, 0.074246, 0.074246, 0, 0, 0, 0.018, 1.52, 0.86, 0.690001)
+cast_shadow = 0
+
+[node name="Tacks5" type="MeshInstance3D" parent="Pedestal/Tacks"]
+material_override = SubResource("StandardMaterial3D_ly7h8")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.01365, 0, 0, 0, 0.2625, 0, 0, 0, 0.023, 1.52, 0.86, 0.690001)
+cast_shadow = 0
+
+[node name="Tacks6" type="MeshInstance3D" parent="Pedestal/Tacks"]
+material_override = SubResource("StandardMaterial3D_ly7h8")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.21, 0, 0, 0, 0.01365, 0, 0, 0, 0.023, 1.52, 0.86, 0.690001)
+cast_shadow = 0
+
+[node name="StarInlay" type="Node3D" parent="Pedestal"]
+
+[node name="StarInlay1" type="MeshInstance3D" parent="Pedestal/StarInlay"]
+material_override = SubResource("StandardMaterial3D_nu386")
+mesh = SubResource("CylinderMesh_mkj4u")
+transform = Transform3D(0.108, 0, 0, 0, 1.22, 0, 0, 0, 0.108, -2.11, 0.84, 0.52)
+cast_shadow = 0
+
+[node name="StarInlay2" type="MeshInstance3D" parent="Pedestal/StarInlay"]
+material_override = SubResource("StandardMaterial3D_nu386")
+mesh = SubResource("CylinderMesh_mkj4u")
+transform = Transform3D(0.108, 0, 0, 0, 1.22, 0, 0, 0, 0.108, 2.11, 0.84, 0.52)
+cast_shadow = 0
+
+[node name="Columns" type="Node3D" parent="Pedestal"]
+
+[node name="Columns1" type="MeshInstance3D" parent="Pedestal/Columns"]
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("CylinderMesh_rooax")
+transform = Transform3D(0.16, 0, 0, 0, 0.105, 0, 0, 0, 0.16, -2.11, 0.37, 0.6)
+cast_shadow = 0
+
+[node name="Columns2" type="MeshInstance3D" parent="Pedestal/Columns"]
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("CylinderMesh_rooax")
+transform = Transform3D(0.16, 0, 0, 0, 0.105, 0, 0, 0, 0.16, -2.11, 1.45, 0.6)
+cast_shadow = 0
+
+[node name="Columns3" type="MeshInstance3D" parent="Pedestal/Columns"]
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("CylinderMesh_rooax")
+transform = Transform3D(0.16, 0, 0, 0, 0.105, 0, 0, 0, 0.16, 2.11, 0.37, 0.6)
+cast_shadow = 0
+
+[node name="Columns4" type="MeshInstance3D" parent="Pedestal/Columns"]
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("CylinderMesh_rooax")
+transform = Transform3D(0.16, 0, 0, 0, 0.105, 0, 0, 0, 0.16, 2.11, 1.45, 0.6)
+cast_shadow = 0
+
+[node name="Rails" type="Node3D" parent="." unique_id=1702986225]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 0.001, 0, 0, 0, 1, 0, 1.53, 0)
+visible = false
+
+[node name="Back" type="MeshInstance3D" parent="Rails" unique_id=930613529]
+material_override = SubResource("StandardMaterial3D_nu386")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(4.54, 0, 0, 0, 1, 0, 0, 0, 0.61, 0, 0.5, 0)
+cast_shadow = 0
+
+[node name="Posts" type="Node3D" parent="Rails"]
+
+[node name="Posts1" type="MeshInstance3D" parent="Rails/Posts"]
+material_override = SubResource("StandardMaterial3D_pmign")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.29, 0, 0, 0, 1, 0, 0, 0, 0.69, -2.11, 0.5, 0.290001)
+cast_shadow = 0
+
+[node name="Posts2" type="MeshInstance3D" parent="Rails/Posts"]
+material_override = SubResource("StandardMaterial3D_pmign")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.29, 0, 0, 0, 1, 0, 0, 0, 0.69, 2.11, 0.5, 0.290001)
+cast_shadow = 0
+
+[node name="Sides" type="Node3D" parent="Rails"]
+
+[node name="Sides1" type="MeshInstance3D" parent="Rails/Sides"]
+material_override = SubResource("StandardMaterial3D_nu386")
+mesh = SubResource("CylinderMesh_mkj4u")
+transform = Transform3D(0.097, 0, 0, 0, 1, 0, 0, 0, 0.097, -2.11, 0.5, 0.630001)
+cast_shadow = 0
+
+[node name="Sides2" type="MeshInstance3D" parent="Rails/Sides"]
+material_override = SubResource("StandardMaterial3D_nu386")
+mesh = SubResource("CylinderMesh_mkj4u")
+transform = Transform3D(0.097, 0, 0, 0, 1, 0, 0, 0, 0.097, 2.11, 0.5, 0.630001)
+cast_shadow = 0
+
+[node name="Brass" type="Node3D" parent="Rails"]
+
+[node name="Brass1" type="MeshInstance3D" parent="Rails/Brass"]
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.028, 0, 0, 0, 1, 0, 0, 0, 0.045, -2.183, 0.5, 0.700001)
+cast_shadow = 0
+
+[node name="Brass2" type="MeshInstance3D" parent="Rails/Brass"]
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.028, 0, 0, 0, 1, 0, 0, 0, 0.045, -2.037, 0.5, 0.700001)
+cast_shadow = 0
+
+[node name="Brass3" type="MeshInstance3D" parent="Rails/Brass"]
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.028, 0, 0, 0, 1, 0, 0, 0, 0.045, 2.037, 0.5, 0.700001)
+cast_shadow = 0
+
+[node name="Brass4" type="MeshInstance3D" parent="Rails/Brass"]
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.028, 0, 0, 0, 1, 0, 0, 0, 0.045, 2.183, 0.5, 0.700001)
+cast_shadow = 0
+
+[node name="Crown" type="Node3D" parent="." unique_id=1978910098]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.33, 0)
+
+[node name="Marquee" type="Node3D" parent="Crown" unique_id=2121451357]
+
+[node name="FamilyTitle" type="Label3D" parent="Crown/Marquee" unique_id=1707100172]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.602, 0.712)
+pixel_size = 0.006566038
+modulate = Color(1, 0.9529412, 0.85882354, 1)
+text = "Fibonacci"
+font = SubResource("SystemFont_2gvm3")
+font_size = 72
+outline_size = 0
+
+[node name="Rule" type="Label3D" parent="Crown/Marquee" unique_id=1713182444]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.268, 0.715)
+pixel_size = 0.0032075471
+modulate = Color(1, 0.6862745, 0.89411765, 1)
+text = "Add the last two"
+font = SubResource("SystemFont_2gvm3")
+font_size = 72
+outline_size = 0
+
+[node name="Emblem" type="Label3D" parent="Crown/Marquee" unique_id=703425399]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.345, 0.692)
+pixel_size = 0.0067924527
+modulate = Color(1, 0.6862745, 0.89411765, 1)
+text = "φ"
+font = SubResource("SystemFont_2gvm3")
+font_size = 72
+outline_size = 0
+
+[node name="Casing" type="MeshInstance3D" parent="Crown/Marquee" unique_id=1462885893]
+material_override = SubResource("StandardMaterial3D_nu386")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(4.54, 0, 0, 0, 1.08, 0, 0, 0, 0.61, 0, 3.4, 0)
+cast_shadow = 0
+
+[node name="VerticalEdges" type="Node3D" parent="Crown/Marquee"]
+
+[node name="VerticalEdges1" type="MeshInstance3D" parent="Crown/Marquee/VerticalEdges"]
+material_override = SubResource("StandardMaterial3D_pmign")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.29, 0, 0, 0, 1.08, 0, 0, 0, 0.71, -2.11, 3.4, 0.27)
+cast_shadow = 0
+
+[node name="VerticalEdges2" type="MeshInstance3D" parent="Crown/Marquee/VerticalEdges"]
+material_override = SubResource("StandardMaterial3D_pmign")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.29, 0, 0, 0, 1.08, 0, 0, 0, 0.71, 2.11, 3.4, 0.27)
+cast_shadow = 0
+
+[node name="VerticalEdges3" type="MeshInstance3D" parent="Crown/Marquee/VerticalEdges"]
+material_override = SubResource("StandardMaterial3D_pmign")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(4.66, 0, 0, 0, 0.16, 0, 0, 0, 1.12, 0, 2.91, 0.129999)
+cast_shadow = 0
+
+[node name="VerticalEdges4" type="MeshInstance3D" parent="Crown/Marquee/VerticalEdges"]
+material_override = SubResource("StandardMaterial3D_pmign")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(4.66, 0, 0, 0, 0.16, 0, 0, 0, 1.12, 0, 3.98, 0.129999)
+cast_shadow = 0
+
+[node name="CapTrim" type="Node3D" parent="Crown/Marquee"]
+
+[node name="CapTrim1" type="MeshInstance3D" parent="Crown/Marquee/CapTrim"]
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("CylinderMesh_rooax")
+transform = Transform3D(0.16, 0, 0, 0, 0.105, 0, 0, 0, 0.16, -2.11, 2.88, 0.6)
+cast_shadow = 0
+
+[node name="CapTrim2" type="MeshInstance3D" parent="Crown/Marquee/CapTrim"]
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("CylinderMesh_rooax")
+transform = Transform3D(0.16, 0, 0, 0, 0.105, 0, 0, 0, 0.16, 2.11, 2.88, 0.6)
+cast_shadow = 0
+
+[node name="CapTrim3" type="MeshInstance3D" parent="Crown/Marquee/CapTrim"]
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("CylinderMesh_rooax")
+transform = Transform3D(0.47, 0, 0, 0, 0, -0.47, 0, 0.28, 0, 0, 4.335, 0.450001)
+cast_shadow = 0
+
+[node name="Finials" type="Node3D" parent="Crown/Marquee"]
+
+[node name="Finials1" type="MeshInstance3D" parent="Crown/Marquee/Finials"]
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("SphereMesh_i4jo2")
+transform = Transform3D(0.11, 0, 0, 0, 0.23, 0, 0, 0, 0.11, -2.11, 4.14, 0.26)
+cast_shadow = 0
+
+[node name="Finials2" type="MeshInstance3D" parent="Crown/Marquee/Finials"]
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("SphereMesh_i4jo2")
+transform = Transform3D(0.11, 0, 0, 0, 0.23, 0, 0, 0, 0.11, 2.11, 4.14, 0.26)
+cast_shadow = 0
+
+[node name="Stars" type="Node3D" parent="Crown/Marquee"]
+
+[node name="Stars1" type="MeshInstance3D" parent="Crown/Marquee/Stars"]
+material_override = SubResource("StandardMaterial3D_1uf66")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.077782, -0.077782, 0, 0.077782, 0.077782, 0, 0, 0, 0.018, -2.11, 3.48, 0.66)
+cast_shadow = 0
+
+[node name="Stars2" type="MeshInstance3D" parent="Crown/Marquee/Stars"]
+material_override = SubResource("StandardMaterial3D_1uf66")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.0143, 0, 0, 0, 0.275, 0, 0, 0, 0.023, -2.11, 3.48, 0.66)
+cast_shadow = 0
+
+[node name="Stars3" type="MeshInstance3D" parent="Crown/Marquee/Stars"]
+material_override = SubResource("StandardMaterial3D_1uf66")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.22, 0, 0, 0, 0.0143, 0, 0, 0, 0.023, -2.11, 3.48, 0.66)
+cast_shadow = 0
+
+[node name="Stars4" type="MeshInstance3D" parent="Crown/Marquee/Stars"]
+material_override = SubResource("StandardMaterial3D_1uf66")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.077782, -0.077782, 0, 0.077782, 0.077782, 0, 0, 0, 0.018, 2.11, 3.48, 0.66)
+cast_shadow = 0
+
+[node name="Stars5" type="MeshInstance3D" parent="Crown/Marquee/Stars"]
+material_override = SubResource("StandardMaterial3D_1uf66")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.0143, 0, 0, 0, 0.275, 0, 0, 0, 0.023, 2.11, 3.48, 0.66)
+cast_shadow = 0
+
+[node name="Stars6" type="MeshInstance3D" parent="Crown/Marquee/Stars"]
+material_override = SubResource("StandardMaterial3D_1uf66")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(0.22, 0, 0, 0, 0.0143, 0, 0, 0, 0.023, 2.11, 3.48, 0.66)
+cast_shadow = 0
+
+[node name="RimTrim" type="Node3D" parent="Crown/Marquee"]
+
+[node name="RimTrim1" type="MeshInstance3D" parent="Crown/Marquee/RimTrim"]
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(4.66, 0, 0, 0, 0.045, 0, 0, 0, 0.043, 0, 2.982, 0.695)
+cast_shadow = 0
+
+[node name="RimTrim2" type="MeshInstance3D" parent="Crown/Marquee/RimTrim"]
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(4.66, 0, 0, 0, 0.045, 0, 0, 0, 0.043, 0, 4.052, 0.695)
+cast_shadow = 0
+
+[node name="Frame" type="MeshInstance3D" parent="Crown/Marquee" unique_id=807521371]
+unique_name_in_owner = true
+material_override = SubResource("StandardMaterial3D_4y5s1")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(4, 0, 0, 0, 0.91, 0, 0, 0, 0.4, 0, 3.41, 0.43)
+cast_shadow = 0
+
+[node name="Enamel" type="MeshInstance3D" parent="Crown/Marquee" unique_id=791457648]
+unique_name_in_owner = true
+material_override = SubResource("StandardMaterial3D_pobsm")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(3.86, 0, 0, 0, 0.8, 0, 0, 0, 0.048, 0, 3.41, 0.65)
+cast_shadow = 0
+
+[node name="TitleBars" type="Node3D" parent="Crown/Marquee"]
+
+[node name="TitleBars1" type="MeshInstance3D" parent="Crown/Marquee/TitleBars"]
+material_override = SubResource("StandardMaterial3D_g2ry2")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(3.84, 0, 0, 0, 0.026, 0, 0, 0, 0.03, 0, 3.02, 0.701)
+cast_shadow = 0
+
+[node name="TitleBars2" type="MeshInstance3D" parent="Crown/Marquee/TitleBars"]
+material_override = SubResource("StandardMaterial3D_g2ry2")
+mesh = SubResource("BoxMesh_cnhuc")
+transform = Transform3D(3.84, 0, 0, 0, 0.026, 0, 0, 0, 0.03, 0, 3.81, 0.701)
+cast_shadow = 0
+
+[node name="Crest" type="MeshInstance3D" parent="Crown/Marquee" unique_id=373461299]
+unique_name_in_owner = true
+material_override = SubResource("StandardMaterial3D_giw4p")
+mesh = SubResource("CylinderMesh_rooax")
+transform = Transform3D(0.413, 0, 0, 0, 0, -0.413, 0, 0.09, 0, 0, 4.335, 0.620001)
+cast_shadow = 0
+
+[node name="Progress" type="Node3D" parent="Crown" unique_id=1202153761]
+transform = Transform3D(1, 0, 0, 0, 0.84, 0, 0, 0, 1, 0, 3.015, 0.784)
+
+[node name="Bezel" type="MeshInstance3D" parent="Crown/Progress" unique_id=1599127968]
+transform = Transform3D(1.18, 0, 0, 0, 0.33, 0, 0, 0, 0.082, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_xl8af")
+mesh = SubResource("BoxMesh_cnhuc")
+
+[node name="Background" type="MeshInstance3D" parent="Crown/Progress" unique_id=29702670]
+transform = Transform3D(1.135, 0, 0, 0, 0.28, 0, 0, 0, 0.032, 0, 0, 0.042)
+material_override = SubResource("StandardMaterial3D_jfxvf")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_cnhuc")
+
+[node name="Count" type="Label3D" parent="Crown/Progress" unique_id=1718115657]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.068)
+pixel_size = 0.0033962263
+modulate = Color(1, 0.9529412, 0.85882354, 1)
+font = SubResource("SystemFont_2gvm3")
+font_size = 72
+outline_size = 0
+
+[node name="Rim" type="MeshInstance3D" parent="Crown" unique_id=696353170]
+unique_name_in_owner = true
+transform = Transform3D(4.54, 0, 0, 0, 0.06, 0, 0, 0, 0.05, 0, 3.945, 0.743)
+material_override = SubResource("StandardMaterial3D_ly7h8")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_cnhuc")
+
+[node name="Glow" type="MeshInstance3D" parent="Crown" unique_id=405045905]
+unique_name_in_owner = true
+transform = Transform3D(2.4, 0, 0, 0, 2.4, 0, 0, 0, 1, 0, 4.2, 0.78)
+material_override = SubResource("StandardMaterial3D_dgav4")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_7k01y")
+
+[node name="Warmth" type="OmniLight3D" parent="Crown" unique_id=667999361]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9, 1.18)
+light_color = Color(1, 0.6862745, 0.89411765, 1)
+light_energy = 0.8
+omni_range = 4.2
+
+[node name="Rows" type="Node3D" parent="." unique_id=2079431465]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.53, 0)

@@ -1,0 +1,136 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2j72n"]
+albedo_color = Color(0.20784314, 0.4627451, 0.44705883, 1)
+roughness = 0.66
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_er2e7"]
+top_radius = 1.33
+bottom_radius = 1.0
+height = 1.0
+radial_segments = 12
+rings = 1
+
+[sub_resource type="MultiMesh" id="MultiMesh_b4707"]
+transform_format = 1
+instance_count = 1
+mesh = SubResource("CylinderMesh_er2e7")
+buffer = PackedFloat32Array(0.46, 0, 0, 0, 0, 0.91, 0, 0.47, 0, 0, 0.46, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xl8af"]
+albedo_color = Color(0.91764706, 0.7058824, 0.39607844, 1)
+metallic = 0.34
+roughness = 0.29
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_b3wof"]
+top_radius = 1.01
+bottom_radius = 1.0
+height = 1.0
+radial_segments = 12
+rings = 1
+
+[sub_resource type="MultiMesh" id="MultiMesh_55blc"]
+transform_format = 1
+instance_count = 1
+mesh = SubResource("CylinderMesh_b3wof")
+buffer = PackedFloat32Array(0.63, 0, 0, 0, 0, 0.13, 0, 0.89, 0, 0, 0.63, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nu386"]
+albedo_color = Color(0.2901961, 0.14117648, 0.16078432, 1)
+roughness = 0.66
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_rooax"]
+top_radius = 1.0
+bottom_radius = 1.0
+height = 1.0
+radial_segments = 48
+rings = 1
+
+[sub_resource type="MultiMesh" id="MultiMesh_rpvgb"]
+transform_format = 1
+instance_count = 1
+mesh = SubResource("CylinderMesh_rooax")
+buffer = PackedFloat32Array(0.54, 0, 0, 0, 0, 0.07, 0, 0.95, 0, 0, 0.54, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vmnwx"]
+albedo_color = Color(0.25882354, 0.4509804, 0.2784314, 1)
+roughness = 0.66
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_d8rky"]
+top_radius = 1.0
+bottom_radius = 1.0
+height = 1.0
+radial_segments = 8
+rings = 1
+
+[sub_resource type="MultiMesh" id="MultiMesh_1mukx"]
+transform_format = 1
+instance_count = 18
+mesh = SubResource("CylinderMesh_d8rky")
+buffer = PackedFloat32Array(0, 0.29851148, 0.029069148, 0.14925574, -0.029327745, 0.22000003, -0.017138245, 1.01, -0.025707657, -0.25097987, 0.019551609, -0.12548994, 0, -0.055109557, 0.03887149, -0.027554777, 0.026301695, 0.5, 0.002335765, 1.15, -0.028796198, 0.4566869, 0.0021334267, 0.22834346, 0, -0.3128891, 0.036790747, -0.15644455, -0.018753938, 0.78, 0.011345597, 1.29, -0.03419488, -0.42778543, -0.006222412, -0.21389271, 0, 0.5894613, 0.03412882, 0.29473066, 0.0040965523, 1.0600001, -0.018769484, 1.4300001, -0.038784254, 0.11196156, -0.0019825099, 0.05598078, 0, -0.32962117, 0.037896607, -0.16481058, 0.0059946273, 1.34, 0.0091017885, 1.5699999, -0.038536534, 0.20844635, 0.0014158468, 0.10422317, 0, 0.1161726, 0.038907096, 0.0580863, -0.010332227, 1.62, -0.0025942568, 1.71, -0.03760645, -0.4450887, 0.00071276195, -0.22254434, 0, 0.25236297, 0.035026226, 0.12618148, 0.03526816, 0.22000003, -0.007321373, 1.01, -0.016648026, 0.46606103, -0.01551003, 0.23303053, 0, -0.5689868, 0.026716253, -0.2844934, -0.013879285, 0.5, 0.026551927, 1.15, -0.03644675, -0.19040498, -0.010111238, -0.09520249, 0, 0.3547129, 0.035628047, 0.17735645, -0.007935787, 0.78, -0.015531368, 1.29, -0.038184073, -0.1621072, 0.0032278802, -0.0810536, 0, -0.17511465, 0.03854955, -0.08755732, 0.01452439, 1.0600001, 0.005485193, 1.4300001, -0.036194503, 0.4253644, 0.0022011376, 0.2126822, 0, -0.18722941, 0.038669407, -0.093614705, -0.013534011, 1.34, 0.004752353, 1.5699999, -0.036576368, -0.4958277, -0.0017584687, -0.24791385, 0, 0.5381242, 0.03705964, 0.2690621, 0.0063045616, 1.62, -0.0119886035, 1.71, -0.038487043, 0.26537216, -0.001963853, 0.13268608, 0, -0.3733286, 0.021533744, -0.1866643, 0.017794838, 0.22000003, 0.028934056, 1.01, -0.034703657, 0.11280843, 0.014836386, 0.05640421, 0, 0.23085962, 0.036679503, 0.11542981, -0.02428391, 0.5, -0.010369504, 1.15, -0.030517073, -0.39787415, 0.008251514, -0.19893707, 0, 0.11867757, 0.038689934, 0.059338786, 0.021533405, 0.78, -0.0040921, 1.29, -0.03251634, 0.51654196, -0.002709925, 0.25827098, 0, -0.497437, 0.035599418, -0.2487185, -0.011768283, 1.0600001, 0.015184951, 1.4300001, -0.03718209, -0.33549437, -0.0048060995, -0.16774718, 0, 0.38512838, 0.037485607, 0.19256419, -0.001786595, 1.34, -0.010751101, 1.5699999, -0.038959056, -0.061450087, 0.00049302686, -0.030725043, 0, -0.28238976, 0.038447782, -0.14119488, 0.008530115, 1.62, 0.006381396, 1.71, -0.03805571, 0.36311987, 0.0014303776, 0.18155994)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s8q4g"]
+albedo_color = Color(0.38039216, 0.64705884, 0.4392157, 1)
+roughness = 0.66
+
+[sub_resource type="SphereMesh" id="SphereMesh_i4jo2"]
+radius = 1.0
+height = 2.0
+radial_segments = 16
+rings = 8
+
+[sub_resource type="MultiMesh" id="MultiMesh_kayl4"]
+transform_format = 1
+instance_count = 6
+mesh = SubResource("SphereMesh_i4jo2")
+buffer = PackedFloat32Array(0.12090853, 0.19081871, 0.06113612, 0.29851148, -0.0862966, 0.4563429, 0, 1.12, -0.101656415, -0.16043487, 0.072714336, -0.25097987, 0.15519035, 0.2449225, -0.017727075, 0.5894613, -0.0862966, 0.4563429, 0, 1.96, 0.029476367, 0.046519816, 0.093331404, 0.11196156, 0.07521598, 0.118706405, -0.083539255, 0.25236297, -0.0862966, 0.4563429, 0, 1.12, 0.13890807, 0.21922572, 0.04523486, 0.46606106, -0.06013445, -0.094904624, -0.08784705, -0.17511465, -0.0862966, 0.4563429, 0, 1.96, 0.14607103, 0.23053034, -0.036164835, 0.4253644, -0.15121233, -0.23864439, -0.027478946, -0.3733286, -0.0862966, 0.4563429, 0, 1.12, 0.04569166, 0.07211091, -0.09093903, 0.11280842, -0.13096274, -0.20668633, 0.05311982, -0.497437, -0.0862966, 0.4563429, 0, 1.96, -0.088327006, -0.1393983, -0.07876093, -0.33549437)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_web2p"]
+albedo_color = Color(0.19607843, 0.39215687, 0.33333334, 1)
+roughness = 0.66
+
+[sub_resource type="MultiMesh" id="MultiMesh_4wjfm"]
+transform_format = 1
+instance_count = 6
+mesh = SubResource("SphereMesh_i4jo2")
+buffer = PackedFloat32Array(-0.012367671, -0.051033538, -0.09431578, -0.055109553, -0.14745449, 0.29823038, 0, 1.4, 0.10249008, 0.42291158, -0.011381263, 0.4566869, -0.08725131, -0.36003083, -0.05077528, -0.32962117, -0.14745449, 0.29823038, 0, 2.24, 0.05517595, 0.22767615, -0.08029241, 0.20844634, -0.097897604, -0.40396133, 0.03014741, -0.5689868, -0.14745449, 0.29823038, 0, 1.4, -0.032760274, -0.13518086, -0.09008959, -0.19040498, -0.036468472, -0.15048225, 0.08887483, -0.18722941, -0.14745449, 0.29823038, 0, 2.24, -0.09657758, -0.3985144, -0.033559855, -0.4958277, 0.05180969, 0.21378574, 0.082169674, 0.23085962, -0.14745449, 0.29823038, 0, 1.4, -0.08929128, -0.3684485, 0.047677506, -0.39787415, 0.10194405, 0.42065844, 0.014968812, 0.38512838, -0.14745449, 0.29823038, 0, 2.24, -0.01626615, -0.06712009, 0.0938133, -0.061450087)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lwv3x"]
+albedo_color = Color(0.2901961, 0.58431375, 0.38431373, 1)
+roughness = 0.66
+
+[sub_resource type="MultiMesh" id="MultiMesh_ablmd"]
+transform_format = 1
+instance_count = 6
+mesh = SubResource("SphereMesh_i4jo2")
+buffer = PackedFloat32Array(-0.015963623, -0.3035023, 0.076678455, -0.3128891, -0.17795733, 0.07811726, 0, 1.68, -0.02182559, -0.41495064, -0.05608399, -0.42778543, 0.0068290974, 0.1298356, 0.091920465, 0.1161726, -0.17795733, 0.07811726, 0, 2.52, -0.02616404, -0.4974338, 0.023992237, -0.44508868, 0.024593957, 0.46758315, 0.039487742, 0.3547129, -0.17795733, 0.07811726, 0, 1.68, -0.011239704, -0.21369056, 0.08640438, -0.1621072, 0.024251983, 0.46108156, -0.042017333, 0.5381242, -0.17795733, 0.07811726, 0, 2.52, 0.011959721, 0.22737962, 0.085202955, 0.26537216, 0.0060549523, 0.11511745, -0.092587695, 0.11867757, -0.17795733, 0.07811726, 0, 1.68, 0.026353959, 0.5010446, 0.021272479, 0.51654196, -0.01659991, -0.31559944, -0.07499231, -0.28238976, -0.17795733, 0.07811726, 0, 2.52, 0.021345647, 0.4058259, -0.058319412, 0.36311987)
+
+[node name="Planter" type="Node3D" unique_id=1884992105]
+
+[node name="CylinderDetails1" type="MultiMeshInstance3D" parent="." unique_id=2114778084]
+material_override = SubResource("StandardMaterial3D_2j72n")
+multimesh = SubResource("MultiMesh_b4707")
+
+[node name="CylinderDetails2" type="MultiMeshInstance3D" parent="." unique_id=2108796253]
+material_override = SubResource("StandardMaterial3D_xl8af")
+multimesh = SubResource("MultiMesh_55blc")
+
+[node name="CylinderDetails3" type="MultiMeshInstance3D" parent="." unique_id=1950396185]
+material_override = SubResource("StandardMaterial3D_nu386")
+multimesh = SubResource("MultiMesh_rpvgb")
+
+[node name="CylinderDetails4" type="MultiMeshInstance3D" parent="." unique_id=996183959]
+material_override = SubResource("StandardMaterial3D_vmnwx")
+multimesh = SubResource("MultiMesh_1mukx")
+
+[node name="SphereDetails5" type="MultiMeshInstance3D" parent="." unique_id=1750272491]
+material_override = SubResource("StandardMaterial3D_s8q4g")
+multimesh = SubResource("MultiMesh_kayl4")
+
+[node name="SphereDetails6" type="MultiMeshInstance3D" parent="." unique_id=959127104]
+material_override = SubResource("StandardMaterial3D_web2p")
+multimesh = SubResource("MultiMesh_4wjfm")
+
+[node name="SphereDetails7" type="MultiMeshInstance3D" parent="." unique_id=1646382042]
+material_override = SubResource("StandardMaterial3D_lwv3x")
+multimesh = SubResource("MultiMesh_ablmd")

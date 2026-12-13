@@ -1,0 +1,80 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://collections/number_tile.gd" id="asset_1"]
+
+[sub_resource type="BoxMesh" id="Panel"]
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="Binding"]
+albedo_color = Color(0.20392156862745098, 0.47058823529411764, 0.5019607843137255, 1)
+
+[sub_resource type="StandardMaterial3D" id="Gilt"]
+albedo_color = Color(0.9176470588235294, 0.7058823529411765, 0.396078431372549, 1)
+
+[sub_resource type="StandardMaterial3D" id="Enamel"]
+albedo_color = Color(1, 0.9411764705882353, 0.792156862745098, 1)
+shading_mode = 0
+
+[sub_resource type="SystemFont" id="Figures"]
+font_names = PackedStringArray("Segoe UI", "DejaVu Sans")
+font_weight = 700
+
+[node name="NumberTile" type="Node3D"]
+script = ExtResource("asset_1")
+
+[node name="Binding" type="MeshInstance3D" parent="."]
+unique_name_in_owner = true
+mesh = SubResource("Panel")
+material_override = SubResource("Binding")
+cast_shadow = 0
+position = Vector3(0, 0, -0.045)
+scale = Vector3(0.94, 1.05, 0.17)
+
+[node name="Gilding" type="MeshInstance3D" parent="."]
+mesh = SubResource("Panel")
+material_override = SubResource("Gilt")
+cast_shadow = 0
+position = Vector3(0, 0, 0.045)
+scale = Vector3(0.875, 1.1, 0.138)
+
+[node name="Face" type="MeshInstance3D" parent="."]
+mesh = SubResource("Panel")
+material_override = SubResource("Enamel")
+cast_shadow = 0
+position = Vector3(0, 0, 0.131)
+scale = Vector3(0.794, 0.95, 0.044)
+
+[node name="Seal" type="MeshInstance3D" parent="."]
+unique_name_in_owner = true
+mesh = SubResource("Panel")
+material_override = SubResource("Binding")
+cast_shadow = 0
+position = Vector3(0, 0.325, 0.167)
+rotation = Vector3(0, 0, 0.7854)
+scale = Vector3(0.067, 0.067, 0.017)
+
+[node name="Line" type="MeshInstance3D" parent="."]
+unique_name_in_owner = true
+mesh = SubResource("Panel")
+material_override = SubResource("Binding")
+cast_shadow = 0
+position = Vector3(0, -0.31, 0.17)
+scale = Vector3(0.27, 0.025, 0.02)
+
+[node name="BackSeal" type="MeshInstance3D" parent="."]
+mesh = SubResource("Panel")
+material_override = SubResource("Gilt")
+cast_shadow = 0
+position = Vector3(0, 0, -0.137)
+rotation = Vector3(0, 0, 0.7854)
+scale = Vector3(0.3, 0.3, 0.029)
+
+[node name="Numeral" type="Label3D" parent="."]
+unique_name_in_owner = true
+text = "36"
+font_size = 72
+outline_size = 0
+pixel_size = 0.007924528301886792
+position = Vector3(0, 0.018, 0.175)
+font = SubResource("Figures")
+modulate = Color(0.055, 0.075, 0.13, 1)

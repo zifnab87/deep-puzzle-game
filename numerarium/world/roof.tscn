@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oljl7"]
+albedo_color = Color(0.07058824, 0.1882353, 0.25490198, 1)
+roughness = 0.66
+
+[sub_resource type="BoxMesh" id="BoxMesh_cnhuc"]
+
+[sub_resource type="MultiMesh" id="MultiMesh_fg504"]
+transform_format = 1
+instance_count = 1
+mesh = SubResource("BoxMesh_cnhuc")
+buffer = PackedFloat32Array(20, 0, 0, 0, 0, 0.2, 0, 11.1, 0, 0, 20, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nu386"]
+albedo_color = Color(0.2901961, 0.14117648, 0.16078432, 1)
+roughness = 0.66
+
+[sub_resource type="MultiMesh" id="MultiMesh_m3oh5"]
+transform_format = 1
+instance_count = 10
+mesh = SubResource("BoxMesh_cnhuc")
+buffer = PackedFloat32Array(0.32, 0, 0, -8, 0, 0.28, 0, 10.88, 0, 0, 19, 0, 19, 0, 0, 0, 0, 0.28, 0, 10.88, 0, 0, 0.32, -8, 0.32, 0, 0, -4, 0, 0.28, 0, 10.88, 0, 0, 19, 0, 19, 0, 0, 0, 0, 0.28, 0, 10.88, 0, 0, 0.32, -4, 0.32, 0, 0, 0, 0, 0.28, 0, 10.88, 0, 0, 19, 0, 19, 0, 0, 0, 0, 0.28, 0, 10.88, 0, 0, 0.32, 0, 0.32, 0, 0, 4, 0, 0.28, 0, 10.88, 0, 0, 19, 0, 19, 0, 0, 0, 0, 0.28, 0, 10.88, 0, 0, 0.32, 4, 0.32, 0, 0, 8, 0, 0.28, 0, 10.88, 0, 0, 19, 0, 19, 0, 0, 0, 0, 0.28, 0, 10.88, 0, 0, 0.32, 8)
+
+[node name="Roof" type="Node3D" unique_id=271816255]
+
+[node name="BoxDetails1" type="MultiMeshInstance3D" parent="." unique_id=563728539]
+material_override = SubResource("StandardMaterial3D_oljl7")
+multimesh = SubResource("MultiMesh_fg504")
+
+[node name="BoxDetails2" type="MultiMeshInstance3D" parent="." unique_id=714024239]
+material_override = SubResource("StandardMaterial3D_nu386")
+multimesh = SubResource("MultiMesh_m3oh5")

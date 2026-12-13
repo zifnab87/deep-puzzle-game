@@ -1,0 +1,291 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://ui/menu.gd" id="asset_1"]
+
+[sub_resource type="SystemFont" id="Serif"]
+font_names = PackedStringArray("Georgia", "DejaVu Serif")
+font_weight = 700
+
+[sub_resource type="SystemFont" id="Sans"]
+font_names = PackedStringArray("Segoe UI", "DejaVu Sans")
+font_weight = 600
+
+[sub_resource type="StyleBoxFlat" id="Panel"]
+bg_color = Color(0.043137254901960784, 0.12549019607843137, 0.17254901960784313, 0.9764705882352941)
+border_color = Color(0.7058823529411765, 0.5843137254901961, 0.38823529411764707, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_left = 20
+corner_radius_bottom_right = 20
+
+[sub_resource type="StyleBoxFlat" id="Button"]
+bg_color = Color(0.09803921568627451, 0.21568627450980393, 0.2823529411764706, 1)
+border_color = Color(0.25098039215686274, 0.34901960784313724, 0.40784313725490196, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="Hover"]
+bg_color = Color(0.17254901960784313, 0.34509803921568627, 0.3803921568627451, 1)
+border_color = Color(0.5019607843137255, 0.8901960784313725, 0.788235294117647, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="Focus"]
+bg_color = Color(0, 0, 0, 0)
+border_color = Color(1, 0.8980392156862745, 0.6549019607843137, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="Primary"]
+bg_color = Color(0.13725490196078433, 0.3803921568627451, 0.3333333333333333, 1)
+border_color = Color(0.5333333333333333, 0.9058823529411765, 0.8117647058823529, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="Press"]
+bg_color = Color(0.054901960784313725, 0.1568627450980392, 0.17254901960784313, 1)
+border_color = Color(0.8274509803921568, 0.7019607843137254, 0.45098039215686275, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[node name="Menu" type="Control"]
+offset_right = 1440.0
+offset_bottom = 810.0
+script = ExtResource("asset_1")
+
+[node name="Shade" type="ColorRect" parent="."]
+offset_right = 1440.0
+offset_bottom = 810.0
+color = Color(0.01568627450980392, 0.07058823529411765, 0.12156862745098039, 0.3215686274509804)
+mouse_filter = 2
+
+[node name="Folio" type="Panel" parent="."]
+unique_name_in_owner = true
+offset_left = 68.0
+offset_right = 558.0
+offset_top = 65.0
+offset_bottom = 745.0
+theme_override_styles/panel = SubResource("Panel")
+
+[node name="Kicker" type="Label" parent="Folio"]
+unique_name_in_owner = true
+offset_left = 24.0
+offset_right = 466.0
+offset_top = 29.0
+offset_bottom = 56.0
+theme_override_fonts/font = SubResource("Sans")
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.5019607843137255, 0.9019607843137255, 0.796078431372549, 1)
+text = "✦      T H E    N U M B E R    L I B R A R Y      ✦"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Heading" type="Label" parent="Folio"]
+unique_name_in_owner = true
+offset_left = 24.0
+offset_right = 466.0
+offset_top = 59.0
+offset_bottom = 139.0
+theme_override_fonts/font = SubResource("Serif")
+theme_override_font_sizes/font_size = 52
+theme_override_colors/font_color = Color(1, 0.8862745098039215, 0.6392156862745098, 1)
+text = "Numerarium"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Summary" type="Label" parent="Folio"]
+unique_name_in_owner = true
+offset_left = 24.0
+offset_right = 466.0
+offset_top = 139.0
+offset_bottom = 197.0
+theme_override_fonts/font = SubResource("Sans")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(0.8862745098039215, 0.9098039215686274, 0.8666666666666667, 1)
+text = "Great Hall    ·    0 of 3,000 filed"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Continue" type="Button" parent="Folio"]
+unique_name_in_owner = true
+offset_left = 38.0
+offset_right = 452.0
+offset_top = 216.0
+offset_bottom = 267.0
+theme_override_fonts/font = SubResource("Sans")
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(1, 0.9372549019607843, 0.8196078431372549, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(0.5411764705882353, 0.615686274509804, 0.6352941176470588, 1)
+theme_override_styles/normal = SubResource("Primary")
+theme_override_styles/pressed = SubResource("Press")
+theme_override_styles/hover = SubResource("Hover")
+theme_override_styles/focus = SubResource("Focus")
+theme_override_styles/disabled = SubResource("Button")
+mouse_default_cursor_shape = 2
+text = "Enter the hall"
+
+[node name="Save" type="Button" parent="Folio"]
+unique_name_in_owner = true
+offset_left = 38.0
+offset_right = 452.0
+offset_top = 277.0
+offset_bottom = 328.0
+theme_override_fonts/font = SubResource("Sans")
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(1, 0.9372549019607843, 0.8196078431372549, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(0.5411764705882353, 0.615686274509804, 0.6352941176470588, 1)
+theme_override_styles/normal = SubResource("Button")
+theme_override_styles/pressed = SubResource("Press")
+theme_override_styles/hover = SubResource("Hover")
+theme_override_styles/focus = SubResource("Focus")
+theme_override_styles/disabled = SubResource("Button")
+mouse_default_cursor_shape = 2
+text = "Save game"
+
+[node name="Load" type="Button" parent="Folio"]
+unique_name_in_owner = true
+offset_left = 38.0
+offset_right = 452.0
+offset_top = 338.0
+offset_bottom = 389.0
+theme_override_fonts/font = SubResource("Sans")
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(1, 0.9372549019607843, 0.8196078431372549, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(0.5411764705882353, 0.615686274509804, 0.6352941176470588, 1)
+theme_override_styles/normal = SubResource("Button")
+theme_override_styles/pressed = SubResource("Press")
+theme_override_styles/hover = SubResource("Hover")
+theme_override_styles/focus = SubResource("Focus")
+theme_override_styles/disabled = SubResource("Button")
+mouse_default_cursor_shape = 2
+text = "Load game"
+
+[node name="Controls" type="Button" parent="Folio"]
+unique_name_in_owner = true
+offset_left = 38.0
+offset_right = 452.0
+offset_top = 399.0
+offset_bottom = 450.0
+theme_override_fonts/font = SubResource("Sans")
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(1, 0.9372549019607843, 0.8196078431372549, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(0.5411764705882353, 0.615686274509804, 0.6352941176470588, 1)
+theme_override_styles/normal = SubResource("Button")
+theme_override_styles/pressed = SubResource("Press")
+theme_override_styles/hover = SubResource("Hover")
+theme_override_styles/focus = SubResource("Focus")
+theme_override_styles/disabled = SubResource("Button")
+mouse_default_cursor_shape = 2
+text = "How to play"
+
+[node name="NewGame" type="Button" parent="Folio"]
+unique_name_in_owner = true
+offset_left = 38.0
+offset_right = 452.0
+offset_top = 460.0
+offset_bottom = 511.0
+theme_override_fonts/font = SubResource("Sans")
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(1, 0.9372549019607843, 0.8196078431372549, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(0.5411764705882353, 0.615686274509804, 0.6352941176470588, 1)
+theme_override_styles/normal = SubResource("Button")
+theme_override_styles/pressed = SubResource("Press")
+theme_override_styles/hover = SubResource("Hover")
+theme_override_styles/focus = SubResource("Focus")
+theme_override_styles/disabled = SubResource("Button")
+mouse_default_cursor_shape = 2
+text = "New game"
+
+[node name="Quit" type="Button" parent="Folio"]
+unique_name_in_owner = true
+offset_left = 38.0
+offset_right = 452.0
+offset_top = 521.0
+offset_bottom = 572.0
+theme_override_fonts/font = SubResource("Sans")
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(1, 0.9372549019607843, 0.8196078431372549, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(0.5411764705882353, 0.615686274509804, 0.6352941176470588, 1)
+theme_override_styles/normal = SubResource("Button")
+theme_override_styles/pressed = SubResource("Press")
+theme_override_styles/hover = SubResource("Hover")
+theme_override_styles/focus = SubResource("Focus")
+theme_override_styles/disabled = SubResource("Button")
+mouse_default_cursor_shape = 2
+text = "Save and quit"
+
+[node name="Graphics" type="Button" parent="Folio"]
+unique_name_in_owner = true
+offset_left = 38.0
+offset_right = 452.0
+offset_top = 582.0
+offset_bottom = 622.0
+theme_override_fonts/font = SubResource("Sans")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(1, 0.9372549019607843, 0.8196078431372549, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(0.5411764705882353, 0.615686274509804, 0.6352941176470588, 1)
+theme_override_styles/normal = SubResource("Button")
+theme_override_styles/pressed = SubResource("Press")
+theme_override_styles/hover = SubResource("Hover")
+theme_override_styles/focus = SubResource("Focus")
+theme_override_styles/disabled = SubResource("Button")
+mouse_default_cursor_shape = 2
+text = "Graphics    ·    Quality"
+
+[node name="Status" type="Label" parent="Folio"]
+unique_name_in_owner = true
+offset_left = 24.0
+offset_right = 466.0
+offset_top = 624.0
+offset_bottom = 671.0
+theme_override_fonts/font = SubResource("Sans")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.6, 0.8470588235294118, 0.807843137254902, 1)
+text = "Your progress saves automatically."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2

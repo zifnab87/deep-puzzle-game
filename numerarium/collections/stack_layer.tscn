@@ -1,0 +1,41 @@
+[gd_scene load_steps=4 format=3]
+
+
+[sub_resource type="BoxMesh" id="Block"]
+size = Vector3(1,1,1)
+
+[sub_resource type="StandardMaterial3D" id="Linen"]
+albedo_color = Color(0.6274509803921569, 0.24705882352941178, 0.20392156862745098, 1)
+
+[sub_resource type="StandardMaterial3D" id="Gilt"]
+albedo_color = Color(0.9176470588235294, 0.7058823529411765, 0.396078431372549, 1)
+
+[node name="StackLayer" type="Node3D"]
+
+[node name="Binding" type="MeshInstance3D" parent="."]
+unique_name_in_owner = true
+mesh = SubResource("Block")
+material_override = SubResource("Linen")
+cast_shadow = 0
+scale = Vector3(1.11, 0.185, 0.88)
+
+[node name="Stamp" type="MeshInstance3D" parent="."]
+mesh = SubResource("Block")
+material_override = SubResource("Gilt")
+cast_shadow = 0
+position = Vector3(0, 0, 0.447)
+scale = Vector3(0.34, 0.034, 0.014)
+
+[node name="LeftBand" type="MeshInstance3D" parent="."]
+mesh = SubResource("Block")
+material_override = SubResource("Gilt")
+cast_shadow = 0
+position = Vector3(-0.412, 0, 0.447)
+scale = Vector3(0.023, 0.16, 0.014)
+
+[node name="RightBand" type="MeshInstance3D" parent="."]
+mesh = SubResource("Block")
+material_override = SubResource("Gilt")
+cast_shadow = 0
+position = Vector3(0.412, 0, 0.447)
+scale = Vector3(0.023, 0.16, 0.014)

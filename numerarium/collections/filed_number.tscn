@@ -1,0 +1,32 @@
+[gd_scene load_steps=4 format=3]
+
+
+[sub_resource type="BoxMesh" id="Face"]
+size = Vector3(0.934,0.82,0.144)
+
+[sub_resource type="StandardMaterial3D" id="Ink"]
+albedo_color = Color(0.09411764705882353, 0.47058823529411764, 0.4392156862745098, 1)
+shading_mode = 0
+
+[sub_resource type="SystemFont" id="Figures"]
+font_names = PackedStringArray("Segoe UI", "DejaVu Sans")
+font_weight = 700
+
+[node name="FiledNumber" type="Node3D"]
+
+[node name="Cover" type="MeshInstance3D" parent="."]
+unique_name_in_owner = true
+mesh = SubResource("Face")
+material_override = SubResource("Ink")
+cast_shadow = 0
+position = Vector3(0, 0, 0)
+
+[node name="Value" type="Label3D" parent="."]
+unique_name_in_owner = true
+text = "36"
+font_size = 72
+outline_size = 0
+pixel_size = 0.006792452830188679
+position = Vector3(0, 0, 0.088)
+font = SubResource("Figures")
+modulate = Color(1, 0.965, 0.85, 1)

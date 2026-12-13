@@ -1,0 +1,97 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://collections/number_stack.gd" id="asset_1"]
+[ext_resource type="PackedScene" path="res://collections/number_tile.tscn" id="asset_2"]
+
+[sub_resource type="TorusMesh" id="Band"]
+inner_radius = 0.65
+outer_radius = 0.73
+rings = 36
+ring_segments = 8
+
+[sub_resource type="StandardMaterial3D" id="Jade"]
+albedo_color = Color(0.32941176470588235, 0.9294117647058824, 0.7803921568627451, 1)
+shading_mode = 0
+
+[sub_resource type="QuadMesh" id="Halo"]
+size = Vector2(1, 1)
+
+[sub_resource type="Gradient" id="Fade"]
+offsets = PackedFloat32Array(0,0.42,1)
+colors = PackedColorArray(1,1,1,1,1,1,1,0.3,1,1,1,0)
+
+[sub_resource type="GradientTexture2D" id="Radial"]
+gradient = SubResource("Fade")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="Lantern"]
+albedo_color = Color(0.34901960784313724, 1, 0.8784313725490196, 0.792156862745098)
+transparency = 1
+blend_mode = 1
+billboard_mode = 1
+shading_mode = 0
+albedo_texture = SubResource("Radial")
+
+[sub_resource type="StandardMaterial3D" id="Shadow"]
+albedo_color = Color(0.09411764705882353, 0.0392156862745098, 0.1568627450980392, 0.34509803921568627)
+transparency = 1
+shading_mode = 0
+albedo_texture = SubResource("Radial")
+
+[node name="NumberStack" type="Node3D"]
+script = ExtResource("asset_1")
+
+[node name="Layers" type="Node3D" parent="."]
+unique_name_in_owner = true
+
+[node name="Cover" instance=ExtResource("asset_2") parent="."]
+unique_name_in_owner = true
+position = Vector3(0, 1.07, 0)
+rotation = Vector3(-0.59, 0, 0)
+scale = Vector3(0.91, 0.91, 0.91)
+
+[node name="RestingHitArea" type="Node3D" parent="."]
+unique_name_in_owner = true
+position = Vector3(0, 1.07, 0)
+rotation = Vector3(-0.59, 0, 0)
+scale = Vector3(0.91, 0.91, 0.91)
+
+[node name="Feedback" type="Node3D" parent="."]
+
+[node name="ContactShadow" type="MeshInstance3D" parent="Feedback"]
+mesh = SubResource("Halo")
+material_override = SubResource("Shadow")
+cast_shadow = 0
+position = Vector3(0, 0.064, 0)
+scale = Vector3(1.69, 1.14, 1)
+rotation = Vector3(-1.5708, 0, 0)
+
+[node name="Glow" type="MeshInstance3D" parent="Feedback"]
+unique_name_in_owner = true
+mesh = SubResource("Halo")
+material_override = SubResource("Lantern")
+cast_shadow = 0
+position = Vector3(0, 1, 0)
+visible = false
+scale = Vector3(2.72, 2.72, 1)
+
+[node name="Ring" type="MeshInstance3D" parent="Feedback"]
+unique_name_in_owner = true
+mesh = SubResource("Band")
+material_override = SubResource("Jade")
+cast_shadow = 0
+position = Vector3(0, 0.08, 0)
+visible = false
+
+[node name="Beacon" type="Label3D" parent="Feedback"]
+unique_name_in_owner = true
+text = "✦"
+font_size = 72
+outline_size = 0
+pixel_size = 0.007358490566037736
+position = Vector3(0, 2, 0)
+billboard = 1
+modulate = Color(0.35,1,0.82,1)
+visible = false

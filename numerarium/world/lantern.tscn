@@ -1,0 +1,136 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v0dxj"]
+albedo_color = Color(0.5882353, 0.3764706, 0.18431373, 1)
+roughness = 0.66
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_rooax"]
+top_radius = 1.0
+bottom_radius = 1.0
+height = 1.0
+radial_segments = 48
+rings = 1
+
+[sub_resource type="MultiMesh" id="MultiMesh_dsvds"]
+transform_format = 1
+instance_count = 1
+mesh = SubResource("CylinderMesh_rooax")
+buffer = PackedFloat32Array(0.029, 0, 0, 0, 0, 11, 0, 5.5, 0, 0, 0.029, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xl8af"]
+albedo_color = Color(0.91764706, 0.7058824, 0.39607844, 1)
+metallic = 0.34
+roughness = 0.29
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_d8rky"]
+top_radius = 1.0
+bottom_radius = 1.0
+height = 1.0
+radial_segments = 8
+rings = 1
+
+[sub_resource type="MultiMesh" id="MultiMesh_15alp"]
+transform_format = 1
+instance_count = 2
+mesh = SubResource("CylinderMesh_d8rky")
+buffer = PackedFloat32Array(0.44, 0, 0, 0, 0, 0.12, 0, 0.47, 0, 0, 0.44, 0, 0.44, 0, 0, 0, 0, 0.12, 0, -0.47, 0, 0, 0.44, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7wwax"]
+albedo_color = Color(0.5882353, 0.3764706, 0.18431373, 1)
+metallic = 0.34
+roughness = 0.29
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_vp3fd"]
+top_radius = 0.49
+bottom_radius = 1.0
+height = 1.0
+radial_segments = 8
+rings = 1
+
+[sub_resource type="MultiMesh" id="MultiMesh_ooqmg"]
+transform_format = 1
+instance_count = 2
+mesh = SubResource("CylinderMesh_vp3fd")
+buffer = PackedFloat32Array(0.29, 0, 0, 0, 0, 0.23, 0, 0.61, 0, 0, 0.29, 0, 0.29, 0, 0, 0, 0, 0.23, 0, -0.61, 0, 0, 0.29, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3p7ah"]
+shading_mode = 0
+albedo_color = Color(1, 0.8745098, 0.627451, 1)
+
+[sub_resource type="MultiMesh" id="MultiMesh_18us2"]
+transform_format = 1
+instance_count = 1
+mesh = SubResource("CylinderMesh_d8rky")
+buffer = PackedFloat32Array(0.39, 0, 0, 0, 0, 0.91, 0, 0, 0, 0, 0.39, 0)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_n130g"]
+top_radius = 1.0
+bottom_radius = 1.0
+height = 1.0
+radial_segments = 6
+rings = 1
+
+[sub_resource type="MultiMesh" id="MultiMesh_r8kl4"]
+transform_format = 1
+instance_count = 8
+mesh = SubResource("CylinderMesh_n130g")
+buffer = PackedFloat32Array(0.032, 0, 0, 0.4, 0, 0.97, 0, 0, 0, 0, 0.032, 0, 0.032, 0, 0, 0.28284273, 0, 0.97, 0, 0, 0, 0, 0.032, 0.28284273, 0.032, 0, 0, 2.4492126e-17, 0, 0.97, 0, 0, 0, 0, 0.032, 0.4, 0.032, 0, 0, -0.28284273, 0, 0.97, 0, 0, 0, 0, 0.032, 0.28284273, 0.032, 0, 0, -0.4, 0, 0.97, 0, 0, 0, 0, 0.032, 4.8984253e-17, 0.032, 0, 0, -0.28284273, 0, 0.97, 0, 0, 0, 0, 0.032, -0.28284273, 0.032, 0, 0, -7.347638e-17, 0, 0.97, 0, 0, 0, 0, 0.032, -0.4, 0.032, 0, 0, 0.28284273, 0, 0.97, 0, 0, 0, 0, 0.032, -0.28284273)
+
+[sub_resource type="Gradient" id="Gradient_fm44n"]
+offsets = PackedFloat32Array(0, 0.46, 1)
+colors = PackedColorArray(1, 0.7176471, 0.38431373, 0.4, 1, 0.7176471, 0.38431373, 0.14400001, 1, 0.7176471, 0.38431373, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_bsoth"]
+gradient = SubResource("Gradient_fm44n")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ia38v"]
+transparency = 1
+blend_mode = 1
+shading_mode = 0
+albedo_texture = SubResource("GradientTexture2D_bsoth")
+billboard_mode = 1
+
+[sub_resource type="QuadMesh" id="QuadMesh_7k01y"]
+
+[sub_resource type="MultiMesh" id="MultiMesh_lipj7"]
+transform_format = 1
+instance_count = 1
+mesh = SubResource("QuadMesh_7k01y")
+buffer = PackedFloat32Array(3, 0, 0, 0, 0, 3, 0, -0.34, 0, 0, 1, 0)
+
+[node name="PendantLight" type="Node3D" unique_id=642515017]
+
+[node name="OmniLight3D1" type="OmniLight3D" parent="." unique_id=992902735]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.75, 0)
+light_color = Color(1, 0.7411765, 0.4117647, 1)
+light_energy = 2.8
+omni_range = 5.7
+
+[node name="CylinderDetails2" type="MultiMeshInstance3D" parent="." unique_id=291093423]
+material_override = SubResource("StandardMaterial3D_v0dxj")
+multimesh = SubResource("MultiMesh_dsvds")
+
+[node name="CylinderDetails3" type="MultiMeshInstance3D" parent="." unique_id=1629082189]
+material_override = SubResource("StandardMaterial3D_xl8af")
+multimesh = SubResource("MultiMesh_15alp")
+
+[node name="CylinderDetails4" type="MultiMeshInstance3D" parent="." unique_id=1638282773]
+material_override = SubResource("StandardMaterial3D_7wwax")
+multimesh = SubResource("MultiMesh_ooqmg")
+
+[node name="CylinderDetails5" type="MultiMeshInstance3D" parent="." unique_id=1539819370]
+material_override = SubResource("StandardMaterial3D_3p7ah")
+cast_shadow = 0
+multimesh = SubResource("MultiMesh_18us2")
+
+[node name="CylinderDetails6" type="MultiMeshInstance3D" parent="." unique_id=659554629]
+material_override = SubResource("StandardMaterial3D_v0dxj")
+multimesh = SubResource("MultiMesh_r8kl4")
+
+[node name="QuadDetails7" type="MultiMeshInstance3D" parent="." unique_id=602175876]
+material_override = SubResource("StandardMaterial3D_ia38v")
+cast_shadow = 0
+multimesh = SubResource("MultiMesh_lipj7")

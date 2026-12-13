@@ -1,0 +1,75 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://lens.gd" id="controller"]
+
+[sub_resource type="Shader" id="Shader_cjle7"]
+code = "shader_type spatial;
+		render_mode unshaded;
+		void fragment() {
+			vec2 p = (UV - vec2(0.5)) * vec2(3.0,2.0);
+			float r = length(p);
+			float light = exp(-6.0*r*r);
+			float rings = smoothstep(0.99,1.0,cos(r*64.0));
+			ALBEDO = vec3(0.027,0.051,0.10) + light*vec3(0.055,0.15,0.16) + rings*vec3(0.016,0.025,0.025);
+		}"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ycwvs"]
+render_priority = 0
+shader = SubResource("Shader_cjle7")
+
+[sub_resource type="QuadMesh" id="QuadMesh_jfq7e"]
+size = Vector2(30, 20)
+
+[sub_resource type="Shader" id="Shader_28nbb"]
+code = "shader_type spatial;
+		render_mode unshaded;
+		void fragment() {
+			vec3 n = normalize(NORMAL);
+			vec3 l = normalize(vec3(-0.54,0.77,0.68));
+			float d = max(0.0,dot(n,l));
+			float rim = pow(1.0-max(0.0,dot(n,VIEW)),2.0);
+			vec3 pearl = COLOR.rgb*(0.39+0.64*d);
+			float glint = pow(max(0.0,dot(n,normalize(l+VIEW))),60.0);
+			float fill = max(dot(n,normalize(vec3(0.5,-0.6,0.25))),0.0);
+			vec3 edge = vec3(0.18,0.34,0.45)*rim;
+			ALBEDO = pearl + edge + 0.78*glint + 0.18*fill*vec3(0.44,0.89,0.95);
+		}"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0fu22"]
+render_priority = 0
+shader = SubResource("Shader_28nbb")
+
+[sub_resource type="SphereMesh" id="SphereMesh_xyd1t"]
+radius = 1.0
+height = 2.0
+radial_segments = 8
+rings = 5
+
+[sub_resource type="MultiMesh" id="MultiMesh_jtfif"]
+resource_local_to_scene = true
+transform_format = 1
+use_colors = true
+instance_count = 0
+visible_instance_count = 0
+mesh = SubResource("SphereMesh_xyd1t")
+
+[node name="CountingTable" type="Node3D" unique_id=771908731]
+script = ExtResource("controller")
+
+[node name="Velvet" type="MeshInstance3D" parent="." unique_id=1354372342]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6.8)
+layers = 2
+material_override = SubResource("ShaderMaterial_ycwvs")
+mesh = SubResource("QuadMesh_jfq7e")
+
+[node name="Turntable" type="Node3D" parent="." unique_id=1821902316]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.072, -4.8)
+
+[node name="Beads" type="MultiMeshInstance3D" parent="Turntable" unique_id=1140357366]
+unique_name_in_owner = true
+layers = 2
+material_override = SubResource("ShaderMaterial_0fu22")
+cast_shadow = 0
+multimesh = SubResource("MultiMesh_jtfif")

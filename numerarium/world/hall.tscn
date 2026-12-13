@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://hall.gd" id="asset_1"]
+[ext_resource type="PackedScene" path="res://world/owl.tscn" id="asset_10"]
+
+[sub_resource type="Environment" id="WarmDaylight"]
+background_mode = 1
+background_color = Color(0.255, 0.39, 0.47, 1)
+ambient_light_source = 2
+ambient_light_color = Color(1, 0.96, 0.87, 1)
+ambient_light_energy = 0.54
+tonemap_mode = 2
+tonemap_exposure = 1.13
+
+[node name="Hall" type="Node3D"]
+script = ExtResource("asset_1")
+
+[node name="Lighting" type="Node3D" parent="."]
+
+[node name="Daylight" type="WorldEnvironment" parent="Lighting"]
+unique_name_in_owner = true
+environment = SubResource("WarmDaylight")
+
+[node name="Skylight" type="DirectionalLight3D" parent="Lighting"]
+unique_name_in_owner = true
+rotation = Vector3(-0.942, -0.576, 0)
+light_color = Color(1, 0.894, 0.737, 1)
+light_energy = 1.08
+shadow_enabled = true
+shadow_bias = 0.055
+shadow_normal_bias = 0.7
+directional_shadow_mode = 0
+directional_shadow_max_distance = 27.0
+
+[node name="Pip" instance=ExtResource("asset_10") parent="."]
+unique_name_in_owner = true
+position = Vector3(-3.33, 5.83, -22.14)
+
+[node name="Dust" type="MultiMeshInstance3D" parent="."]
+unique_name_in_owner = true
+cast_shadow = 0
