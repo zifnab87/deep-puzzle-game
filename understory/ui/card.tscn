@@ -1,0 +1,137 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://ui/card.gd" id="asset_1"]
+
+[sub_resource type="SystemFont" id="Bold"]
+font_names = PackedStringArray("Segoe UI", "DejaVu Sans")
+font_weight = 600
+
+[sub_resource type="StyleBoxFlat" id="normalPlate"]
+bg_color = Color(0.10588235294117647, 0.13725490196078433, 0.20392156862745098, 1)
+border_color = Color(0.20784313725490197, 0.25098039215686274, 0.3333333333333333, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="normalHot"]
+bg_color = Color(0.1607843137254902, 0.2196078431372549, 0.2901960784313726, 1)
+border_color = Color(0.34509803921568627, 0.43137254901960786, 0.5098039215686274, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="Pressed"]
+bg_color = Color(0.1607843137254902, 0.2627450980392157, 0.27058823529411763, 1)
+border_color = Color(0.4196078431372549, 0.8392156862745098, 0.7294117647058823, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="PressedHover"]
+bg_color = Color(0.18823529411764706, 0.3137254901960784, 0.3333333333333333, 1)
+border_color = Color(0.5450980392156862, 0.9294117647058824, 0.8313725490196079, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="KeyFocus"]
+bg_color = Color(0, 0, 0, 0)
+border_color = Color(0.9607843137254902, 0.8313725490196079, 0.5647058823529412, 1)
+border_width_left = 2
+border_width_right = 2
+border_width_top = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="SystemFont" id="Mono"]
+font_names = PackedStringArray("Consolas", "DejaVu Sans Mono")
+font_weight = 600
+
+[node name="Beat" type="Button"]
+script = ExtResource("asset_1")
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 259.0
+offset_bottom = 82.0
+theme_override_fonts/font = SubResource("Bold")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("normalPlate")
+theme_override_styles/hover = SubResource("normalHot")
+theme_override_styles/pressed = SubResource("Pressed")
+theme_override_styles/hover_pressed = SubResource("PressedHover")
+theme_override_styles/focus = SubResource("KeyFocus")
+theme_override_colors/font_color = Color(0.9372549019607843, 0.9254901960784314, 0.8509803921568627, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9686274509803922, 0.8627450980392157, 1)
+theme_override_colors/font_pressed_color = Color(0.592156862745098, 0.9411764705882353, 0.8431372549019608, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.592156862745098, 0.9411764705882353, 0.8431372549019608, 1)
+mouse_default_cursor_shape = 2
+toggle_mode = true
+custom_minimum_size = Vector2(210,82)
+
+[node name="Emblem" type="TextureRect" parent="."]
+unique_name_in_owner = true
+offset_left = 10.0
+offset_top = 23.0
+offset_right = 44.0
+offset_bottom = 59.0
+texture_filter = 1
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+
+[node name="Phase" type="Label" parent="."]
+unique_name_in_owner = true
+offset_left = 50.0
+offset_top = 9.0
+offset_right = 208.0
+offset_bottom = 33.0
+text = "01   •   CLUE"
+theme_override_fonts/font = SubResource("Mono")
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.5137254901960784, 0.803921568627451, 0.7490196078431373, 1)
+horizontal_alignment = 0
+vertical_alignment = 1
+autowrap_mode = 0
+theme_override_constants/line_spacing = 0
+clip_text = true
+
+
+[node name="BeatTitle" type="Label" parent="."]
+unique_name_in_owner = true
+offset_left = 50.0
+offset_top = 31.0
+offset_right = 208.0
+offset_bottom = 73.0
+text = "A gap in the rain"
+theme_override_fonts/font = SubResource("Bold")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(1, 0.9411764705882353, 0.8274509803921568, 1)
+horizontal_alignment = 0
+vertical_alignment = 1
+autowrap_mode = 0
+theme_override_constants/line_spacing = 0
+clip_text = true
+text_overrun_behavior = 3

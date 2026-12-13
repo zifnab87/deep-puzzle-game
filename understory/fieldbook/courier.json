@@ -1,0 +1,185 @@
+{
+  "slug": "courier",
+  "name": "The Last Landing",
+  "idea": "Hold Call to lead the moth. Each landing replaces what it carries.",
+  "icon": "moth",
+  "law": "Offer a dark, still hand to earn a moth’s trust. Hold Call to lead it. Release to let it land. Its feet carry a single trace from that landing until another surface, water or a strong light changes it.",
+  "why": "The animal is a companion, a delivery system and finally a way to send yourself a message through a wall. Each landing overwrites the last one, so even a helpful rest can spoil a delivery.",
+  "rooms": [
+    {
+      "name": "Night watch",
+      "biome": "cave",
+      "icon": "eye",
+      "goal": "Convince a sleeping moth that night has arrived.",
+      "place": "The underpass",
+      "tell": "A scout moth wakes after three slow ripples in darkness. Footsteps restart its count, even when the light stays off.",
+      "at": 1,
+      "wrong": "Run into the roost",
+      "reason": "The noise resets the antenna lights to one. The moth folds its wings and goes back to sleep.",
+      "moves": [
+        {
+          "keys": "Right, then crouch",
+          "action": "Reach the shaded floor outside the ring of dry twigs."
+        },
+        {
+          "keys": "Keep still for three beats",
+          "action": "Watch the three lights appear above the roost. Do not call yet."
+        },
+        {
+          "keys": "Hold Grip",
+          "action": "Raise an empty hand without moving. The awakened moth lands."
+        }
+      ],
+      "insight": "The third pulse meant the moth accepted a still hand. This is how you get the original resident instead of a passing visitor."
+    },
+    {
+      "name": "Beacon blink",
+      "biome": "coast",
+      "icon": "lamp",
+      "goal": "Call one pilgrim moth to your hand.",
+      "place": "Night watch",
+      "tell": "The keeper flashes a shutter twice and waits. A moth answers twice before landing. The steady beacon has no visitors.",
+      "at": 2,
+      "wrong": "Leave the lamp on",
+      "reason": "The bright lamp keeps the moth circling outside its glare. It is waiting for a reply.",
+      "moves": [
+        {
+          "keys": "Right + Grip",
+          "action": "Stand in the beam and catch the shutter cord."
+        },
+        {
+          "keys": "Tap Shade twice",
+          "action": "Pass your cape across the light twice, leaving a short gap."
+        },
+        {
+          "keys": "Hold still",
+          "action": "Lower your hand and wait for the answering flashes. The moth settles on it."
+        }
+      ],
+      "insight": "Two flashes made it come to the light, then stop in the dark. That short pause gives you time to choose a loading point."
+    },
+    {
+      "name": "Pollen ferry",
+      "biome": "grove",
+      "icon": "moth",
+      "goal": "Carry pollen across a gap without touching the flowers.",
+      "place": "Beacon blink",
+      "tell": "A moth leaves a gold dust trail after visiting a striped bloom. A plain bloom sends out a tendril when the moth lands there next.",
+      "at": 1,
+      "wrong": "Call at the pale bloom",
+      "reason": "An empty moth can feed but cannot pollinate. The gold stripes on the other flower mark the source.",
+      "moves": [
+        {
+          "keys": "Left + Call",
+          "action": "Lead the moth over the striped donor. Wait for gold dust on its wings."
+        },
+        {
+          "keys": "Hold Call + Right",
+          "action": "Carry its attention across the gap without letting it settle."
+        },
+        {
+          "keys": "Release over white petals",
+          "action": "Let the dusty moth land on the pale bloom. A living vine uncoils."
+        }
+      ],
+      "insight": "One landing spent the whole load of pollen. Treat the second delivery as a fresh trip."
+    },
+    {
+      "name": "Lantern keeper",
+      "biome": "night",
+      "icon": "lamp",
+      "goal": "Light a lamp beyond the reach of your hands.",
+      "place": "Pollen ferry",
+      "tell": "A moth carries a coal-bright spark between lamps. When it brushes wet petals the little glow disappears.",
+      "at": 2,
+      "wrong": "Call along the low path",
+      "reason": "The spray puts out the spark before the moth reaches the far lamp. Its feet must stay dry.",
+      "moves": [
+        {
+          "keys": "Call over the coal",
+          "action": "Let the moth brush the safe red ember beside your feet."
+        },
+        {
+          "keys": "Hold Call + Up",
+          "action": "Guide its glowing feet in an arc over the spray."
+        },
+        {
+          "keys": "Release above the wick",
+          "action": "The moth lands, lights the lantern and aims its beam through the hood."
+        }
+      ],
+      "insight": "The ember stayed lit only above the spray. Take the high path for anything you need to keep dry."
+    },
+    {
+      "name": "The other hand",
+      "biome": "ink",
+      "icon": "mask",
+      "goal": "Make the moth sign the back of a wall that has no door.",
+      "place": "Lantern keeper",
+      "tell": "The moth leaves a print wherever it lands. In the glasswork a moth comes to rest opposite your hand, even with glass between you.",
+      "at": 2,
+      "wrong": "Rest on the near hand",
+      "reason": "The ink transfers to your glove. The little courier reaches the back of the glass with clean feet.",
+      "moves": [
+        {
+          "keys": "Call Left, release over ink",
+          "action": "Dip its feet in the dark cup. Lead it through the high vent without offering your hand."
+        },
+        {
+          "keys": "Hold Call + Up past glass",
+          "action": "Follow underneath. Keep calling until the moth is on the other side. The clear pane blocks your body but carries your silhouette."
+        },
+        {
+          "keys": "Release Call + hold still",
+          "action": "Raise your empty palm against the seal. The moth lands opposite you and stamps the unreachable side."
+        }
+      ],
+      "insight": "Glass blocked your hand but the moth still landed opposite it. Use the same trick as a precise stamp."
+    },
+    {
+      "name": "The unread letter",
+      "goal": "Deliver the outline of a wing to the sealed letter in the roost.",
+      "tell": "The envelope above the old nest has a wax face. It lies beyond the glass. The small red coal near the landing can soften wax from either side.",
+      "icon": "star",
+      "biome": "cave",
+      "place": "Night watch",
+      "at": 4,
+      "wrong": "Call the moth directly to wax",
+      "reason": "The wax softens, but the first landing uses up the ember. The cold moth cannot carry the ink the same way twice.",
+      "moves": [
+        {
+          "from": 0,
+          "keys": "Crouch at the dark ring",
+          "action": "Let the three antenna lights finish. The roost must give you its original moth for the wing shape to match."
+        },
+        {
+          "from": 1,
+          "keys": "Shade twice, then Call at coal",
+          "action": "Bring it to the safe ember. A warm mark forms on its feet."
+        },
+        {
+          "from": 3,
+          "keys": "Call Up to wax, release",
+          "action": "Use the first delivery to warm the letter from the far side. The wax stays soft for one trip back."
+        },
+        {
+          "from": 2,
+          "keys": "Call to ink, return above spray",
+          "action": "Reload at the black flower. Preserve this second cargo by taking the high way back."
+        },
+        {
+          "from": 4,
+          "keys": "Palm to glass, release Call",
+          "action": "Let the courier press the inked wing into soft wax. It leaves an address drawn in the pattern of its veins."
+        }
+      ]
+    }
+  ],
+  "foreshadow": [
+    "book",
+    209,
+    61
+  ],
+  "short": "A moth carries a trace of its last landing.",
+  "topic": 3
+}

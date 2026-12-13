@@ -1,0 +1,185 @@
+{
+  "slug": "sail",
+  "name": "A Coat of Weather",
+  "idea": "Open Sail on the way down. Pin the cape to point air in the direction you face.",
+  "icon": "wind",
+  "law": "A falling open cape catches moving air. Pin a corner to make it a vane and redirect that flow along your facing. The fabric holds no charge. When you need it permanently, build a source from the surroundings.",
+  "why": "The cape begins as a jump. A pin frees both hands. The final discovery is that exhaust from one device can power its own intake, letting you unpin the only cape and take it onward.",
+  "rooms": [
+    {
+      "name": "Sailcloth",
+      "biome": "dusk",
+      "icon": "kite",
+      "goal": "Ride a narrow draft up to the weathervane.",
+      "place": "The washing line",
+      "tell": "Loose sleeves flap sideways. A shirt that drops across the draft balloons up to the line above.",
+      "at": 1,
+      "wrong": "Hold Sail from takeoff",
+      "reason": "The sideways fringe catches the open cape. It blows you back against the lip instead of lifting you.",
+      "moves": [
+        {
+          "keys": "Right + Jump",
+          "action": "Jump across the striped vent with your cape folded."
+        },
+        {
+          "keys": "Hold Sail on descent",
+          "action": "Spread the cape as your boots enter the vertical stream."
+        },
+        {
+          "keys": "Right, release Sail",
+          "action": "Drift over the upper lip, then close the cape to land."
+        }
+      ],
+      "insight": "Opening the sail on the descent let the updraft carry you. Closing it midway lets you step off early."
+    },
+    {
+      "name": "Gust stitch",
+      "biome": "coast",
+      "icon": "flag",
+      "goal": "Leave a lasting wind on a motionless vane.",
+      "place": "Sailcloth",
+      "tell": "A falling banner pulls a streamer down. When the banner catches on a spike, the streamer keeps moving along the torn seam.",
+      "at": 3,
+      "wrong": "Pin while facing down",
+      "reason": "The vane blows straight into the floor. The stream cannot reach the horizontal duct.",
+      "moves": [
+        {
+          "keys": "Right, then Down",
+          "action": "Drop from the high perch. Let the falling air fill the cape."
+        },
+        {
+          "keys": "Hold Sail, face Right",
+          "action": "Catch the seam at the hook and turn sideways before landing."
+        },
+        {
+          "keys": "Tap Pin, release Sail",
+          "action": "Peg the turned seam to the vane. The stored draft pours down the duct."
+        }
+      ],
+      "insight": "The vane remembered which way you faced when you pinned it. A downward facing is normally a mistake."
+    },
+    {
+      "name": "Mill reversal",
+      "biome": "mill",
+      "icon": "wheel",
+      "goal": "Turn the waterwheel into a blower.",
+      "place": "Gust stitch",
+      "tell": "A loose page sticks to a grille when the buckets fill on the left. A stray splash on the right makes its corner lift.",
+      "at": 2,
+      "wrong": "Stay left of the axle",
+      "reason": "The fan sucks the flag against the grille. More water makes the pull stronger.",
+      "moves": [
+        {
+          "keys": "Hold Grip",
+          "action": "Catch the spout before the stream reaches the near buckets."
+        },
+        {
+          "keys": "Right past the hub",
+          "action": "Drag the lip across the axle until the far buckets start filling."
+        },
+        {
+          "keys": "Release Grip",
+          "action": "Let the wheel turn backwards. The exhaust lifts the ribbon away from the grille."
+        }
+      ],
+      "insight": "Moving water to the other side of the axle reversed the exhaust. Watch the ribbon swap sides."
+    },
+    {
+      "name": "Reed stop",
+      "biome": "grove",
+      "icon": "note",
+      "goal": "Turn a wild gust into one steady note.",
+      "place": "Mill reversal",
+      "tell": "A frog settles on a pipe's bottom hole. The scattered whistles become a single low call every time its belly touches the reed.",
+      "at": 2,
+      "wrong": "Cover the top hole",
+      "reason": "That is the exhaust. Covering it kills the sound. Look for air escaping at the base.",
+      "moves": [
+        {
+          "keys": "Right to the reed",
+          "action": "Follow the bent grass to the leaking lower hole."
+        },
+        {
+          "keys": "Down + Grip",
+          "action": "Crouch over that leak until the reed holds a single pitch."
+        },
+        {
+          "keys": "Tap Pin",
+          "action": "Wedge the clip under the leaf to keep the seal when you stand up."
+        }
+      ],
+      "insight": "Air from a covered reed had to escape through its other end. Look below the grille for the second jet."
+    },
+    {
+      "name": "The breathing tower",
+      "biome": "mill",
+      "icon": "flag",
+      "goal": "Keep the organ playing even after you reclaim the cape for the last jump.",
+      "place": "Reed stop",
+      "tell": "The pipe exhaust bends a second ribbon above the wheel. The organ continues for half a beat after the wind stops. That small delay is enough to close the circuit.",
+      "at": 3,
+      "wrong": "Pull the cape before sealing",
+      "reason": "Without the seal the escaping breath never reaches the wheel. The fan dies and there is no updraft to catch.",
+      "moves": [
+        {
+          "keys": "Fall + Sail, Pin facing Right",
+          "action": "Catch air from the first short gust. Aim the pinned vane through the organ toward the idle fan."
+        },
+        {
+          "keys": "Down + Grip, Pin reed hole",
+          "action": "Seal the low leak. Watch the top pipe return the whole jet onto the wheel until the spokes turn on their own."
+        },
+        {
+          "keys": "Unpin cape, Jump + Sail",
+          "action": "Remove the starter vane. The fan is blowing back through the organ now. Ride the surplus air to the balcony."
+        }
+      ],
+      "insight": "Once the pipe powered the wheel, you could take the only cape away. Wait for the ribbon to keep moving on its own."
+    },
+    {
+      "name": "Down the updraft",
+      "goal": "Run the original vent backward and sail into the sky below it.",
+      "tell": "A ribbon hanging under the grille flutters inward every time the mill turns backward. A thin striped reed sits behind the vent.",
+      "icon": "star",
+      "biome": "dusk",
+      "place": "Sailcloth",
+      "at": 3,
+      "wrong": "Pin the vane facing Up",
+      "reason": "The starter gust reinforces the familiar current. The lower reed sucks air in. Jumping only sends you back to the weathervane.",
+      "moves": [
+        {
+          "from": 0,
+          "keys": "Jump Right, Sail on descent",
+          "action": "Ride halfway up the first vent and close the sail while the ledge is still within reach."
+        },
+        {
+          "from": 2,
+          "keys": "Grip chute across axle",
+          "action": "Redirect the little cooling stream to reverse the fan under the vent. The high vane starts falling."
+        },
+        {
+          "from": 1,
+          "keys": "Pin facing Down",
+          "action": "Catch the falling current and steer it under the grille. Leave the cape pinned until the buried reed sounds."
+        },
+        {
+          "from": 4,
+          "keys": "Seal reed, take cape back",
+          "action": "Let the air loop drive its own fan. The loose ribbon now streams through the floor of the first room."
+        },
+        {
+          "from": 3,
+          "keys": "Drop, then open Sail below",
+          "action": "Fall through the open grille. Catch the return jet from the other pipe and drift to the underside of the wall."
+        }
+      ]
+    }
+  ],
+  "foreshadow": [
+    "flag",
+    152,
+    115
+  ],
+  "short": "Catch air and teach a room to blow.",
+  "topic": 0
+}

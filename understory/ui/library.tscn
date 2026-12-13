@@ -1,0 +1,518 @@
+[gd_scene load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://ui/library.gd" id="asset_1"]
+
+[sub_resource type="StyleBoxFlat" id="PaperBackground"]
+bg_color = Color(0.0784313725490196, 0.10980392156862745, 0.17254901960784313, 1)
+border_color = Color(0.2549019607843137, 0.29411764705882354, 0.3568627450980392, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_left = 18
+corner_radius_bottom_right = 18
+
+[sub_resource type="SystemFont" id="Display"]
+font_names = PackedStringArray("Georgia", "DejaVu Serif")
+font_weight = 700
+
+[sub_resource type="SystemFont" id="Bold"]
+font_names = PackedStringArray("Segoe UI", "DejaVu Sans")
+font_weight = 600
+
+[sub_resource type="StyleBoxFlat" id="normalPlate"]
+bg_color = Color(0.10588235294117647, 0.13725490196078433, 0.20392156862745098, 1)
+border_color = Color(0.20784313725490197, 0.25098039215686274, 0.3333333333333333, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="normalHot"]
+bg_color = Color(0.1607843137254902, 0.2196078431372549, 0.2901960784313726, 1)
+border_color = Color(0.34509803921568627, 0.43137254901960786, 0.5098039215686274, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="Pressed"]
+bg_color = Color(0.1607843137254902, 0.2627450980392157, 0.27058823529411763, 1)
+border_color = Color(0.4196078431372549, 0.8392156862745098, 0.7294117647058823, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="PressedHover"]
+bg_color = Color(0.18823529411764706, 0.3137254901960784, 0.3333333333333333, 1)
+border_color = Color(0.5450980392156862, 0.9294117647058824, 0.8313725490196079, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="KeyFocus"]
+bg_color = Color(0, 0, 0, 0)
+border_color = Color(0.9607843137254902, 0.8313725490196079, 0.5647058823529412, 1)
+border_width_left = 2
+border_width_right = 2
+border_width_top = 2
+border_width_bottom = 2
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="SystemFont" id="Body"]
+font_names = PackedStringArray("Segoe UI", "DejaVu Sans")
+font_weight = 400
+
+[sub_resource type="StyleBoxFlat" id="Input"]
+bg_color = Color(0.050980392156862744, 0.0784313725490196, 0.12941176470588237, 1)
+border_color = Color(0.27450980392156865, 0.3254901960784314, 0.4235294117647059, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_left = 7
+corner_radius_bottom_right = 7
+
+[sub_resource type="StyleBoxFlat" id="FieldFocus"]
+bg_color = Color(0, 0, 0, 0)
+border_color = Color(0.4588235294117647, 0.8274509803921568, 0.7294117647058823, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 7
+corner_radius_top_right = 7
+corner_radius_bottom_left = 7
+corner_radius_bottom_right = 7
+
+[sub_resource type="SystemFont" id="Mono"]
+font_names = PackedStringArray("Consolas", "DejaVu Sans Mono")
+font_weight = 600
+
+[sub_resource type="StyleBoxFlat" id="mutedPlate"]
+bg_color = Color(0, 0, 0, 0)
+border_color = Color(0, 0, 0, 0)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[sub_resource type="StyleBoxFlat" id="mutedHot"]
+bg_color = Color(0.1450980392156863, 0.19215686274509805, 0.2627450980392157, 1)
+border_color = Color(0.21176470588235294, 0.27450980392156865, 0.35294117647058826, 1)
+border_width_left = 1
+border_width_right = 1
+border_width_top = 1
+border_width_bottom = 1
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_left = 9
+corner_radius_bottom_right = 9
+
+[node name="Library" type="Control"]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1440.0
+offset_bottom = 860.0
+script = ExtResource("asset_1")
+
+[node name="Dim" type="ColorRect" parent="."]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1440.0
+offset_bottom = 860.0
+color = Color(0.027450980392156862, 0.043137254901960784, 0.0784313725490196, 0.9098039215686274)
+mouse_filter = 2
+
+[node name="Paper" type="Panel" parent="."]
+offset_left = 90.0
+offset_top = 42.0
+offset_right = 1350.0
+offset_bottom = 817.0
+theme_override_styles/panel = SubResource("PaperBackground")
+mouse_filter = 2
+
+[node name="ModeName" type="Label" parent="."]
+unique_name_in_owner = true
+offset_left = 136.0
+offset_top = 62.0
+offset_right = 1069.0
+offset_bottom = 121.0
+text = "Field index"
+theme_override_fonts/font = SubResource("Display")
+theme_override_font_sizes/font_size = 35
+theme_override_colors/font_color = Color(1, 0.9058823529411765, 0.7490196078431373, 1)
+horizontal_alignment = 0
+vertical_alignment = 1
+autowrap_mode = 0
+theme_override_constants/line_spacing = 0
+clip_text = true
+
+
+[node name="Close" type="Button" parent="."]
+unique_name_in_owner = true
+offset_left = 1157.0
+offset_top = 70.0
+offset_right = 1309.0
+offset_bottom = 116.0
+theme_override_fonts/font = SubResource("Bold")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("normalPlate")
+theme_override_styles/hover = SubResource("normalHot")
+theme_override_styles/pressed = SubResource("Pressed")
+theme_override_styles/hover_pressed = SubResource("PressedHover")
+theme_override_styles/focus = SubResource("KeyFocus")
+theme_override_colors/font_color = Color(0.9372549019607843, 0.9254901960784314, 0.8509803921568627, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9686274509803922, 0.8627450980392157, 1)
+theme_override_colors/font_pressed_color = Color(0.592156862745098, 0.9411764705882353, 0.8431372549019608, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.592156862745098, 0.9411764705882353, 0.8431372549019608, 1)
+mouse_default_cursor_shape = 2
+text = "Close    ×"
+tooltip_text = "Return to the illustration  ·  Esc"
+toggle_mode = false
+
+[node name="Line" type="ColorRect" parent="."]
+offset_left = 136.0
+offset_top = 131.0
+offset_right = 1310.0
+offset_bottom = 132.0
+color = Color(0.20784313725490197, 0.25098039215686274, 0.34509803921568627, 1)
+mouse_filter = 2
+
+[node name="Index" type="Control" parent="."]
+unique_name_in_owner = true
+offset_left = 134.0
+offset_top = 150.0
+offset_right = 1310.0
+offset_bottom = 791.0
+
+[node name="Search" type="LineEdit" parent="Index"]
+unique_name_in_owner = true
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 565.0
+offset_bottom = 52.0
+theme_override_fonts/font = SubResource("Body")
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("Input")
+theme_override_styles/focus = SubResource("FieldFocus")
+theme_override_colors/font_color = Color(0.984313725490196, 0.9176470588235294, 0.8, 1)
+placeholder_text = "   Search by mechanic, room, action or note"
+clear_button_enabled = true
+alignment = 1
+
+[node name="ThemeFilter" type="OptionButton" parent="Index"]
+unique_name_in_owner = true
+offset_left = 578.0
+offset_top = 0.0
+offset_right = 912.0
+offset_bottom = 52.0
+theme_override_fonts/font = SubResource("Bold")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("normalPlate")
+theme_override_styles/hover = SubResource("normalHot")
+theme_override_styles/pressed = SubResource("Pressed")
+theme_override_styles/hover_pressed = SubResource("PressedHover")
+theme_override_styles/focus = SubResource("KeyFocus")
+theme_override_colors/font_color = Color(0.9372549019607843, 0.9254901960784314, 0.8509803921568627, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9686274509803922, 0.8627450980392157, 1)
+theme_override_colors/font_pressed_color = Color(0.592156862745098, 0.9411764705882353, 0.8431372549019608, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.592156862745098, 0.9411764705882353, 0.8431372549019608, 1)
+mouse_default_cursor_shape = 2
+
+[node name="OnlySaved" type="Button" parent="Index"]
+unique_name_in_owner = true
+offset_left = 925.0
+offset_top = 0.0
+offset_right = 1175.0
+offset_bottom = 52.0
+theme_override_fonts/font = SubResource("Bold")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("normalPlate")
+theme_override_styles/hover = SubResource("normalHot")
+theme_override_styles/pressed = SubResource("Pressed")
+theme_override_styles/hover_pressed = SubResource("PressedHover")
+theme_override_styles/focus = SubResource("KeyFocus")
+theme_override_colors/font_color = Color(0.9372549019607843, 0.9254901960784314, 0.8509803921568627, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9686274509803922, 0.8627450980392157, 1)
+theme_override_colors/font_pressed_color = Color(0.592156862745098, 0.9411764705882353, 0.8431372549019608, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.592156862745098, 0.9411764705882353, 0.8431372549019608, 1)
+mouse_default_cursor_shape = 2
+text = "★   Saved only"
+tooltip_text = "Limit results to starred pages"
+toggle_mode = true
+
+[node name="Grid" type="GridContainer" parent="Index"]
+unique_name_in_owner = true
+offset_left = 0.0
+offset_top = 73.0
+offset_right = 1176.0
+offset_bottom = 538.0
+columns = 2
+theme_override_constants/h_separation = 16
+theme_override_constants/v_separation = 12
+
+[node name="Empty" type="Label" parent="Index"]
+unique_name_in_owner = true
+offset_left = 0.0
+offset_top = 94.0
+offset_right = 1176.0
+offset_bottom = 220.0
+text = "No matches yet. Try another word or clear your filters."
+theme_override_fonts/font = SubResource("Body")
+theme_override_font_sizes/font_size = 21
+theme_override_colors/font_color = Color(0.6745098039215687, 0.7411764705882353, 0.8313725490196079, 1)
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 0
+theme_override_constants/line_spacing = 0
+clip_text = true
+
+
+[node name="Results" type="Label" parent="Index"]
+unique_name_in_owner = true
+offset_left = 0.0
+offset_top = 563.0
+offset_right = 414.0
+offset_bottom = 612.0
+text = "1–10 of 100"
+theme_override_fonts/font = SubResource("Mono")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(0.5333333333333333, 0.796078431372549, 0.7490196078431373, 1)
+horizontal_alignment = 0
+vertical_alignment = 1
+autowrap_mode = 0
+theme_override_constants/line_spacing = 0
+clip_text = true
+
+
+[node name="Reset" type="Button" parent="Index"]
+unique_name_in_owner = true
+offset_left = 448.0
+offset_top = 565.0
+offset_right = 638.0
+offset_bottom = 612.0
+theme_override_fonts/font = SubResource("Bold")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("mutedPlate")
+theme_override_styles/hover = SubResource("mutedHot")
+theme_override_styles/pressed = SubResource("Pressed")
+theme_override_styles/hover_pressed = SubResource("PressedHover")
+theme_override_styles/focus = SubResource("KeyFocus")
+theme_override_colors/font_color = Color(0.7058823529411765, 0.7411764705882353, 0.807843137254902, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9686274509803922, 0.8627450980392157, 1)
+theme_override_colors/font_pressed_color = Color(0.592156862745098, 0.9411764705882353, 0.8431372549019608, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.592156862745098, 0.9411764705882353, 0.8431372549019608, 1)
+mouse_default_cursor_shape = 2
+text = "Clear filters"
+tooltip_text = "Show every entry"
+toggle_mode = false
+
+[node name="PageBack" type="Button" parent="Index"]
+unique_name_in_owner = true
+offset_left = 824.0
+offset_top = 565.0
+offset_right = 991.0
+offset_bottom = 612.0
+theme_override_fonts/font = SubResource("Bold")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("normalPlate")
+theme_override_styles/hover = SubResource("normalHot")
+theme_override_styles/pressed = SubResource("Pressed")
+theme_override_styles/hover_pressed = SubResource("PressedHover")
+theme_override_styles/focus = SubResource("KeyFocus")
+theme_override_colors/font_color = Color(0.9372549019607843, 0.9254901960784314, 0.8509803921568627, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9686274509803922, 0.8627450980392157, 1)
+theme_override_colors/font_pressed_color = Color(0.592156862745098, 0.9411764705882353, 0.8431372549019608, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.592156862745098, 0.9411764705882353, 0.8431372549019608, 1)
+mouse_default_cursor_shape = 2
+text = "←   Previous"
+tooltip_text = ""
+toggle_mode = false
+
+[node name="PageNext" type="Button" parent="Index"]
+unique_name_in_owner = true
+offset_left = 1008.0
+offset_top = 565.0
+offset_right = 1175.0
+offset_bottom = 612.0
+theme_override_fonts/font = SubResource("Bold")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("normalPlate")
+theme_override_styles/hover = SubResource("normalHot")
+theme_override_styles/pressed = SubResource("Pressed")
+theme_override_styles/hover_pressed = SubResource("PressedHover")
+theme_override_styles/focus = SubResource("KeyFocus")
+theme_override_colors/font_color = Color(0.9372549019607843, 0.9254901960784314, 0.8509803921568627, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9686274509803922, 0.8627450980392157, 1)
+theme_override_colors/font_pressed_color = Color(0.592156862745098, 0.9411764705882353, 0.8431372549019608, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.592156862745098, 0.9411764705882353, 0.8431372549019608, 1)
+mouse_default_cursor_shape = 2
+text = "Next   →"
+tooltip_text = ""
+toggle_mode = false
+
+[node name="Reader" type="Control" parent="."]
+unique_name_in_owner = true
+offset_left = 134.0
+offset_top = 149.0
+offset_right = 1310.0
+offset_bottom = 789.0
+visible = false
+
+[node name="Text" type="RichTextLabel" parent="Reader"]
+unique_name_in_owner = true
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 735.0
+offset_bottom = 625.0
+bbcode_enabled = true
+selection_enabled = true
+context_menu_enabled = true
+theme_override_fonts/normal_font = SubResource("Body")
+theme_override_fonts/bold_font = SubResource("Bold")
+theme_override_font_sizes/normal_font_size = 20
+theme_override_constants/line_separation = 6
+theme_override_colors/default_color = Color(0.8784313725490196, 0.8980392156862745, 0.9372549019607843, 1)
+
+[node name="Line2" type="ColorRect" parent="Reader"]
+offset_left = 754.0
+offset_top = 0.0
+offset_right = 755.0
+offset_bottom = 622.0
+color = Color(0.20392156862745098, 0.24705882352941178, 0.32941176470588235, 1)
+mouse_filter = 2
+
+[node name="Reason" type="Label" parent="Reader"]
+unique_name_in_owner = true
+offset_left = 789.0
+offset_top = 0.0
+offset_right = 1168.0
+offset_bottom = 26.0
+text = "HOW THE RULE GROWS"
+theme_override_fonts/font = SubResource("Mono")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.9450980392156862, 0.7803921568627451, 0.5098039215686274, 1)
+horizontal_alignment = 0
+vertical_alignment = 1
+autowrap_mode = 0
+theme_override_constants/line_spacing = 0
+clip_text = true
+
+
+[node name="Design" type="Label" parent="Reader"]
+unique_name_in_owner = true
+offset_left = 789.0
+offset_top = 36.0
+offset_right = 1175.0
+offset_bottom = 230.0
+text = ""
+theme_override_fonts/font = SubResource("Body")
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(0.9490196078431372, 0.8980392156862745, 0.8196078431372549, 1)
+horizontal_alignment = 0
+vertical_alignment = 0
+autowrap_mode = 2
+theme_override_constants/line_spacing = 4
+clip_text = true
+
+
+[node name="YourNotes" type="Label" parent="Reader"]
+unique_name_in_owner = true
+offset_left = 789.0
+offset_top = 239.0
+offset_right = 1172.0
+offset_bottom = 269.0
+text = "MY NOTES"
+theme_override_fonts/font = SubResource("Mono")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.4666666666666667, 0.8705882352941177, 0.7647058823529411, 1)
+horizontal_alignment = 0
+vertical_alignment = 1
+autowrap_mode = 0
+theme_override_constants/line_spacing = 0
+clip_text = true
+
+
+[node name="Notebook" type="TextEdit" parent="Reader"]
+unique_name_in_owner = true
+offset_left = 789.0
+offset_top = 281.0
+offset_right = 1172.0
+offset_bottom = 515.0
+theme_override_fonts/font = SubResource("Body")
+theme_override_font_sizes/font_size = 19
+theme_override_styles/normal = SubResource("Input")
+theme_override_styles/focus = SubResource("FieldFocus")
+theme_override_colors/font_color = Color(0.984313725490196, 0.9176470588235294, 0.8, 1)
+placeholder_text = "What would you change or combine?"
+wrap_mode = 1
+scroll_smooth = true
+
+[node name="Saved" type="Label" parent="Reader"]
+unique_name_in_owner = true
+offset_left = 789.0
+offset_top = 519.0
+offset_right = 1173.0
+offset_bottom = 551.0
+text = "Saved on this device"
+theme_override_fonts/font = SubResource("Body")
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.615686274509804, 0.6862745098039216, 0.7647058823529411, 1)
+horizontal_alignment = 0
+vertical_alignment = 1
+autowrap_mode = 0
+theme_override_constants/line_spacing = 0
+clip_text = true
+
+
+[node name="Copy" type="Button" parent="Reader"]
+unique_name_in_owner = true
+offset_left = 789.0
+offset_top = 565.0
+offset_right = 1172.0
+offset_bottom = 615.0
+theme_override_fonts/font = SubResource("Bold")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("normalPlate")
+theme_override_styles/hover = SubResource("normalHot")
+theme_override_styles/pressed = SubResource("Pressed")
+theme_override_styles/hover_pressed = SubResource("PressedHover")
+theme_override_styles/focus = SubResource("KeyFocus")
+theme_override_colors/font_color = Color(0.9372549019607843, 0.9254901960784314, 0.8509803921568627, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9686274509803922, 0.8627450980392157, 1)
+theme_override_colors/font_pressed_color = Color(0.592156862745098, 0.9411764705882353, 0.8431372549019608, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.592156862745098, 0.9411764705882353, 0.8431372549019608, 1)
+mouse_default_cursor_shape = 2
+text = "Copy page + notes"
+tooltip_text = "Copy the chain and personal notes to your clipboard"
+toggle_mode = false

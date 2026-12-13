@@ -1,0 +1,185 @@
+{
+  "slug": "impulse",
+  "name": "The Quiet Boot",
+  "idea": "Hold Catch on impact to stop a moving body. Kick to spend that force.",
+  "icon": "boot",
+  "law": "Tuck both heels to focus a landing. Hold Catch at impact to store the impulse and stop the moving body. The next Kick releases it along your facing. One charge fits. Greater mass turns it into less speed.",
+  "why": "First you need a hard impact. Then you need a soft landing in precisely the same place. Once players know that stopping and launching are the same transaction, an obstacle becomes a battery.",
+  "rooms": [
+    {
+      "name": "Heel chime",
+      "biome": "mill",
+      "icon": "drum",
+      "goal": "Make the buried gong ring loud enough to wake the hall.",
+      "place": "The stamping mill",
+      "tell": "A loaded sack hits the drum harder than an empty one from the same height. Its drawstring pulls tight before impact.",
+      "at": 1,
+      "wrong": "Right only",
+      "reason": "A normal landing spreads the impact. The skin flexes but the striker underneath misses the gong.",
+      "moves": [
+        {
+          "keys": "Right + Jump",
+          "action": "Leap from the upper lip toward the round drum."
+        },
+        {
+          "keys": "Down at the apex",
+          "action": "Tuck both feet into a dive. Keep Down held until the drum bends."
+        },
+        {
+          "keys": "Release Down",
+          "action": "Spring clear so the drum skin rebounds into the brass striker."
+        }
+      ],
+      "insight": "The striker rang when the compressed skin kicked back. A hit from below can start the very same motion."
+    },
+    {
+      "name": "The silent landing",
+      "biome": "frost",
+      "icon": "feather",
+      "goal": "Make the same high drop without waking the roost.",
+      "place": "Heel chime",
+      "tell": "A padded practice boot lights its sole when a falling acorn stops on it. The next tap sends the acorn to the rafters.",
+      "at": 2,
+      "wrong": "Dive without Catch",
+      "reason": "The compact landing hits the drum as taught. Here its sound wakes the flock and seals the hatch.",
+      "moves": [
+        {
+          "keys": "Right + Jump from ledge",
+          "action": "Clear the sharp edge and aim for the drum. You still need all the height of the first fall."
+        },
+        {
+          "keys": "Down + hold Catch",
+          "action": "Cup the impact in your heels just before landing. The drum stays level. One gold mark appears on the boot."
+        },
+        {
+          "keys": "Face Right + Kick",
+          "action": "Spend the stored drop on the little latch instead of the drum. Slip under the sleeping birds."
+        }
+      ],
+      "insight": "The empty boot kept a landing quiet by taking the impact. A silent landing here also charges your first kick."
+    },
+    {
+      "name": "The wrong mass",
+      "biome": "mill",
+      "icon": "box",
+      "goal": "Push the far shuttle past its stop with only one stored impact.",
+      "place": "The silent landing",
+      "tell": "Two carts take an identical kick. The empty one rolls twice as far as the loaded one. The receiver cares about distance.",
+      "at": 3,
+      "wrong": "Kick the loaded cart",
+      "reason": "Its wheels barely cross the first notch. You used the whole charge moving twice the mass.",
+      "moves": [
+        {
+          "keys": "Fall Right with Catch",
+          "action": "Land in the loading bay. Keep the impact in your boot and stand between the two carts."
+        },
+        {
+          "keys": "Hold still, face Right",
+          "action": "Read the number of blocks in each cart. Select the single empty frame, even though it looks too small."
+        },
+        {
+          "keys": "Up + Kick at light cart",
+          "action": "Aim at its upper handle to choose it over the stacked cart. The frame clears both notches and trips the stop."
+        }
+      ],
+      "insight": "A single charge moved the light cart farther. The little brass toe can reach the skin when the casing cannot."
+    },
+    {
+      "name": "Stop the mill",
+      "biome": "kiln",
+      "icon": "wheel",
+      "goal": "Take the motion out of the flywheel and send it into the overhead bell.",
+      "place": "The wrong mass",
+      "tell": "The boot symbol appears on the rim as well as the floor. A moving spoke can supply its own impact if you meet it with an empty boot.",
+      "at": 1,
+      "wrong": "Catch your own landing",
+      "reason": "The boot is already full. The rim cannot transfer its momentum. It keeps spinning and knocks you back.",
+      "moves": [
+        {
+          "keys": "Walk Right on floor",
+          "action": "Approach the mill without jumping. Save your empty boot for the turning rim."
+        },
+        {
+          "keys": "Hold Catch at low spoke",
+          "action": "Plant your foot in the marked socket just as the painted spoke arrives. The wheel stops and your boot lights."
+        },
+        {
+          "keys": "Up + Kick under bell",
+          "action": "Return the impulse vertically through the slack hammer. The wheel stays stopped."
+        }
+      ],
+      "insight": "The turning rim filled a boot even while you stood still. Keep it empty until the marked spoke reaches you."
+    },
+    {
+      "name": "A fall with no end",
+      "biome": "dusk",
+      "icon": "spring",
+      "goal": "Climb a shaft with no floor by reclaiming the force of each landing.",
+      "place": "Stop the mill",
+      "tell": "The two spring faces point inward. A kick into fixed stone pushes the wearer backward. The second anchor is higher and lighter.",
+      "at": 3,
+      "wrong": "Catch at the apex",
+      "reason": "At the top you have no speed to take. The second boot stays dark and you fall between the anchors.",
+      "moves": [
+        {
+          "keys": "Right + Catch on falling piston",
+          "action": "Steal the moving piston’s impact. Turn away from the first fixed ledge."
+        },
+        {
+          "keys": "Down Left + Kick",
+          "action": "Kick the fixed face to launch up and right. Keep your boot empty as you pass the crest."
+        },
+        {
+          "keys": "Catch at wall, Down Right + Kick",
+          "action": "Take the sideways impact from the fixed wall and immediately kick back. The two diagonal launches reach the hidden lip."
+        }
+      ],
+      "insight": "The fixed anchor had nowhere to go. Kicking it sent you flying in the opposite direction."
+    },
+    {
+      "name": "Strike from below",
+      "goal": "Make the first drum sound from underneath without landing on it.",
+      "tell": "Below the drumskin a smaller brass heel points upward. Its mass matches the empty cart. A sideways kick into the fixed rim can reach the lower tunnel.",
+      "icon": "star",
+      "biome": "mill",
+      "place": "Heel chime",
+      "at": 4,
+      "wrong": "Kick the bell directly",
+      "reason": "The hammer is out of reach from below. You spend the charge on its heavy casing and slip past the tiny striker.",
+      "moves": [
+        {
+          "from": 1,
+          "keys": "Catch a high landing",
+          "action": "Keep the familiar drum silent. Store the whole fall in one boot and step onto the narrow rim."
+        },
+        {
+          "from": 4,
+          "keys": "Kick Left into fixed post",
+          "action": "Recoil down through the side opening, curving into the narrow underside of the drum."
+        },
+        {
+          "from": 3,
+          "keys": "Catch at moving spoke",
+          "action": "Empty boots can take the turning impact. Hold the marked spoke until the small wheel goes still."
+        },
+        {
+          "from": 2,
+          "keys": "Point Up at light striker",
+          "action": "Pick the thin brass toe under the skin. Avoid the massive drum case that surrounds it."
+        },
+        {
+          "from": 0,
+          "keys": "Kick Up, release Down",
+          "action": "Send the light striker up into the skin. The reverse note wakes a hollow chamber below the mill."
+        }
+      ]
+    }
+  ],
+  "foreshadow": [
+    "boot",
+    125,
+    137
+  ],
+  "short": "Steal an impact and spend it in one kick.",
+  "topic": 0
+}

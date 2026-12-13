@@ -1,0 +1,185 @@
+{
+  "slug": "thread",
+  "name": "The Red Thread",
+  "idea": "Hold Stitch to lay thread. Release to send a brass shuttle along it at a fixed speed.",
+  "icon": "rope",
+  "law": "Hold Stitch as you move. Release it and a brass shuttle runs your route from the start at constant speed. Only the shuttle has weight. Join the ends to repeat.",
+  "why": "The path becomes a second pair of hands. Length buys time, height chooses contacts, and a closed path builds a clock. When you return, pressing the switch that first taught you about weight wipes out your progress.",
+  "rooms": [
+    {
+      "name": "The late train",
+      "biome": "mill",
+      "icon": "clock",
+      "goal": "Cross the gate while the shuttle weighs down the brass plate.",
+      "place": "The tailor’s bench",
+      "tell": "A bobbin follows every kink in an abandoned seam. Two identical bobbins arrive together only on equal lengths.",
+      "at": 1,
+      "wrong": "Stitch + walk right",
+      "reason": "The short route hits the plate while you are still on the wrong side of the arch. It closes in your face.",
+      "moves": [
+        {
+          "keys": "Hold Stitch + Right + Jump",
+          "action": "Jump high from the white stitch. The arc adds distance without changing where you land."
+        },
+        {
+          "keys": "Keep Stitch + Right",
+          "action": "Walk over the plate to the red pin. Your boots are too light to move it."
+        },
+        {
+          "keys": "Release Stitch + run Right",
+          "action": "Race the shuttle. The long arc delays its arrival on the plate until you reach the arch."
+        }
+      ],
+      "insight": "On the first crossing the shuttle arrived later if you jumped. A longer arc gives you time to stand in the return passage."
+    },
+    {
+      "name": "Two dark beats",
+      "biome": "night",
+      "icon": "eye",
+      "goal": "Blink the two light sensors in succession with a single pass.",
+      "place": "The late train",
+      "tell": "A moth briefly interrupts one thin beam. The second sensor is higher, on the falling side of a jump.",
+      "at": 1,
+      "wrong": "Stitch along the floor",
+      "reason": "The brass follows the low seam under both beams. Neither eye blinks.",
+      "moves": [
+        {
+          "keys": "Stitch + Right + Jump",
+          "action": "Make one high arc from the left stitch so the rising thread cuts the lower beam."
+        },
+        {
+          "keys": "Hold Right to land",
+          "action": "Let the descending side cross the higher beam before landing at the pin."
+        },
+        {
+          "keys": "Release Stitch, then Right",
+          "action": "The opaque shuttle interrupts the beams in order. Go through as the second eye closes."
+        }
+      ],
+      "insight": "The eye only blinked where the path physically crossed its beam. You can avoid the plate by raising the return path just a little."
+    },
+    {
+      "name": "The hungry clasp",
+      "biome": "grove",
+      "icon": "fruit",
+      "goal": "Deliver a seed to the socket without feeding it a pebble.",
+      "place": "Two dark beats",
+      "tell": "At the orchard a shuttle carries one burr. It skips a second burr even when it brushes it directly.",
+      "at": 1,
+      "wrong": "Walk across both objects",
+      "reason": "The pebble fills the single clasp. The seed stays behind and the socket spits out the stone.",
+      "moves": [
+        {
+          "keys": "Hold Stitch + Jump Right",
+          "action": "Hop the grey pebble. A high path can exclude a pickup as easily as it can reach one."
+        },
+        {
+          "keys": "Keep Stitch + walk Right",
+          "action": "Lay the flat part through the seed and stop inside the green socket."
+        },
+        {
+          "keys": "Release Stitch + Right",
+          "action": "The brass takes the first thing it touches, then drops it at the end. Follow the growing shoot."
+        }
+      ],
+      "insight": "Taking the pebble meant losing the seed. Start before the unwanted object to give yourself room to avoid its touch."
+    },
+    {
+      "name": "A crossing in ink",
+      "biome": "ink",
+      "icon": "note",
+      "goal": "Ring the high bell before the low one, crossing your own thread.",
+      "place": "The hungry clasp",
+      "tell": "A spool of two colours slides straight across a crossing in the workroom. It follows sewing order through intersections.",
+      "at": 1,
+      "wrong": "Stitch + Right on foot",
+      "reason": "The low bell sounds first. The lock resets even if you touch both bells later.",
+      "moves": [
+        {
+          "keys": "Stitch + high jump Right",
+          "action": "Leap over the low bell into the high bell. Land on the right stitch."
+        },
+        {
+          "keys": "Hold Stitch + Left, then Right",
+          "action": "Double back along the ground through the low bell. Jump over it on the return to the pin."
+        },
+        {
+          "keys": "Release Stitch + Right",
+          "action": "The shuttle ignores the crossing and plays the bells in the order you touched them."
+        }
+      ],
+      "insight": "One trip rang two bells in sequence. Count the touches that the shuttle makes, including the trip back."
+    },
+    {
+      "name": "The perpetual loom",
+      "biome": "dusk",
+      "icon": "gear",
+      "goal": "Keep two successive gates cycling with one shuttle and leave through both.",
+      "place": "A crossing in ink",
+      "tell": "A wall sampler shows a red ring without a cut end. Each arch bears the same brass plate symbol. Both respond to the same weight.",
+      "at": 2,
+      "wrong": "Release at the far stitch",
+      "reason": "An open path gives one pulse. You pass the first gate and the shuttle unravels before the second.",
+      "moves": [
+        {
+          "keys": "Hold Stitch + run Right",
+          "action": "Sew across the plate. The shuttle must hit it once per lap."
+        },
+        {
+          "keys": "Keep Stitch + Jump Left",
+          "action": "Leap back above the plate and land exactly on your first stitch. The ends fuse."
+        },
+        {
+          "keys": "Release, run Right, wait, Right",
+          "action": "Cross the first arch on pulse one. Wait in the alcove. Take the second on the next lap. The machine runs behind you."
+        }
+      ],
+      "insight": "When the last stitch touched the first one, the same shuttle kept coming back. Neither your presence nor a second launch was needed."
+    },
+    {
+      "name": "The night shift",
+      "goal": "Ring the tailor’s hidden alarm twice while keeping the main gate shut.",
+      "tell": "The little bell above the first plate is wired to a second passage. The mark under the bell is a loop, and the floor switch cancels its count.",
+      "icon": "star",
+      "biome": "mill",
+      "place": "The late train",
+      "at": 3,
+      "wrong": "Run back over the plate",
+      "reason": "The first chime registers, then the weight hits the plate. The small counter empties. Opening the obvious door is what erases your progress.",
+      "moves": [
+        {
+          "from": 2,
+          "keys": "Hold Stitch at white pin",
+          "action": "Mark the first pin, treating the plate like the pebble you had to avoid. Put the start well to its left."
+        },
+        {
+          "from": 3,
+          "keys": "High jump Right through bell",
+          "action": "Touch the high bell at your apex. Land beyond the plate without stitching the floor across it."
+        },
+        {
+          "from": 1,
+          "keys": "Low jump Left over plate",
+          "action": "Clear the plate by a boot, passing below the bell. You want exactly one ring on each circuit."
+        },
+        {
+          "from": 4,
+          "keys": "Land on start, release Stitch",
+          "action": "Fuse the two ends. A single thread now plays the note at fixed intervals all by itself."
+        },
+        {
+          "from": 0,
+          "keys": "Walk under it, Down at second ring",
+          "action": "Stand in the hollow under the route. Two uninterrupted rings send the entire floor down into the station."
+        }
+      ]
+    }
+  ],
+  "foreshadow": [
+    "bell",
+    114,
+    47
+  ],
+  "short": "Sew a route for a moving brass weight.",
+  "topic": 0
+}

@@ -1,0 +1,185 @@
+{
+  "slug": "script",
+  "name": "The Walking Alphabet",
+  "idea": "Arrows form a word. Read them in order and act from the centre.",
+  "icon": "rune",
+  "law": "A three-stroke word describes directions from a shared centre. Read the marks in time order. Reflections exchange left and right. Every matching object in the world accepts the same word through its own form of motion.",
+  "why": "A decorative pattern becomes a verb the player can use without a menu. The final inscription is the route between places visited hours apart. No new tool appears when you realise the map can read.",
+  "rooms": [
+    {
+      "name": "Afterwriting",
+      "biome": "ink",
+      "icon": "book",
+      "goal": "Read the three gestures hidden in an apparently blank wall.",
+      "place": "The scribe's attic",
+      "tell": "A sleeping scribe slides a slate under a blanket. Three strokes glow one after another as the room goes dark.",
+      "at": 2,
+      "wrong": "Expose the wall",
+      "reason": "The light bleaches the ink. You lose the order and the wall looks blank again.",
+      "moves": [
+        {
+          "keys": "Hold Shade",
+          "action": "Keep the slate inside the dark patch until three pale strokes emerge."
+        },
+        {
+          "keys": "Watch the fade",
+          "action": "Follow the bright edge of each stroke as it fades from the wall."
+        },
+        {
+          "keys": "Grip + Right, Left, Up",
+          "action": "Trace Right, Left, Up in fading order. The three stored marks stay on the slate even after you uncover your lamp."
+        }
+      ],
+      "insight": "The strokes disappeared one at a time. Their order was set by fading, even when you stood on the other side of the wall."
+    },
+    {
+      "name": "Walking score",
+      "biome": "ink",
+      "icon": "note",
+      "goal": "Play a written phrase without owning an instrument.",
+      "place": "Afterwriting",
+      "tell": "A dancer crosses three marks. Each tile rings on landing, and the score above the floor lights one stroke at a time.",
+      "at": 2,
+      "wrong": "Run across all three",
+      "reason": "The first mismatch blanks the score. It records landings in written order, not the positions of the pads.",
+      "moves": [
+        {
+          "keys": "Stand on the centre tile",
+          "action": "Face the wall. Read the arrows on your inscription from first to last."
+        },
+        {
+          "keys": "Jump Right, centre, Left, centre, Up",
+          "action": "Touch the indicated pad and return through the centre after every note."
+        },
+        {
+          "keys": "Hold the last landing",
+          "action": "Let the last pad sink completely. The resonator sustains the completed chord."
+        }
+      ],
+      "insight": "A landing meant a direction from the middle tile. Going through centre lets you start every mark from the same origin."
+    },
+    {
+      "name": "Roller print",
+      "biome": "mill",
+      "icon": "rune",
+      "goal": "Read the underside of a stone too heavy to lift.",
+      "place": "Walking score",
+      "tell": "An inked cart wheel leaves a line of repeating symbols. A carved stone has an identical band around its rim.",
+      "at": 1,
+      "wrong": "Push it across dry",
+      "reason": "Dry grooves leave only dents. There is no contrast between a carved arrow and a scratch.",
+      "moves": [
+        {
+          "keys": "Grip + Left",
+          "action": "Roll the carved rim through the dark ink tray."
+        },
+        {
+          "keys": "Right for one full turn",
+          "action": "Push until the notch touches the paper for the second time."
+        },
+        {
+          "keys": "Grip the paper, turn it",
+          "action": "Read the ordered arrows from the back so the mirrored print faces correctly."
+        }
+      ],
+      "insight": "Turning the sheet swapped the two horizontal arrows. The notch showed which way to read time."
+    },
+    {
+      "name": "The growing word",
+      "biome": "grove",
+      "icon": "seed",
+      "goal": "Wake a living vine from three dormant shoots.",
+      "place": "The gardener's lintel",
+      "tell": "A carving pairs each arrow with a leaning sprout. The gardener bends seedlings in the same order as the strokes above the door.",
+      "at": 2,
+      "wrong": "Pull the tallest first",
+      "reason": "The bud opens too early. Its roots separate and the other shoots curl away.",
+      "moves": [
+        {
+          "keys": "Down beside the seed bed",
+          "action": "Compare each carved direction with the lean of a shoot."
+        },
+        {
+          "keys": "Grip Right, Left, Up",
+          "action": "Bend the matching sprouts together one at a time. Follow the three arrows."
+        },
+        {
+          "keys": "Release all three",
+          "action": "Let the tips unwind together. The roots stay braided and the vine grows."
+        }
+      ],
+      "insight": "The three sprouts held one another when released together. This inscription can also hold several marks at once."
+    },
+    {
+      "name": "A word of rooms",
+      "biome": "night",
+      "icon": "book",
+      "goal": "Write the old word using the rooms themselves to reveal an unlabelled exit.",
+      "place": "The growing word",
+      "tell": "A bell, printing wheel and sprout lie right, left and above the same atrium. The pad score began and ended at a central tile.",
+      "at": 2,
+      "wrong": "Visit in discovery order",
+      "reason": "Going left to the press first makes a different word. The map shows a pale scratch and immediately forgets it.",
+      "moves": [
+        {
+          "keys": "Down at the atrium",
+          "action": "Spread the map on the centre tile. The faded stroke order is right, left, up. Identify the three matching doorways."
+        },
+        {
+          "keys": "Right, back, Left, back",
+          "action": "Enter the bell room and return through its own doorway. Visit the printing room and return to the same centre."
+        },
+        {
+          "keys": "Up, then hold still",
+          "action": "Enter the garden and wait on the threshold. The whole itinerary is one word. A blank fourth doorway takes its name."
+        }
+      ],
+      "insight": "A whole room was one step of a larger word. The empty room might have a meaning even with no arrow in it."
+    },
+    {
+      "name": "The word for silence",
+      "goal": "Erase the original wall inscription by spelling it from its other side.",
+      "tell": "The lower corner bears a reversed wheel notch. The word you learned was Right, Left, Up. Behind the wall its first two arrows trade places.",
+      "icon": "star",
+      "biome": "ink",
+      "place": "Afterwriting",
+      "at": 3,
+      "wrong": "Reverse the time order",
+      "reason": "Up, Left, Right reverses the order of the strokes. Looking through the sheet changes direction while keeping the three beats in place.",
+      "moves": [
+        {
+          "from": 0,
+          "keys": "Shade and watch all three",
+          "action": "Recover the word from the fading wall. Record which stroke vanished first without tracing anything yet."
+        },
+        {
+          "from": 2,
+          "keys": "Grip lower edge, turn sheet",
+          "action": "The notch is on the other side. Read the arrows through the back as you did with the roller print."
+        },
+        {
+          "from": 1,
+          "keys": "Left, centre, Right, centre, Up",
+          "action": "Use the reflected word while preserving its rhythm. The central slate sinks like a musical tile."
+        },
+        {
+          "from": 3,
+          "keys": "Hold all three, release together",
+          "action": "Wait for all three root tips to meet. Their tension lifts the wall like the back cover of a book."
+        },
+        {
+          "from": 4,
+          "keys": "Step through, Down + Chart",
+          "action": "Stand in the newly empty room and read its outline. The blank tile is a rest that can be inserted between any two words."
+        }
+      ]
+    }
+  ],
+  "foreshadow": [
+    "wheel",
+    103,
+    85
+  ],
+  "short": "Read one word in ink, motion and maps.",
+  "topic": 4
+}

@@ -1,0 +1,185 @@
+{
+  "slug": "resonance",
+  "name": "The Held Note",
+  "idea": "Hold Hum to stop anything tuned to your note. Release to let it move again.",
+  "icon": "bell",
+  "law": "Touch a sounding body, then hold Hum to prolong its note. Anything with a matching ripple stops where it is. Release and it continues with its old speed. You can sing one pitch at a time.",
+  "why": "What begins as a staircase becomes a material filter and a way to edit a collision. A returning echo can take over your part while you sing something else.",
+  "rooms": [
+    {
+      "name": "Rainhold",
+      "biome": "rain",
+      "icon": "bell",
+      "goal": "Climb the rain to reach the bell tower.",
+      "place": "The chapel",
+      "tell": "Lightning strikes the bell. A moth lands on a raindrop and falls when the last vibration fades. Try prolonging the sound yourself.",
+      "at": 2,
+      "wrong": "Tap Hum, then jump",
+      "reason": "The drop starts falling again. You need to keep humming all the way to the stone ledge.",
+      "moves": [
+        {
+          "keys": "Right + Jump",
+          "action": "Brush the hanging bell with your hood to start the note."
+        },
+        {
+          "keys": "Hold Hum",
+          "action": "Match the ring before it fades. Watch the drops stop at different heights."
+        },
+        {
+          "keys": "Hold Hum + Right + Jump",
+          "action": "Hop along all three drops. Release Hum only when your boots touch stone."
+        }
+      ],
+      "insight": "The rain held still only as long as a note sounded. A hum buys time to change your position before the next note."
+    },
+    {
+      "name": "The wheel’s tooth",
+      "biome": "mill",
+      "icon": "wheel",
+      "goal": "Use one rotating tooth as a bridge to the other bank.",
+      "place": "Rainhold",
+      "tell": "The brass hub gives off the same circular ripple as the chapel bell. Two long teeth barely reach the banks when horizontal.",
+      "at": 2,
+      "wrong": "Hum at once",
+      "reason": "The wheel stops diagonally. You can land on the near tooth, but the far one ends below the cliff.",
+      "moves": [
+        {
+          "keys": "Jump against the hub",
+          "action": "Brush the sounding stud and retreat to the left bank. Listen for the long pitch."
+        },
+        {
+          "keys": "Hold Hum at the stripe",
+          "action": "As the long spokes line up with the two white notches, sustain the hum to stop the wheel."
+        },
+        {
+          "keys": "Hold Hum + Right + Jump twice",
+          "action": "Use the horizontal rim as a bridge. Let the mill restart only once your feet are on stone."
+        }
+      ],
+      "insight": "The wheel became a level bridge only when you stopped it at the notches. These two lower ledges need the same alignment."
+    },
+    {
+      "name": "A sieve of sound",
+      "biome": "frost",
+      "icon": "crystal",
+      "goal": "Catch the falling ice while letting liquid water reach the seed.",
+      "place": "The wheel’s tooth",
+      "tell": "Round ripples follow the water. Ice carries a much smaller double ring. The two forks beside the bank reproduce those signs.",
+      "at": 1,
+      "wrong": "Tap the low fork",
+      "reason": "The hum catches the water. The ice keeps falling and knocks the seed out of the cup.",
+      "moves": [
+        {
+          "keys": "Jump to the high fork",
+          "action": "Touch the one with paired rings to learn the ice pitch. Skip the low water fork."
+        },
+        {
+          "keys": "Hold Hum above the cup",
+          "action": "Freeze only the falling shard. Water streams around it and enters the planter."
+        },
+        {
+          "keys": "Keep Hum + Jump Right",
+          "action": "Stand on the suspended ice and leap to the open flower. The water has done the growing."
+        }
+      ],
+      "insight": "Two rings picked out ice while the falling water continued. Each material can keep its own voice."
+    },
+    {
+      "name": "A stolen impact",
+      "biome": "kiln",
+      "icon": "stone",
+      "goal": "Strike the hanging gong as it swings into the path of a flying stone.",
+      "place": "A sieve of sound",
+      "tell": "A stone resumes falling as soon as the singing stops. The hammer mark on the gong sits one falling beat below the stripe.",
+      "at": 3,
+      "wrong": "Release on contact",
+      "reason": "The stone still has distance to travel. The gong has already swung past when the stone reaches its height.",
+      "moves": [
+        {
+          "keys": "Tap the quarry fork",
+          "action": "Borrow the stone pitch from the split block and walk to the sight line."
+        },
+        {
+          "keys": "Hold Hum at the stripe",
+          "action": "Suspend the flying stone above the pit. The untuned gong continues its swing."
+        },
+        {
+          "keys": "Release one beat early",
+          "action": "Let go at the preceding notch. The stone keeps its old velocity and meets the gong below."
+        }
+      ],
+      "insight": "The stone kept its speed after a rest. Let the droplet fall early enough for its echo to catch it on the lower line."
+    },
+    {
+      "name": "The choir of one",
+      "biome": "ink",
+      "icon": "note",
+      "goal": "Hold rain and ice at once to reach the secret balcony.",
+      "place": "A stolen impact",
+      "tell": "A cupped wall returns a note a beat later. In the sieve, a different pitch kept each material suspended. An echo can sing one part.",
+      "at": 2,
+      "wrong": "Change straight to high",
+      "reason": "The low note dies when you change pitch. The droplet falls before you can use the second step.",
+      "moves": [
+        {
+          "keys": "Hold low Hum facing Left",
+          "action": "Sing the water pitch into the shell long enough to store the full note."
+        },
+        {
+          "keys": "Wait for echo, tap high fork",
+          "action": "Listen for the answering ring. While it holds the droplet, brush the second fork."
+        },
+        {
+          "keys": "Hold high Hum + Jump twice",
+          "action": "Sustain the ice tone and hop from droplet to shard. Reach the balcony before the low echo decays."
+        }
+      ],
+      "insight": "The returning note did the work of a second singer. A shell keeps singing for as long as the note you put into it."
+    },
+    {
+      "name": "A silent third voice",
+      "goal": "Cross the rain twice and deliver a frozen echo to the chapel alcove.",
+      "tell": "The chapel shell is carved inside the waterfall. Its echo will be carried by a droplet as long as that particular drop stays suspended.",
+      "icon": "star",
+      "biome": "rain",
+      "place": "Rainhold",
+      "at": 3,
+      "wrong": "Release the held note immediately",
+      "reason": "The echo falls with the first drop, sounding below the alcove. There is no answering voice to hold the return path.",
+      "moves": [
+        {
+          "from": 0,
+          "keys": "Jump at the bell, hold low Hum",
+          "action": "Suspend the same first staircase. Stop on its middle drop, beside the shallow shell."
+        },
+        {
+          "from": 4,
+          "keys": "Turn into shell, sustain low",
+          "action": "Store a full note in the alcove. A bright ring appears inside the middle drop before the echo starts."
+        },
+        {
+          "from": 3,
+          "keys": "Release at the silver line",
+          "action": "Let the singing drop fall exactly one notch. Its stored echo takes over at the height of the hidden lower stair."
+        },
+        {
+          "from": 2,
+          "keys": "Tap high fork + hold Hum",
+          "action": "Use the echo’s low voice to keep the water still. Sing the high pitch yourself to stop the falling crystal."
+        },
+        {
+          "from": 1,
+          "keys": "Jump Left twice under ledge",
+          "action": "Travel below the original start on the two different notes. Land inside the underside of the bell tower."
+        }
+      ]
+    }
+  ],
+  "foreshadow": [
+    "shell",
+    159,
+    72
+  ],
+  "short": "Sing to stop things tuned to a note.",
+  "topic": 2
+}

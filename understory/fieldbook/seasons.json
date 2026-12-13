@@ -1,0 +1,185 @@
+{
+  "slug": "seasons",
+  "name": "An Orchard of Hours",
+  "idea": "Pluck takes one season from a living thing. Give passes it to another.",
+  "icon": "clock",
+  "law": "Hold Pluck to rewind a living thing by one season. Your ring holds one season. Press Give against a second thing to age it. Each stage has its own structure. Anything that broke off before a rewind stays separate.",
+  "why": "The eye follows the tree, but the enduring changes are the fruit that fell, the empty cocoon and the nest that did not rewind. Those leftovers make a finite supply of time surprisingly powerful.",
+  "rooms": [
+    {
+      "name": "An early harvest",
+      "biome": "grove",
+      "icon": "fruit",
+      "goal": "Grow a stepping tree where the ground is too low to jump from.",
+      "place": "The sundial",
+      "tell": "A gardener picks a glowing ring out of a blooming branch. The branch closes and a nearby bud opens in its place.",
+      "at": 1,
+      "wrong": "Give to the sapling first",
+      "reason": "The ring is empty. The young branch twitches without gaining height. You must make something else younger.",
+      "moves": [
+        {
+          "keys": "Hold Pluck on old tree",
+          "action": "Take one season from the left tree. Its crown sinks while the little ring fills."
+        },
+        {
+          "keys": "Right + Give to sprout",
+          "action": "Put the stolen season into the short plant. Its top rises high enough to jump from."
+        },
+        {
+          "keys": "Jump on crown, then Right",
+          "action": "Use the new height to clear the ledge. The first tree is still young."
+        }
+      ],
+      "insight": "A single year took a tree to fruiting age. Start by spending the ring, even though the last step needs it empty."
+    },
+    {
+      "name": "A younger lock",
+      "biome": "cave",
+      "icon": "seed",
+      "goal": "Fit through the gate made from interlocking woody roots.",
+      "place": "An early harvest",
+      "tell": "As the donor tree became young, its branches pulled away from the wall. The barred door has white growth rings on its roots.",
+      "at": 1,
+      "wrong": "Age the gate",
+      "reason": "A second layer of roots grows over the seam. The biggest stage has the least empty space.",
+      "moves": [
+        {
+          "keys": "Give stored season to moss",
+          "action": "Empty the ring into a harmless patch. That makes room to take a season from the lock."
+        },
+        {
+          "keys": "Hold Pluck at root joint",
+          "action": "Shrink the root back to its pliable stage. Stop as soon as the arch clears."
+        },
+        {
+          "keys": "Crouch + Right",
+          "action": "Slip under the young stem. Keep its missing season with you on the other side."
+        }
+      ],
+      "insight": "A root pulled out of the doorway when you made it younger. An empty ring can take the year that is blocking your way."
+    },
+    {
+      "name": "Windfall",
+      "biome": "dusk",
+      "icon": "leaf",
+      "goal": "Weigh down a distant pan while returning the tree to its original size.",
+      "place": "A younger lock",
+      "tell": "The orchard keeper rewinds a branch. An apple already in the basket stays in the basket. Loose things have their own age.",
+      "at": 2,
+      "wrong": "Pluck as fruit appears",
+      "reason": "The fruit still belongs to the branch. Both shrink together, so there is no loose weight to carry.",
+      "moves": [
+        {
+          "keys": "Give one season at the trunk",
+          "action": "Ripen the heavy apple over the catching tray. Wait for its stem to turn pale."
+        },
+        {
+          "keys": "Shake Right, wait for bounce",
+          "action": "Separate the apple physically. The first bounce shows it is an object in its own right."
+        },
+        {
+          "keys": "Pluck trunk, push Right",
+          "action": "Return the tree to its short stage so you can roll the surviving fruit under the beam and into the pan."
+        }
+      ],
+      "insight": "The fallen apple remained full-sized when you rewound its parent. You can get your year back without losing the new seed."
+    },
+    {
+      "name": "The empty house",
+      "biome": "frost",
+      "icon": "moth",
+      "goal": "Free a moth and keep its shed cocoon large enough to use as a boat.",
+      "place": "Windfall",
+      "tell": "A discarded shell has a second set of rings inside. After hatching, the shell and its inhabitant can age separately.",
+      "at": 3,
+      "wrong": "Give to the moth",
+      "reason": "It grows too heavy for the water. The little discarded shell stays small and sinks under your boots.",
+      "moves": [
+        {
+          "keys": "Give to cocoon",
+          "action": "Advance it to hatching. Wait for the insect to take flight and leave the husk behind."
+        },
+        {
+          "keys": "Jump + Pluck flying moth",
+          "action": "Take a season from the independent adult. It becomes a small winged form. The husk stays open."
+        },
+        {
+          "keys": "Give to husk, jump inside",
+          "action": "Age the empty case into a broad dry shell. Its passenger has already left, so it floats across."
+        }
+      ],
+      "insight": "An empty husk and its inhabitant aged separately after hatching. The fallen fruit now has an independent history."
+    },
+    {
+      "name": "One year twice",
+      "biome": "night",
+      "icon": "flower",
+      "goal": "Bloom two distant night flowers with a single borrowed season.",
+      "place": "The empty house",
+      "tell": "A night flower latches its mirror open when pollen hits it. The pollen separates just like the husk. The mirrors need to stay open, even if the flowers close.",
+      "at": 2,
+      "wrong": "Pluck before the pollen lands",
+      "reason": "No separate grain has reached the mirror. The first light goes out when the blossom closes.",
+      "moves": [
+        {
+          "keys": "Give to left flower, Shake",
+          "action": "Send its pollen across the gap. A gold speck must stick to the mirror and turn it toward the centre."
+        },
+        {
+          "keys": "Wait for glint, Pluck left",
+          "action": "Take the same growing season back. The blossom folds, but its detached pollen keeps the first mirror locked."
+        },
+        {
+          "keys": "Right + Give, Shake again",
+          "action": "Spend the recovered year on the second flower. Both reflected rays now meet on the midnight dial."
+        }
+      ],
+      "insight": "The pollen stayed on the mirrors while its plant grew young again. A detached bud can survive a similar exchange."
+    },
+    {
+      "name": "The parent of the tree",
+      "goal": "Grow the orchard’s first tree from its own fruit and take the original year away.",
+      "tell": "The old tree has a hollow trunk with a dry ring at its base. The big tree is keeping its own young shoot in the dark.",
+      "icon": "star",
+      "biome": "grove",
+      "place": "An early harvest",
+      "at": 3,
+      "wrong": "Give the year back to the tree",
+      "reason": "The parent grows up around the seed. It takes all the light. The detached seed cannot hatch while the tall crown exists.",
+      "moves": [
+        {
+          "from": 0,
+          "keys": "Give to the original tree",
+          "action": "Spend your one season to ripen its last apple. Leave the low shoot untouched."
+        },
+        {
+          "from": 2,
+          "keys": "Shake, wait, Pluck parent",
+          "action": "Let the fruit fall completely free. Take back the season. The shrinking trunk exposes a pocket of light."
+        },
+        {
+          "from": 3,
+          "keys": "Give year to the fallen seed",
+          "action": "Change the age of the detached fruit. A new shoot opens inside the younger hollow parent."
+        },
+        {
+          "from": 4,
+          "keys": "Shake shoot, reclaim the year",
+          "action": "Separate a bud before taking back the year again. The living bud stays in the opening of the parent."
+        },
+        {
+          "from": 1,
+          "keys": "Pluck lock after feeding bud",
+          "action": "Give the spare year to the bud. With an empty ring, shrink the last root blocking the hollow. Walk inside the family tree."
+        }
+      ]
+    }
+  ],
+  "foreshadow": [
+    "seed",
+    90,
+    115
+  ],
+  "short": "Pass a year between living things.",
+  "topic": 3
+}
