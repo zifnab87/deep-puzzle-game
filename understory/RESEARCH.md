@@ -18,18 +18,22 @@ These are community solution reports. The important test for a new design is whe
 2. **Where did I see the other half?** [Tunic’s Golden Path](https://tunic.wiki/books/secrets/page/the-golden-path) gives a second use to a document the player has been consulting all along. Teach locally how to join two fragments. Let the landscape supply the rest.
 3. **Can I check my reading?** [FEZ’s translator](https://fez.fandom.com/wiki/Tetromino_Translator) lets a player generate evidence with their own inputs. Put a small working example beside a larger unexplained one. A wrong hypothesis should give a recognisably different result.
 
-## Art study
+## Footage and player actions
 
-Timed visual samples from the [MONOMOON footage in the Steam player](https://store.steampowered.com/app/3285880/MONOMOON/) cover parts of the first 44 seconds of the 1 minute 23 second reel. The cuts below are visual observations. The room solutions above come from reading discussions.
+These observations use gameplay samples. The sources for particular secret solutions are above.
 
-| Approximate time | Observation | Understory decision |
+| Footage | What to watch for | Resulting design decision |
 | --- | --- | --- |
-| 0m05s | Small bright flames break up a nearly black passage. | Darken the distant landscape behind the primary action and give walking edges a narrow rim. |
-| 0m09s | A blue mark remains bright as the moon moves on. | Separate the glow around a moving tool from a lasting ring on a receiver. |
-| 0m14s–0m16s | The runner lands while the water wheel keeps turning and the light changes position. | Animate the traveller, held object and other moving parts on separate paths. |
-| 0m20s–0m21s | The small light moves onto a map with distinct marks. | Give paper the same sorts of contacts as the environment. The Stray Tack pins an object as the scenery moves behind it. |
-| 0m32s–0m33s | A character in a bubble and a bright point move independently between two creatures. | Preserve a little room between silhouettes at contact. Use a short line to keep their physical meeting point legible. |
-| 0m38s | A faint drawing is most readable close to the moving light. | The last five studies let the viewer inspect a glint directly. The resulting stroke has real consequences in the final room. |
-| 0m43s | A bright edge separates an irregular icy route from dark hollows. | Keep terrain boundaries stable between the wrong and right takes. Leave the actors and their paths to explain the difference. |
+| [MONOMOON](https://store.steampowered.com/app/3285880/MONOMOON/), roughly 8, 15 and 26 seconds | A glowing point on a carved arch, a wheel rotating beside the player and a light ahead of a cart give the eye two locations to track. | The moth can stay in place as the traveller walks. The character reaches toward the light when you steer. A pluck visibly connects their positions. |
+| [Animal Well](https://store.steampowered.com/app/813230/ANIMAL_WELL/), around 21 seconds | A vertical line meets a glowing green point as a small character stands above the stairs. | Show the contact and its consequence together. Put the crossing beside the thing that controls it. |
+| [TUNIC](https://store.steampowered.com/app/553420/TUNIC/), about 7–16 seconds | Moving from a rope bridge toward a narrow passage makes landmarks and corners easy to relate to the moving figure. | Keep an entire crossing in view so players can compare the same landmarks before and after a move. |
+| [Polytron's FEZ trial](https://vimeo.com/38466193), about 3m15s–3m31s | A prompt appears beside a character, then small platforms offer a route up the outside of a structure. | Keep basic controls visible. Show the clue for the shore where the traveller actually stands. |
 
-The art uses Understory’s own traveller, palette and sprites. The new compositions, moving marks and route fragments are drawn in Godot. No footage or game assets from the references are included.
+## Puzzle design beyond presentation
+
+* Patrick Traynor discusses the cost of a clever exception in [the design of Patrick's Parabox](https://www.gamedeveloper.com/design/patrick-s-parabox-). A rule should be easy to predict in an unfamiliar situation. In the reef, all four neighbours have the same standing rule. The alternative route in the regression suite uses this.
+* Andrew Shouldice describes [leaving mysteries unresolved](https://gdconf.com/article/unlock-the-secrets-of-tunic-in-this-gdc-2023-design-session/). The pin above the opening trail stays visible when the ordinary crossing is complete. Learning what brass does gives the player a reason to return.
+* Billy Basso describes [layers of discovery](https://blog.playstation.com/2022/02/10/the-secrets-of-animal-well-coming-to-ps5/). The white flower is sufficient for completion. The rose asks a different question about the same space. Seeing an answer is a separate choice.
+* The [Outer Wilds design talk](https://www.gdcvault.com/play/1027008/Independent-Games-Summit-Sparking-Curiosity) treats knowledge as a way to move through a world. Here, the moth alphabet in 45 can explain earlier inscriptions. It is never required to set a flag before trying a reading.
+
+The rooms are original small experiments with these principles. No game assets or footage from the references are included.

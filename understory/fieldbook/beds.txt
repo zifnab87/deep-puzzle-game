@@ -1,0 +1,206 @@
+# @name | first sprite | visible action | optional explanation | other shores (1-based)
+# title | top-down map (5 columns, rows centred on 3) | demonstration | observation
+@The Red Thread|rope|X pins your thread. Walk or wait, then X sends a brass bobbin along it.|Only brass sinks a plate. A loop repeats. A crossing can play two notes in order.|2 12 35
+The borrowed step|.a.=.|xdxddd|The brass disc fits the shallow cup. Your boots leave it raised.
+Out and back|-a---/...=./-----|dxwsxddd|The pin and loose end meet under your feet. Watch the second lap.
+The lower bell|-b---/..a=./-----|xdwsdxeeeedd|The upper bell has one notch. The lower has two. Both match the bobbin.
+@The Lantern Reef|leaf|Move the moth with the arrows. Watch the edges of the folded leaves.|Light opens the four leaves beside it. Its body eclipses the leaf directly beneath it. Fly alongside the path.|3 8 15
+A fringe of light|=%&%*/..==./-----|dRdRd d|The tips turn outward around the light. The leaf under its body stays folded.
+Along the bank|.===.|URdRdRdd|Ripples run parallel to the leaves, one row higher.
+Blind corner|-----/-===-/.=-=./-----/-----|URdRwRdRd Ds d|A dry vein bends around the hollow centre. A resting foot holds a leaf open.
+@Borrowed Shadow|eye|Your shadow falls directly away from the moth. The water remembers its shape.|Stand between the moth and a gap. Your shadow stretches in a straight line, including diagonals.|4 14 29
+A longer body|..==.|dddd|A second pair of footprints stretches away from the light.
+The left bank|-----/==.--/.-==./-----/-----|D w cL dd cU s cL d d|A shadow points away from the moth. To turn the shadow, change sides.
+Bent sundial|-----/-==.-/..-../-----/-----|d cD w cL d d cU s d|Follow the dark stepping stones. Each corner has room for a different shadow.
+@The Dandelion|wind|Space sends a gust from the moth through your coat.|Put the light behind you. The gust carries you until the next bank, even across several pools.|5 16 28
+Let go|..--.|dp|Pollen streaks past the traveller and settles on the next shore.
+The upper wind|-----/.-.-./.---./-----/-----|Dp cL p cL p cU p|The isolated tufts on the north bank bend with each puff.
+Four winds|-----/.-.--/.---./--.-./-----|Dp cL p cU p cL p cD p|Each tuft catches the wind. Turn the gust at the next tuft.
+@Bellwire|bell|Space plucks the straight line between you and the moth.|A bell rings anywhere on the string, even midway. Notches show order. One pluck can sound several bells.|6 10 1
+The lintel|-----/-A---/..==./-----/-----|d R U U pddd|The bell hangs beyond the walking edge. The taut string passes through it.
+Two overtones|.ab=.|RRR p dddd|The bells face the same way. Read their cuts from the traveller outwards.
+Answering choir|-----/--B--/...=./--A--/-----|dd RR DD p UUUU p dd|The lower bell has one cut. The upper one has two.
+@Snail Mail|snail|The snail takes one step toward the moth on each arrow tap.|It follows the larger gap first, horizontally on ties. Line up its shell with the spiral hollow.|7 13 22
+A patient courier|-----/a.b--/...=./-----/-----|U RR dddd|The shell moves one flagstone per flick of a wing.
+The bend|a.---/-.b--/...=./-----/-----|UU R D R dddd|Slime runs around the corner. The snail will press against a missing tile.
+The detour|a-.--/...b-/..==./-----/-----|U RRR dddd|The low path is intact all the way to the hollow.
+@Rime|snow|Dip the moth in a blue spring. Each tile it leaves freezes behind it.|Frost forms in the wake. Fly one tile beyond a pool, then walk back over your tracks.|8 3 19
+Behind the wings|-----/A----/.===./-----/-----|U D RRRR dddd|A silver rim appears behind the drop, never ahead of it.
+A crooked stream|-----/--A--/.===./-----/-----|RR U D L RR R dddd|Ice survives a change of direction. Look on both sides of the spring.
+Winter stair|----A/-===-/.=-=./-----/-----|RRRR UU D LLL D RRR d w d d s d|An unbroken frost line can double back beneath the spring.
+@Rabbit Warren|hare|Stand in a burrow. Space whistles to a second burrow under the moth.|The two mouths can be far apart. A hollow without whisker marks is just a resting stone.|9 17 26
+Two mouths|.a-b.|d RRR p d|Tufts of white fur protrude from both holes.
+Long way round|-----/-a--b/..--./-----/-----|d w RRRR U p s|The holes are a row above the path. Only one has a solid approach.
+A second whistle|-----/a--b-/.---./---c./-----|w RRR U p DD p d w|Look for a third tuft under the far mouth. Burrows have more than one destination.
+@Burr Orchard|seed|Brush a burr with the moth. Fly it into an empty seed cup.|A burr travels until the first cup. Avoid thorns, which strip it back to its stalk.|10 7 31
+A passenger|-----/A--B-/...=./-----/-----|U RRR dddd|The seed has hooks the same distance apart as the moth’s feet.
+The comb|-----/-ACB-/..==./-----/-----|R U U RR D dddd|The comb holds old husks. The air above it is clear.
+Across the briar|-CC--/-CAB-/...=./-----/-----|RR U R dddd|A single narrow opening under the burr is free of husks.
+@The Pole Star|star|Space pulls you toward the light until a rock stops you.|You can cross open water. The landing must be solid. A rock catches the line on its near edge.|11 4 5
+Over the pond|..--.|RRRR p|A taut line ends in a gold footprint on the far stone.
+Short stop|--.--/-----/.---./-----/-----|RR UU p cR R DD p|A pale landing sits diagonally from the start. The line can slant.
+Dogleg|-----/.-.#-/.#-../-----/-----|U p U RRRR D p cD R p d|The rock interrupts the pull exactly one tile before its face.
+@Sleeping Embers|fire|The moth takes a spark from a brazier. Brush the cold wick to light it.|Water steals a spark. A burning wick is a new brazier. Light the pair without crossing the spray.|12 9 2
+One spark|-----/A--B-/...=./-----/-----|U RRR dddd|The empty lamp has the same frayed rope as the fire.
+Split wick|---C-/A-DB-/...=./-----/-----|U D RRR U D LLL U U RRR dddd|The spray goes straight up. A cold lamp needs a fresh spark.
+Pass it on|A-B-C/--D--/..==./-----/-----|UU RR L R RR dddd|Soot above the middle wick points both ways. A lit wick can give fire back.
+@The Balancing Act|gear|The scales weigh the traveller, moth and brass bobbin alike.|Two pans must sink at once. A bobbin can stand in for you, even on a separate scale.|13 11 33
+Tipping point|-----/--B--/..a=./-----/-----|dd RR U dd|One pan lowers beneath your feet. The other hangs above the path.
+Three bodies|-----/-cB--/.a=../-----/-----|d x w s x RR U e ddd|The smallest pan bears a red spiral. Brass is heavier than it looks.
+Trading places|-----/--c--/.ab=./-----/-----|dd x w s x R d d|The three pans need three bodies. Wait for the bobbin to take your place.
+@Luggage|box|Walk into the wooden chest to push it one tile.|A chest stays on its new tile. Push from the side to clear the return lane.|14 2 34
+A useful weight|.ab=.|dddd|Scrapes in the earth run from the box to the square pad.
+Clear the road|-----/.ab--/...=./-----/-----|w d s d d d|The wood is too wide for the water. A side path runs underneath.
+From below|--b--/-.a--/...=./-----/-----|dd w s dd|The iron square is north of the box. Find room to stand below it.
+@Lodestone|stone|Pluck with Space to pull the iron stone one step toward the moth.|Iron can slide over open water but stops at rock. Pull from a new angle after it turns.|15 6 46
+Iron filings|-----/A-B--/...=./-----/-----|U RR pp dddd|Filings gather in a straight line between the stone and a hollow.
+Elbow|--B--/A-#--/..==./-----/-----|UU p RR pp dddd|The corner is polished. The rock has no filings on it.
+The long pull|A#-B-/-#---/...=./-----/-----|p p RRR ppp UU pp dddd|A dark stripe under both rocks shows how iron once passed.
+@Stillwater|mirror|The pool holds a second moth, reflected across the silver ring.|The reflection is as real as the light. Touch the eye with the reflection, or cover both eyes at once.|16 5 38
+Dark twin|-----/---A-/...=./-----/-----|R D dddd|A silver glint moves the opposite way across the centre.
+Two witnesses|-----/-B---/..==./---A-/-----|U R dddd|One eye has a silver lid, one gold. They face opposite shores.
+Behind the wall|#---A/##---/...=./-----/B----|DD dddd|The silver glint is unhindered by the stone around the far eye.
+@The Drawbridge|wheel|Each new arrival on the treadle turns the bridge over.|Step off and back to reverse it. A moving bobbin can turn the bridge while you are beyond it.|17 1 36
+One click|.a==.|dddd|The pivot rolls half a turn under a boot.
+Two faces|-----/-----/.ab~./-----/-----|dddd|The first turn lays a path. Listen for a second click on the far bank.
+The return spring|-----/-b---/.a=~./-----/-----|x d x d dd|Two banks take turns. The red stitch is cut into the pivot itself.
+@Homing Call|feather|C calls the moth back along a straight path, even through stone.|The homeward flight brushes every wind vane on its line. Stand where you want the flight to end.|18 41 4
+A quick return|..a=.|RRR c dddd|The feather is bent toward the hood. A slow wingbeat barely stirs it.
+Through the wall|-----/-A#--/...=./-----/-----|UU RR c dddd|The returning trail ignores the rocks. The vane points down and left.
+A clean sweep|--B--/-A---/..==./-----/-----|UU RR c dddd|Both pale feathers lie on one diagonal. They spring back after each call.
+@The Footprint Book|book|Walk from the open book to the inkpot. Your footsteps become marks.|When the book closes, fly the same sequence of directions. Distance from the book no longer matters.|19 26 49
+One letter|.ab=.|dd R dd|The sole print in the book points east. A wing leaves the same mark.
+Upper case|-----/-b---/.a==./-----/-----|d w U s ddd|A rising mark appears as you step up into the ink.
+A signature|-----/-..b-/.a-=./-----/-----|d w dd U RR s d|The broken floor makes the long way round into a three-stroke letter.
+@The Net|web|Spread a net by plucking between two opposite corners of a rectangle.|The creature must be strictly inside. The black seeds must stay outside or on the rim.|20 30 47
+Four corners|-----/--A--/...=./-----/-----|RRR UU p dddd|Silk catches on the four corners around the moth.
+Leave the thorn|-----/--AB-/..==./-----/-----|RRR UU p dddd|The black seed tears silk inside a net. At the edge it holds a knot.
+A narrower cast|-----/-BA--/...=./-----/-----|d RRR UU p ddd|Only one paving stone lines up with the thorn.
+@The Watcher|eye|The eye sees down straight lines. The moth can stand between its gaze and a step.|A shadow protects the square behind the moth. Block the gaze before crossing each stripe.|21 23 14
+A movable blind|--A--/-----/..=../-----/-----|RR U dddd|A red stripe ends where it meets bright wings.
+One at a time|--AB-/-----/..==./-----/-----|RR U dd R dd|Each stripe points to a different eye. Your last safe step can hold your weight.
+Crossfire|--A--/-----/..==./-----/---B-|RR U dd R DD dd|One eye looks down, the other up. Follow the red stripes.
+@Rain Boots|drop|Walking through a puddle wets your boots. The next few footsteps water seeds.|Count the wet prints. Walk back through a spring to refill. A seed stays green once watered.|22 7 11
+A damp heel|.ab=.|dddd|A blue drop follows the heel out of the puddle.
+Two sprouts|-----/-b---/.ac=./-----/-----|d w s ddd|Two sleeping sprouts share a spring. The first is up a side path.
+The last drop|-----/--c--/.ab=./-----/-----|dd w s dd|The second wet footprint is smaller than the first. The upper seed is two steps away.
+@The Caterpillar|leaf|A caterpillar fills the square your boots just left. Guide it to the chewed leaf.|The tail is always one step behind. Lead it around a corner before advancing.|23 30 18
+Two by two|.ba=.|dddd|A small green head pokes out of each old footprint.
+Around the stalk|-----/-b---/.a=../-----/-----|d w s ddd|The lower leaf is whole. Look at the bite in the upper one.
+The long way|-----/-.b.-/.a-=./-----/-----|d w d d s d|The tail swings under the leaf when you step off sideways.
+@Night Bloom|flower|A pale flower unfolds in darkness, two or more steps from the moth.|Keep all the pale flowers in shade. A gold bud needs direct light at the same time.|24 2 20
+Let it sleep|.a=..|U dddd|The pale bud closes against your light.
+Shade garden|-----/-B---/.a==./-----/-----|RRR dddd|Each bud casts a little shadow. Neither likes being in the halo.
+Sun and shade|----C/-B---/.a==./-----/-----|RRRR UU dddd|The gold petals lean toward the light. The others curl away from it.
+@The Blink|portal|Pluck with the moth over bare stone to trade places with it.|The moth inherits your old position. A landing with a spiral can accept you through a wall.|25 30 23
+Exchange|.---.|RRRR p|Two matching wisps flicker where you stand and where the moth hovers.
+Over the parapet|--.--/--#--/..#-./--#--/-----|UU RRRR DD p|The moth fits above the wall. A folded coat lies on the other side.
+Switchback|-----/-----/.a#.=/-----/-----|d U RRR D p d|A feather fits the cup beside the wall. What will stay there when you leave?
+@The Raft|shell|Step onto the shell. Pluck to sail one square toward the moth.|A shell carries your weight and can turn on water. It will not beach itself on dry land.|26 10 4
+Little ferry|.a--.|d RRRR pp d|The leading edge of the shell points to the light.
+Breakwater|-----/-----/.a#-./-----/-----|d R U p RR pp D p d|The rock splits the current. The high channel is calm.
+Low tide|-----/-#---/.a##./-----/-----|d R D p RRR ppp w|There is only one channel round the rocks. It runs under them.
+@Sandglass|sand|A footprint on sand sinks when you leave it. Empty the marked path.|Take one pass over every sand tile. A dry stone can be visited as often as you like.|27 32 16
+One way|.aa=.|dddd|Gold grains run off behind your heels.
+The island|-----/aa---/..a=./-----/-----|w d s d d d|Two sandy ledges make a loop with the path.
+Last grain|-----/-aa--/.aa=./-..--/-----|d w d s dd|Four gold patches share edges. The bare rocks below stay put.
+@The Prism|prism|A straight pluck reaching the prism turns a quarter turn clockwise.|Aim through the prism from another side. The outgoing light follows the incoming direction, even on a diagonal.|28 14 45
+A bent line|-----/-----/..a=./--B--/-----|RRR p dddd|The lower facet is bright. A line from the west leaves toward the south.
+The other face|-----/-AB--/..==./-----/-----|d R UU p ddd|Approach from below and the right facet catches the light.
+Bevel|-----/-A---/..b=./-----/-----|RR UU p dddd|A slash of light crosses the corner of the prism.
+@The Sundial|clock|Every accepted action advances the little hand by one notch. E lets you wait.|Striped stones hold weight only on their bright beat. Your boots can rest between beats.|29 1 43
+Third beat|..=..|d e ddd|Three notches, one bright. Waiting ticks the dial without a step.
+A slow dance|..==.|d e d ee dd|The second stone goes dark as you step on the first.
+Off beat|.===.|ee d ee d ee d d|A small circle fills on each action. Nothing changes while you think.
+@Smoke Trail|cloud|Each arrow leaves a puff where the moth was. The last two puffs carry you.|Old puffs fade as new ones form. Pause the moth to keep both of them solid.|30 7 28
+Afterimage|..=..|RRR dddd|A soft puff forms where the wings just were.
+Two small clouds|..==.|RRRR dddd|The furthest cloud fades as the third forms.
+Staggered|.===.|RRR dd R dd|The gap is wider than the pair of clouds. You can move one while standing on the other.
+@The Hinge|gear|Space rotates the floating stepping stone a quarter turn around the wheel.|Stand on the revolving stone. The wheel will carry you around a corner.|31 25 3
+The crank|-----/-AB--/..-../-----/-----|d ppp ddd|The wheel above the water points along a bright spoke.
+Side saddle|-----/-a--./..B-./-----/-----|d w p d s|A worn patch on the stone is the size of your boots.
+Half circle|-----/-----/.aB-./-----/-----|d pp d|The dark hub stays still. Its bright spoke reaches the far bank.
+@The Bee Line|bee|Pluck through a hive to send a bee straight along the string.|The bee keeps flying beyond the moth until it finds a flower or hits rock. A flower stays pollinated.|32 27 9
+A longer reach|.a=b.|R p dddd|A stripe of pollen runs on beyond the hive.
+Updraft|--B--/--A--/...=./-----/-----|dd RR U p dd|Pollen clings to the roof above the hive.
+Cross pollination|--B--/--A--/..a=c/-----/-----|RR p dd U p dd|The high and low flowers have identical empty centres.
+@The Gardener|tree|Pluck with your boots on a root. A branch grows one step toward the moth.|Each new tip is a root. Grow from it over water, including where the trunk bends.|33 39 7
+Thin air|.a--.|d RRRR p d p dd|The root tip points along your string.
+Elbow room|-----/-#---/.a#-./-----/-----|d R D p s RR p d p d U p w d|New forks appear at the end of old branches.
+Low canopy|-----/-----/.a##./-----/-----|d R D p s RRR p d p d p d w|The strip below the rock is bare. The twig points down.
+@The Chameleon|frog|A frog takes the colour of the last flower the moth touched.|Match a flower to the gate at the moment you step. Change colour from the first gate to reach the next.|34 21 15
+Amber throat|-----/-A-B-/..=../-----/-----|R U dddd|An amber marking sits above the folded span.
+Changing coats|-----/-A-B-/..=~./-----/-----|R U dd RR dd|The two crossings wear different stripes. The frog changes when the moth lands.
+Blue first|-----/A#-B-/.~=../-----/-----|RRR U d D LLL U ddd|A blue stripe comes before the amber one. Both pigments survive the flight.
+@The Ferryman|fish|The fish swims straight across its pool, one square per step. E waits.|Board as it reaches the near shore. Stay still while it carries you, then step off before it turns.|35 12 28
+Moving ground|.a-b.|d e d|The fish turns where the bubbles end. Your turn advances its tail.
+Missed boat|.b-a.|e e d e d|The fish starts on the far side. Watch where it turns.
+The jetty|..ab.|d e d d|Foam at both ends marks the ferry’s full journey.
+@The Acorn Vault|fruit|The moth picks up a nut. Pluck directly over your hood to pass it down.|Only a walking traveller can bury a nut. The nest and the planter may be on different sides of rock.|36 9 44
+Hand to hand|-----/-A---/..b=./-----/-----|R U c p dddd|The tree shakes above you. The pot shows a pair of boot prints.
+A high shelf|----A/-b---/..==./-----/-----|RRRR UU c p d w s ddd|The pot sits one step above the trail. The nut rattles against your hood.
+Back to the stem|-#--A/-b#--/...=./-----/-----|RRRR UU c p d w s ddd|The return whistle cuts through stone. The old branch reaches over the wall.
+@Pendulum|rope|Space swings you half a turn around the moth.|Count the tiles between you. The far landing is the same distance beyond the light, even on a diagonal.|37 3 25
+Equal halves|.---.|RR p|Two scratches face each other across a pool.
+The apex|--.--/-----/.---./-----/-----|R U p R R p|Two mirrored arcs meet at the highest stone.
+The broken arch|--.--/-#---/.---./-----/-----|RR p|One arch is blocked. Measure the lake itself.
+@Afterbell|drum|A pluck on the drum comes back after two more actions.|The echo only rings the bell if the traveller is under it on the returning beat. E can hold your place.|38 28 18
+Two beats|.ab=.|R p dd dd|Two little beads fall from the drum as you move.
+A rest|-----/A----/.b==./-----/-----|U p d e ddd|There are two beats but only one step to the bell.
+Early start|-----/A----/...b=/-----/-----|d U p d d d|An old footprint halfway along the path points toward the drum.
+@Counterweight|gear|One step by the moth shifts a stone in the opposite direction.|The stone slides only over open water. Nudge it against a bank to hold one axis still.|39 25 14
+A push from afar|-----/--A--/..-../-----/-----|U dddd|The chain doubles back over a wheel.
+Off centre|-----/---A-/..-../-----/-----|R U dddd|The rock is one place too far east and one too far north.
+Moving floor|-----/--A--/.--../-----/-----|R U d L d d d|There are two holes and one stone. Move your feet between the two shifts.
+@The Lantern Bearer|lamp|When the light touches your hood, it fills a lamp for two walking steps.|The light on your back survives while the moth flies elsewhere. Spend the stored steps on dark tiles.|40 2 45
+A little charge|.==..|dddd|The hood carries two bright flecks across the dark.
+Halfway station|.===.|dd c dd|A pale fleck goes out with each footfall. A returning moth warms the hood.
+Out of reach|-----/---A-/.===./-----/-----|RRR U d c RR U dd d|A distant lantern and your last dark step must shine together.
+@Loose Stitch|pin|Place the moth over a brass pin. Pluck to pull a straight seam of floor from your boots to the pin.|The first seam stays when you move. Stand on a sewn pin to lay another seam in a different direction.|41 32 1
+The hem|.---a|RRRR p dddd|Tiny holes lead from your boots to a brass head.
+Two edges|-----/-----/.--a./-----/-----|RRR p dddd|The pin sits just short of the end. You can step off the seam.
+The far corner|a---b/-----/.--#c/-----/-----|UU p ww RRRR p dddd DD p ss|From the upper seam the south pin is clear.
+@Lost Luggage|box|Pluck over a chest to hook it. Call the moth home with C to drag the chest to your feet.|The chest takes your old weight. Stand on the sunken square when you whistle.|42 13 24
+Home delivery|-----/---A-/..b=./-----/-----|RRR U p dd c dd|The brass handle catches a line. The square pad has room for a crate.
+The return address|----A/-b---/..==./-----/-----|RRRR UU p d w c s ddd|The pad is north of the path. Recall drops the load at your boots.
+A sealed parcel|----A/---##/.b==./-----/-----|UU RRRR p d c ddd|The stone roof blocks a slow tug. The fast return cuts straight through.
+@Ghost Loom|rope|Lay a red thread with X. Its brass twin appears on the opposite side of the silver ring.|The reflected bobbin can press a plate surrounded entirely by water. Wait for the right frame.|43 1 15
+The far hand|-----/-----/..=a./-----/-----|x d x e d d d|The pale twin moves west when the bobbin moves east.
+Below the surface|-----/-.---/...=./---A-/-----|d x w s x d d d|The plate is across the ring, down and right. Its reflection lies on dry ground.
+A reflection held|-----/.----/..==./----A/-----|x w s x d d ee d d|The silver weight needs to visit twice. A loop leaves no loose end.
+@The Cricket|note|A cricket listens to the number of waits between two plucks. E waits one beat.|Count the brass cuts on the perch. A second perch carries its own count. Play them in order.|44 37 50
+A single rest|-----/-A---/...=./-----/-----|R U p e p dddd|One cut in the perch. The cricket flashes when the string goes quiet.
+Two in a row|-----/-A-B-/..==./-----/-----|R U p e p RR p ee p dddd|The second cricket has two cuts and a longer pause.
+Call and answer|-C---/-A-B-/...=./-----/-----|R U p e p RR p ee p LL U p eee p dddd|Three cuts mark a last answer high in the branches.
+@The Lasso|rope|Close a red seam by walking back to its pin. Tap X to tighten the loop.|Only things strictly inside the seam are gathered. Keep the dark briar outside it.|45 26 19
+A round trip|...--/.A.--/...=./-----/-----|x ww dd ss aa x dddd|Footprints circle an island. None step on it.
+Side entrance|-----/...--/.a.=./...--/-----|x w dd ss aa w x dddd|The nut lies right in the path. A red rim above and below it closes the shape.
+Keep one free|....-/.A.B-/...=./-----/-----|x ww dd ss aa x dddd|Black thorns should stay outside the loop. The nut needs a little room.
+@Moth Script|rune|Each arrow stroke stamps the same shape above the moth. The lintel carries a short inscription.|Read in notch order. The gap in each mark points the way to fly. Repeat those strokes with the arrow keys.|46 18 51
+The first stroke|-----/--A--/...=./-----/-----|U D dddd|Each little arch is open on one side. Watch a new arch form when the moth moves.
+A second word|-----/--B--/...=./-----/-----|R L dddd|The top hook points sideways this time. Compare the moth’s trail.
+Reading order|-----/--B--/...=./--A--/-----|U D R L dddd|Start at the single notch below the path. Read both pairs as one word.
+@The Pendulum Clock|clock|Pin the hand by hovering the moth over the clock. Each action otherwise advances it.|A pinned hand preserves a bright bridge. Arrange the beat before the moth reaches the clock.|47 28 39
+Stop the hand|-----/-A---/..==./-----/-----|R U dddd|The hand pauses under the glow. A bright beat is the third notch.
+Steal a beat|-----/--A--/.===./-----/-----|RR ee U dddd|The clock is three flights away. Two quiet beats change the arrival.
+Long approach|----A/-----/.===./-----/-----|RRRR U ee U dddd|Look at the last notch before the light comes to rest.
+@The Sower|seed|Pick up a seed with the light. Pluck over water to drop a stepping stone.|Seeds regrow. Return to the stalk for each new stone and choose where the path bends.|48 32 35
+The first seed|-----/-A---/..-../-----/-----|R U R D p dddd|A ripe pod hangs over a single missing stone.
+Two harvests|-----/--A--/..--./-----/-----|RR U D p U R D p dddd|The stalk opens again as the stone sprouts.
+A way around|--A--/-----/..#../-----/-----|R UU R DL p UR D p U DR p d w dd s d|A pod high above the rock marks the middle of a new path.
+@The Long Breath|wind|Pluck over a windmill to wind its spring. The next step slides until you hit an edge.|The gust cannot turn. Stop against a bank and wind up again. Pass over thorns without landing on them.|49 4 25
+Skim the briars|-----/--A--/..!!./-----/-----|RR U p d|Pollen skips over the red thorns and lands on the last stone.
+The wall brake|----A/..!../.!##./-----/-----|UU RRRR p w p d s|The wall at the north edge catches the first gust. The next row is clear.
+The stair|----A/--.!./.!.#./-----/-----|UU RRRR p d w p d s|The rock catches the first rush before the bend.
+@The Secret Drawer|key|The little drawer opens when its keyhole is inside a closed red seam. A pluck unlatches it.|Lay the loop around the drawer. While brass travels, place the moth on the lock and pluck.|50 44 42
+Locked inside|...--/.A.--/...=./-----/-----|x ww dd ss aa x R U p dddd|The keyhole has a red border. A brass spark moves along its edges.
+Between the walls|-----/...--/.a.=./...--/-----|x w dd ss aa w x R p dddd|The key is drawn across the path itself. Trace around it.
+One tile over|....-/.#A.-/....=/-----/-----|x ww ddd ss aaa x RR U p dddd|Both the rock and the lock will fit inside a wider stitch.
+@The Echo Chamber|drum|Your first pluck stores the line. A second pluck makes the two strings sound at their intersection.|Cross the two lines on the crystal. The old line stays in place while you walk and move the moth.|51 5 27
+Two strings|-----/--A--/...=./-----/-----|d U U RRR p d L p dd|The crystal has two cuts crossing at its centre.
+The old strand|-----/-----/..a=./-----/-----|RRRR p dd LL U p dd|There is room to walk onto the crossing before the second pluck.
+On the slant|--.--/-A---/...=./-----/-----|UU RR p d L p ddd|The first cut is diagonal. A second string can be vertical.
+@The Other Side|star|A moth at the very edge still casts light. A pluck can wrap its light around the garden.|Fly one step past the bank. Pluck while the moth is outside. Its light returns on the opposite bank in the same row.|1 45 42
+A fifth direction|-----/-----/...=b/-----/-----|L p dddd|A sliver of light leaks in from the bank opposite your moth.
+A high window|----B/-----/...=./-----/-----|U U L p dddd|The gap above the shore sits exactly level with the far window.
+Light both shores|----B/-----/..==./-----/A----|UU L p DDDD RRRRRR p dddd|The two glints lie on opposite banks. A trip all the way around wakes both.
